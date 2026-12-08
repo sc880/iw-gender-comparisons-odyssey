@@ -1,0 +1,47 @@
+﻿translator,group,gender,kept,spread,entropy,distinct,renderings
+Butler,mind,female,5,0.821,2.32,5,august:1 | wise:1 | constancy:1 | excellent:1 | long-suffering:1
+Murray,mind,female,41,0.246,0.66,2,wise:34 | constant:7
+Pope,mind,female,18,0.703,3.42,12,chaste:3 | pensive:3 | constant:2 | sad:2 | wise:1 | fair:1 | great:1 | prudent:1 | serene:1 | graceful:1 | mournful:1 | dubious:1
+Bryant,mind,female,39,0.34,1.35,6,sage:29 | discreet:4 | chaste:3 | sagacious:1 | excellent:1 | prudent:1
+Cowper,mind,female,28,0.392,1.65,5,discreet:16 | prudent:7 | chaste:3 | virtuous:1 | wise:1
+Murray,mind,male,74,0.376,1.66,4,many wiles:40 | many devices:15 | wise:14 | crafty-minded:5
+Pope,mind,male,18,0.734,3.73,14,much-experienced:2 | wisest mankind:2 | prudent:2 | wise:2 | brave:1 | arts refined:1 | suffering:1 | art:1 | sad:1 | great:1 | sedate:1 | various counsels:1 | wisdom:1 | royal:1
+Bryant,mind,male,64,0.371,2.38,13,sagacious:25 | wise:22 | sage:6 | versed wiles:2 | versed many wiles:1 | wary:1 | eminent shrewd devices:1 | man forecast:1 | brave:1 | man many wiles:1 | royal:1 | wise devices:1 | well-graced:1
+Cowper,mind,male,48,0.477,2.91,14,ever-wise:19 | wiles renowned:8 | wise:6 | dauntless:2 | shrewd:2 | brave:2 | prudent:2 | famed deepest wisdom:1 | wisdom famed:1 | artful:1 | wary wise:1 | noble:1 | wisdom famed artifice:1 | royal:1
+Murray,praise_godlike,female,36,0.452,1.5,5,beautiful:21 | fair:11 | godlike:2 | goodly:1 | peerless:1
+Pope,praise_godlike,female,14,0.711,3.18,10,queen:3 | beauteous:2 | divine:2 | fair:1 | magic power:1 | matchless:1 | radiant:1 | chaste:1 | affable:1 | mild:1
+Bryant,praise_godlike,female,36,0.408,2.07,8,glorious:21 | mighty:4 | noble:3 | gracious:3 | august:2 | great:1 | wise:1 | noblest:1
+Cowper,praise_godlike,female,30,0.593,3.59,14,divine:4 | loveliest:4 | lovely:4 | all-divine:3 | beauteous:3 | divinest:2 | awful:2 | noblest:2 | noble:1 | matchless:1 | graceful:1 | glorious:1 | majestic:1 | wise:1
+Murray,praise_godlike,male,20,0.494,1.73,5,goodly:12 | godlike:3 | sprung zeus:2 | divine:2 | zeus-born:1
+Pope,praise_godlike,male,5,0.733,2.32,5,divine:1 | godlike:1 | chosen:1 | sage:1 | mighty:1
+Bryant,praise_godlike,male,11,0.634,2.66,7,nobly born:3 | godlike:2 | great:2 | heroic:1 | noble:1 | divine:1 | mighty:1
+Cowper,praise_godlike,male,9,0.648,2.5,6,great:2 | noble:2 | renowned:2 | gallant:1 | glorious:1 | divine:1
+Butler,praise_noble,female,5,0.712,2.32,5,noble:1 | excellent:1 | good:1 | excellence:1 | blameless:1
+Murray,praise_noble,female,10,0.498,1.77,5,noble:6 | goodly:1 | worth:1 | peerless:1 | blameless:1
+Bryant,praise_noble,female,9,0.65,2.64,7,blameless:3 | stately:1 | gracious:1 | royal:1 | noble:1 | highborn:1 | faultless:1
+Cowper,praise_noble,female,8,0.701,3.0,8,illustrious:1 | spotless:1 | lovely:1 | matchless:1 | well-qualitied:1 | noble:1 | chaste:1 | faultless:1
+Butler,praise_noble,male,5,0.336,1.37,3,brave:3 | valiant:1 | honorable:1
+Murray,praise_noble,male,20,0.548,2.42,7,glorious:7 | noble:5 | lordly:3 | renowned:2 | good:1 | goodly:1 | famous:1
+Pope,praise_noble,male,11,0.698,3.03,9,brave:3 | rightful:1 | worthy:1 | generous:1 | haughty:1 | great:1 | royal:1 | dear:1 | first sway:1
+Bryant,praise_noble,male,19,0.621,3.54,13,illustrious:3 | glorious:3 | great:2 | renowned:2 | eminent:1 | valiant:1 | noble:1 | haughty:1 | heroes:1 | princes:1 | noble-minded:1 | gallant:1 | famous:1
+Cowper,praise_noble,male,15,0.576,2.79,8,renowned:4 | glorious:3 | noble:2 | illustrious:2 | exalted:1 | valiant:1 | brave:1 | gallant:1
+Butler,respect,female,12,0.612,2.45,7,lady:5 | staid:2 | wedded:1 | noble:1 | illustrious:1 | good:1 | venerable:1
+Murray,respect,female,32,0.594,2.31,7,honored:13 | grave:7 | faithful:5 | glorious:3 | revered:2 | chaste:1 | good:1
+Pope,respect,female,9,0.702,2.73,7,princess:2 | royal:2 | suffering:1 | noble:1 | fair:1 | spotless:1 | queen:1
+Bryant,respect,female,24,0.616,3.14,12,gracious:8 | illustrious:3 | venerable:2 | chaste:2 | modest:2 | highborn:1 | royal:1 | good:1 | modestly:1 | virtuous:1 | reverend:1 | queenly:1
+Cowper,respect,female,19,0.616,2.71,8,chaste:5 | revered:5 | royal:2 | illustrious:2 | virtuous:2 | spotless:1 | courteous:1 | matchless:1
+Butler,respect,male,8,0.682,3.0,8,trust:1 | respected:1 | honored:1 | valued:1 | honorable:1 | remarkable:1 | honor:1 | respectable:1
+Murray,respect,male,8,0.727,2.5,6,honored:2 | reverend:2 | trusty:1 | respect:1 | good:1 | reverence:1
+Pope,respect,male,6,0.61,1.92,4,loved:2 | honoured:2 | homage:1 | dignity:1
+Bryant,respect,male,8,0.531,1.75,4,honored:4 | worthy:2 | discreet:1 | worthy awe:1
+Cowper,respect,male,6,0.695,2.58,6,highest esteem:1 | respectable:1 | honoured:1 | loved:1 | worthy:1 | reverence:1
+Butler,appearance,female,5,0.643,1.92,4,fair:2 | comely:1 | noble:1 | good-looking:1
+Murray,appearance,female,18,0.486,1.48,3,fair-tressed:8 | white-armed:7 | comely:3
+Pope,appearance,female,5,0.578,1.92,4,fair:2 | bright:1 | beauty:1 | fair-haired:1
+Bryant,appearance,female,16,0.503,2.3,6,bright-haired:5 | white-armed:5 | beautiful:2 | fair-haired:2 | redundant locks:1 | fair:1
+Cowper,appearance,female,11,0.622,2.22,6,fair:5 | beauteous:2 | divine:1 | bright-haired:1 | amber-tressed:1 | white-armed:1
+Butler,appearance,male,5,0.552,1.92,4,good-looking:2 | handsome:1 | fine-looking:1 | imposing:1
+Murray,appearance,male,19,0.239,0.83,2,fair-haired:14 | comely:5
+Pope,appearance,male,6,0.714,2.25,5,graceful:2 | young:1 | nobler:1 | martial:1 | godlike:1
+Bryant,appearance,male,19,0.423,1.98,8,fair-haired:12 | nobler mien:1 | goodliest:1 | noblest form:1 | amber-haired:1 | amber locks:1 | handsome:1 | noble presence:1
+Cowper,appearance,male,14,0.539,2.75,8,amber-haired:4 | golden-haired:3 | beauty:2 | sightlier:1 | beautiful:1 | golden locks:1 | yellow locks:1 | handsome:1

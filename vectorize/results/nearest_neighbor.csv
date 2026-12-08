@@ -1,0 +1,3 @@
+method,version,same_translator,same_book,neither
+glove,clean,0.5166666666666667,0.48333333333333334,0.0
+glove,normalized,0.48333333333333334,0.5166666666666667,0.0
