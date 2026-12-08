@@ -1,0 +1,2622 @@
+﻿adjective,target,count,use_type,referent,aligned_rate,butler_english
+δῖος,Ὀδυσσεύς,81,epithet,male,0.95,goodly:77
+πτερόεις,ἔπος,63,epithet,not_person,1.0,winged:56 | with winged:3 | angry winged:2
+πατρίς,γαῖα,58,epithet,not_person,0.98,native:35 | his native:9 | my native:6
+θοός,ναῦς,51,epithet,not_person,0.98,swift:46 | dark:2 | high:1
+πέπνυμαι,Τηλέμαχος,45,epithet,male,0.31,wise:9 | fostered:3 | in:1
+μέλας,ναῦς,43,epithet,not_person,0.98,black:38 | hollow black:2 | out black:1
+πολύμητις,Ὀδυσσεύς,42,epithet,male,1.0,many:23 | many wiles:14 | of many:3
+φίλος,υἱός,37,epithet,male,0.97,dear:33 | the dear:1 | dear divine:1
+γλαυκῶπις,Ἀθήνη,37,epithet,female,1.0,flashing eyed:26 | flashing:11
+περίφρων,Πηνελόπεια,33,epithet,female,1.0,wise:30 | wise of:1 | wise bidden:1
+φίλος,ἦτορ,29,epithet,not_person,0.66,my:2 | melted:2 | sure:2
+ἀθάνατος,θεός,28,epithet,male,1.0,immortal:27 | immortal gods:1
+θεῖος,Ὀδυσσεύς,27,epithet,male,1.0,divine:21 | godlike:5 | sandy:1
+γλαφυρός,ναῦς,22,epithet,not_person,0.95,hollow:21
+ῥοδοδάκτυλος,ἠώς,22,epithet,not_person,1.0,rosy fingered:17 | fingered:5
+εὐρύς,οὐρανός,21,epithet,not_person,1.0,broad:20 | sharp:1
+φίλος,πατήρ,20,epithet,male,0.9,dear:15 | to dear:2 | honored:1
+κοῖλος,ναῦς,18,epithet,not_person,1.0,hollow:13 | is:1 | clothes:1
+μέγας,κῦμα,18,epithet,not_person,1.0,great:16 | mighty:2
+δῖος,ὑφορβός,18,epithet,male,1.0,goodly:18
+αἰγίοχος,Ζεύς,17,epithet,male,1.0,bears:7 | who bears:5 | bears aegis:2
+πολύτλας,̓ὀδυσσεύς,17,epithet,male,1.0,much enduring:12 | enduring:4 | much:1
+ἀγήνωρ,θυμός,16,epithet,not_person,1.0,proud:15 | warmed:1
+γλυκύς,ὕπνος,15,epithet,not_person,1.0,sweet:15
+πολυμήχανος,Ὀδυσσεύς,15,epithet,male,1.0,many:11 | many devices:4
+εὔσελμος,ναῦς,15,epithet,not_person,1.0,well benched:5 | benched:4 | unmoored:1
+ξανθός,Μενέλαος,15,epithet,male,1.0,fair haired:7 | haired:6 | fair:2
+μειλίχιος,ἔπος,14,epithet,not_person,1.0,gentle:13 | soothing:1
+διογενής,Λαερτιάδης,14,epithet,male,0.93,devices:8 | sprung:2 | son:1
+φίλος,γαῖα,14,epithet,not_person,0.93,dear:13
+ἀμφίπολος,γυνή,14,epithet,female,1.0,her:9 | thy:3 | handmaids:2
+μέγας,Ζεύς,13,epithet,male,0.92,great:12
+γλαφυρός,σπέος,13,epithet,not_person,1.0,hollow:13
+ἀγαυός,μνηστήρ,13,epithet,male,1.0,lordly:12 | are lordly:1
+Ἰκάριος,κόρη,13,epithet,female,1.0,of icarius:11 | icarius:2
+ὀξύς,ξίφος,12,epithet,not_person,1.0,sharp:11 | his:1
+μέγας,ἔργον,12,epithet,not_person,0.92,monstrous:3 | greater:1 | great:1
+πολιός,ἅλς,12,epithet,not_person,0.92,sea:7 | grey:2 | the sea:1
+Ἀχαιός,υἱός,12,epithet,male,1.0,of achaeans:11 | achaeans:1
+φαίδιμος,υἱός,12,epithet,male,1.0,glorious:9 | was glorious:1 | noble:1
+κακός,ἔργον,12,epithet,not_person,1.0,evil:8 | of evil:2 | ill:1
+καλός,δῶμα,11,epithet,not_person,1.0,fair:8 | beautiful:2 | goodly:1
+ὑψερεφής,δῶμα,11,epithet,not_person,1.0,high roofed:7 | roofed:4
+αἰπύς,ὄλεθρος,11,epithet,not_person,1.0,utter:9 | sheer:2
+ἑτοῖμος,ὄνειαρ,11,epithet,not_person,0.82,them:4 | good:3 | cheer:2
+νόστιμος,ἦμαρ,11,epithet,not_person,0.91,return:4 | of returning:4 | grievous:1
+λυγρός,ὄλεθρος,10,epithet,not_person,1.0,woeful:8 | pitiful:2
+θαλερός,δάκρυον,10,epithet,not_person,0.7,big:4 | aloud:1 | piteously:1
+μέγας,ἱστός,10,epithet,not_person,1.0,great:10
+μέγας,δῶμα,10,epithet,not_person,1.0,great:7 | great high:2 | very:1
+ἰχθυόεις,πόντος,10,epithet,not_person,1.0,teeming:10
+εὐεργής,ναῦς,10,epithet,not_person,1.0,well built:8 | built:1 | well wrought:1
+αἶθοψ,οἶνος,10,epithet,not_person,1.0,flaming:8 | sparkling:2
+ἠεροειδής,πόντος,10,epithet,not_person,1.0,misty:9 | misty deep:1
+θεῖος,ἀοιδός,10,epithet,male,1.0,divine:10
+φίλος,παῖς,10,epithet,male,1.0,dear:5 | son:1 | own:1
+φίλος,τροφός,10,epithet,female,1.0,dear:7 | the dear:2 | good:1
+κυανόπρῳρος,ναῦς,9,epithet,not_person,1.0,dark prowed:5 | prowed:3 | measureless:1
+ἡδύς,μέθυ,9,epithet,not_person,1.0,sweet:9
+νέος,ἀνήρ,9,epithet,male,1.0,younger:4 | young:4 | the young:1
+ζείδωρος,ἄρουρα,9,epithet,not_person,1.0,giver:4 | of:2 | earth:1
+ἀγλαός,δῶρον,9,epithet,not_person,1.0,glorious:7 | splendid:2
+ἅλιος,γέρων,9,epithet,male,1.0,sea:4 | of sea:2 | old sea:1
+καλός,εἷμα,9,epithet,not_person,1.0,fair:6 | goodly:2 | one fair:1
+ὑπερφίαλος,μνηστήρ,9,epithet,male,1.0,insolent:6 | haughty:2 | overweening:1
+ἀμύμων,Ὀδυσσεύς,9,epithet,male,1.0,noble:7 | blameless:2
+ἀγαθός,μενέλαος,9,epithet,male,1.0,good:9
+μέλας,κήρ,9,epithet,not_person,1.0,black:8 | black at:1
+φίλος,πόσις,9,epithet,male,1.0,dear:7 | for:1 | dear husband:1
+δεινός,θεός,8,epithet,female,1.0,fair:4 | fair dread:2 | harm dread:1
+ἡδύς,οἶνος,8,epithet,not_person,1.0,sweet:5 | hearted:1 | pleasant:1
+ἐρίηρος,ἑταῖρος,8,epithet,male,1.0,trusty:8
+φίλος,κῆρ,8,epithet,not_person,0.5,thy:1 | his:1 | is:1
+χρυσόθρονος,ἠώς,8,epithet,not_person,1.0,golden throned:8
+ὀξύς,χαλκός,8,epithet,not_person,1.0,sharp:7 | greatness sharp:1
+φίλος,χείρ,8,epithet,not_person,1.0,of friends:3 | two:1 | fowl:1
+ἠμαθόεις,Πύλος,8,epithet,not_person,1.0,sandy:5 | dwelt:1 | tidings:1
+ἀγλαός,υἱός,8,epithet,male,1.0,glorious:7 | noble:1
+ἁλμυρός,ὕδωρ,8,epithet,not_person,1.0,salt:6 | great salt:1 | goodly salt:1
+ἀντίθεος,Ὀδυσσεύς,8,epithet,male,1.0,godlike:5 | of god:1 | against godlike:1
+δυσμενής,ἀνήρ,8,epithet,male,1.0,foe:3 | foes:2 | foemen:1
+ταλασίφρων,Ὀδυσσεύς,8,epithet,male,1.0,steadfast:4 | of steadfast:3 | steadfast heart:1
+ἀεικής,πότμος,8,epithet,not_person,1.0,cruel:6 | shameful:2
+εὔξοος,τόξον,8,epithet,not_person,1.0,polished:7 | how:1
+δαίφρων,Ὀδυσσεύς,8,epithet,male,0.88,wise:6 | wise minded:1
+πρόπας,ἦμαρ,7,epithet,not_person,1.0,all long:4 | all:2 | the whole:1
+μέγας,ὅρκος,7,epithet,not_person,1.0,great:3 | mighty:3 | greatest:1
+αἰδοῖος,ταμία,7,epithet,female,1.0,grave:5 | bread:2
+σκιόεις,μέγαρον,7,epithet,not_person,1.0,shadowy:5 | bound shadowy:1 | uproar shadowy:1
+λευκός,ἱστίον,7,epithet,not_person,1.0,white:5 | the sail:1 | sails:1
+ἐσθλός,ἑταῖρος,7,epithet,male,1.0,goodly:6 | trusty:1
+ἴφιος,μῆλον,7,epithet,not_person,0.86,goodly:6
+κακός,εἷμα,7,epithet,not_person,1.0,mean:5 | foul:1 | poor:1
+φίλος,πατρίς,7,epithet,not_person,1.0,dear:6 | glorious:1
+ἀντίθεος,ἑταῖρος,7,epithet,male,1.0,godlike:5 | my godlike:1 | like:1
+δῖος,ἠώς,7,epithet,not_person,1.0,bright:6 | aye:1
+ἀργιόδους,ὗς,7,epithet,not_person,1.0,white tusked:2 | slaughtered:1 | borne:1
+ἀεικής,ἔργον,7,epithet,not_person,1.0,shameful:3 | unseemly:2 | monstrous:1
+ἔισος,ναῦς,7,epithet,not_person,0.71,shapely:1 | horses:1 | when:1
+ἐρυθρός,οἶνος,7,epithet,not_person,1.0,red:7
+εὐρύς,πόντος,7,epithet,not_person,1.0,broad:6 | wide:1
+ἱερός,μένος,7,epithet,not_person,1.0,mighty:4 | strong mighty:2 | honored:1
+ἀμφικύπελλος,δέπας,7,epithet,not_person,1.0,two handled:5 | handled:1 | double:1
+ἐχέφρων,Πηνελόπεια,7,epithet,female,1.0,constant:6 | with:1
+ἀτρύγετος,πόντος,7,epithet,not_person,1.0,unresting:6 | the unresting:1
+μελιηδής,οἶνος,7,epithet,not_person,1.0,sweet:4 | honey sweet:2 | honey:1
+τερπικέραυνος,Ζεύς,7,epithet,male,0.86,hurls:2 | the thunderbolt:1 | hurls thunderbolt:1
+κυδάλιμος,Μενέλαος,7,epithet,male,1.0,glorious:7
+φίλος,τέκνον,7,epithet,generic,0.86,dear:6
+ἐρίδουπος,αἴθουσα,7,epithet,not_person,1.0,portico:4 | the portico:3
+δεξιτερός,χείρ,7,epithet,not_person,1.0,right:6 | his right:1
+διοτρεφής,Μενέλαος,7,epithet,male,1.0,fostered:5 | leader:1 | of:1
+διογενής,Ὀδυσσεύς,7,epithet,male,1.0,born:5 | wiles:1 | sacker:1
+καλός,πέδιλον,7,epithet,not_person,1.0,fair:5 | beautiful:2
+εἰκοστός,ἔτος,7,epithet,not_person,1.0,twentieth:7
+ἀγήνωρ,μνηστήρ,7,epithet,male,1.0,proud:6 | of:1
+ἱερός,ἴς,7,epithet,male,1.0,strong mighty:6 | strong:1
+εὐρύς,νῶτον,7,epithet,not_person,1.0,broad:7
+εὐσταθής,μέγαρον,7,epithet,not_person,1.0,well built:5 | built:1 | were:1
+λιγύς,φόρμιγξ,7,epithet,not_person,0.86,clear toned:4 | toned:1 | clear close:1
+πίων,μῆλον,7,epithet,not_person,1.0,fat:2 | his fat:2 | fatted:1
+Γερήνιος,ἱππότης,7,epithet,male,1.0,of gerenia:6 | gerenia:1
+μεγαλήτωρ,Ἀλκίνοος,7,epithet,male,1.0,great hearted:4 | of hearted:1 | great:1
+κλυτός,δῶμα,6,epithet,not_person,0.83,glorious:5
+φίλος,ἑταῖρος,6,epithet,male,1.0,dear:6
+φαεινός,θύρα,6,epithet,not_person,1.0,bright:6
+πατρίς,αἶα,6,epithet,not_person,1.0,native:2 | his native:2 | their native:1
+χρύσεος,δέπας,6,epithet,not_person,1.0,golden:3 | of gold:3
+καλός,πρόχοος,6,epithet,not_person,1.0,fair:6
+χρύσεος,πρόχοος,6,epithet,not_person,1.0,silver:3 | gold:2 | of gold:1
+ἀργύρεος,λέβης,6,epithet,not_person,1.0,silver:3 | gold:3
+ξεστός,τράπεζα,6,epithet,not_person,1.0,polished:6
+οὖλος,χλαῖνα,6,epithet,not_person,1.0,cloaks:5 | cloak cloak:1
+Θηβαῖος,Τειρεσίης,6,epithet,male,1.0,of theban:4 | the theban:1 | theban:1
+νηλής,χαλκός,6,epithet,not_person,1.0,pitiless:6
+χλωρός,δέος,6,epithet,not_person,1.0,pale:5 | wondrous:1
+κελαινός,αἷμα,6,epithet,not_person,1.0,dark:4 | black:2
+εὐήρης,ἐρετμόν,6,epithet,not_person,0.83,oar:2 | of:2 | shapely:1
+ἀριφραδής,σῆμα,6,epithet,not_person,0.83,manifest:4 | clear:1
+τανηλεγής,θάνατος,6,epithet,not_person,1.0,grievous:6
+σιγαλόεις,ῥῆγος,6,epithet,not_person,1.0,bright:6
+φιλήρετμος,Φαίαξ,6,epithet,male,1.0,lovers:5 | heavily:1
+ἀριδείκετος,Ἀλκίνοος,6,epithet,male,1.0,renowned:6
+εὐρύοπα,Ζεύς,6,epithet,male,1.0,borne:3 | wondrous:1 | afar hateful:1
+κρατερός,ἄλγος,6,epithet,not_person,1.0,grievous:4 | violent:2
+μάκαρ,θεός,6,epithet,male,1.0,blessed:3 | gods:1 | the:1
+στιβαρός,χείρ,6,epithet,not_person,1.0,strong:2 | stout:2 | heavy:1
+ἡδύς,ὕπνος,6,epithet,not_person,1.0,sweet:4 | sleep:1 | slumber:1
+εὐδείελος,Ἰθάκη,6,epithet,not_person,1.0,clear:3 | clear seen:2 | good:1
+ἀναιδής,μνηστήρ,6,epithet,male,1.0,shameless:6
+καλός,χρώς,6,epithet,not_person,1.0,fair:6
+ἐσθλός,κλέος,6,epithet,not_person,1.0,good:3 | fair:2 | brave:1
+δῖος,Λακεδαίμων,6,epithet,not_person,1.0,goodly:6
+θεοειδής,Τηλέμαχος,6,epithet,male,1.0,godlike:5 | the godlike:1
+ἀθάνατος,τις,6,contextual,male,1.0,of immortals:3 | the immortals:2 | immortals:1
+μέγας,κλέος,6,epithet,not_person,1.0,great:5 | greater:1
+πτολίπορθος,Ὀδυσσεύς,6,epithet,male,1.0,sacker:3 | cities:1 | sacker cities:1
+Ἀχαιός,τις,6,contextual,male,1.0,the achaeans:3 | of achaeans:3
+ἀπείρων,γαῖα,6,epithet,not_person,1.0,boundless:5 | and boundless:1
+πότνια,μήτηρ,6,epithet,female,1.0,honored:6
+Ὀλύμπιος,Ζεύς,6,epithet,male,1.0,olympian:3 | of olympian:2 | the olympian:1
+ἄλκιμος,ἔγχος,6,epithet,not_person,1.0,mighty:6
+νέος,τις,6,contextual,male,1.0,of youths:3 | the youths:2 | young men:1
+μακρός,κίων,6,epithet,not_person,1.0,tall:5 | high:1
+ὑψηλός,δόμος,6,epithet,not_person,1.0,lofty:4 | high:1 | inmost lofty:1
+καταθνητός,ἄνθρωπος,6,epithet,generic,1.0,mortal:4 | all mortal:1 | of mortal:1
+ποῖος,ἔπος,6,epithet,not_person,1.0,what:6
+ἀτρύγετος,ἅλς,5,epithet,not_person,0.8,unresting:4
+φαίδιμος,Ὀδυσσεύς,5,epithet,male,1.0,glorious:4 | noble:1
+κακός,πῆμα,5,epithet,not_person,1.0,mischief:4 | evil:1
+ἀργυρόηλος,θρόνος,5,epithet,not_person,1.0,silver studded:3 | silver:2
+δῖος,ἅλς,5,epithet,not_person,1.0,bright:5
+ἱερός,ἑκατόμβη,5,epithet,not_person,1.0,holy:3 | sacred:2
+ἀγανός,βέλος,5,epithet,not_person,1.0,gentle:5
+εὐρυμέτωπος,βοῦς,5,epithet,not_person,0.8,broad brow:1 | brow:1 | browed:1
+θῆλυς,γυνή,5,epithet,female,1.0,all:2 | of:1 | on:1
+φίλος,στῆθος,5,epithet,not_person,0.2,dread:1
+ποντοπόρος,ναῦς,5,epithet,not_person,1.0,seafaring:4 | sea faring:1
+μακρός,δόρυ,5,epithet,not_person,1.0,long:4 | spears:1
+μέγας,ὄρος,5,epithet,not_person,1.0,great:4 | high:1
+λιπαρός,πούς,5,epithet,not_person,1.0,shining:5
+εὐρύς,Κρήτη,5,epithet,not_person,1.0,broad:4 | broad has:1
+τελήεις,ἑκατόμβη,5,epithet,not_person,1.0,that bring:2 | that wilt:1 | offer:1
+λιπαρός,κρήδεμνον,5,epithet,not_person,1.0,shining:4 | bright:1
+ἠγάθεος,Πύλος,5,epithet,not_person,1.0,sacred:5
+ἐπήρετμος,ναῦς,5,epithet,not_person,0.8,oars:3 | oared:1
+ἱππόβοτος,Ἄργος,5,epithet,not_person,1.0,horse pasturing:5
+θεοειδής,Θεοκλύμενος,5,epithet,male,1.0,godlike:4 | the godlike:1
+χάλκεος,ἔγχος,5,epithet,not_person,1.0,bronze:3 | of bronze:2
+εὔθρονος,ἠώς,5,epithet,not_person,1.0,throned:3 | fair throned:2
+λάινος,οὐδός,5,epithet,not_person,1.0,stone:3 | of stone:1 | threshold stone:1
+ἐσθλός,πατήρ,5,epithet,male,1.0,noble:5
+ποιητός,τέγος,5,epithet,not_person,0.8,built:2 | well:1 | of:1
+λυγρός,εἷμα,5,epithet,not_person,1.0,miserable:3 | mean:2
+χρύσεος,Ἀφροδίτη,5,epithet,female,1.0,golden:5
+καθαρός,εἷμα,5,epithet,not_person,1.0,clean:5
+νημερτής,γέρων,5,epithet,male,1.0,unerring:4 | old:1
+αἰδοῖος,γυνή,5,epithet,female,1.0,honored:5
+κακός,τις,5,contextual,male,1.0,harm:1 | fellow:1 | evil:1
+ἐπιχθόνιος,ἄνθρωπος,5,epithet,generic,0.8,upon earth:1 | earth:1 | among:1
+Ἀχαιός,ὅς,5,contextual,male,1.0,of achaeans:3 | the achaeans:2
+ὀλοός,μοῖρα,5,epithet,not_person,1.0,fell:4 | deadly:1
+φίλος,ξένος,5,epithet,male,1.0,friend beloved:1 | dear:1 | stranger:1
+δολιχόσκιος,ἔγχος,5,epithet,not_person,1.0,long:4 | aloft:1
+παχύς,χείρ,5,epithet,not_person,1.0,strong:3 | high stout:1 | stout:1
+δῖος,Καλυψώ,5,epithet,female,1.0,beautiful:4 | that bright:1
+ἀμφίαλος,Ἰθάκη,5,epithet,not_person,1.0,sea girt:4 | seagirt:1
+μέγας,τόξον,5,epithet,not_person,0.8,great:4
+ποικιλομήτης,Ὀδυσσεύς,5,epithet,male,1.0,crafty:4 | minded:1
+μέγας,λαῖτμα,5,epithet,not_person,1.0,great:4 | huge:1
+τρητός,λέχος,4,epithet,not_person,1.0,corded:2 | sleep corded:1 | the corded:1
+μαλακός,ἔπος,4,epithet,not_person,1.0,gentle:4
+αὐδήεις,θεός,4,epithet,female,1.0,tressed:2 | speech:2
+ὀξύς,φάσγανον,4,epithet,not_person,1.0,sharp:3 | wide:1
+ἄσπετος,κρέας,4,epithet,not_person,1.0,abundant:4
+ἐυκνήμις,ἑταῖρος,4,epithet,male,1.0,well greaved:2 | bands greaved:1 | greaved:1
+περίσκεπτος,χῶρος,4,epithet,not_person,1.0,outlook:3 | of outlook:1
+ἐσθλός,φάρμακον,4,epithet,not_person,1.0,potent:2 | of healing:1 | healing:1
+μακρός,Ὄλυμπος,4,epithet,not_person,1.0,high:4
+δαιδάλεος,θρόνος,4,epithet,not_person,1.0,chair:1 | studded:1 | wrought tears:1
+καλός,ῥῆγος,4,epithet,not_person,1.0,fair:4
+μέγας,τρίπους,4,epithet,not_person,1.0,great:3 | large:1
+καρτερός,ὅρκος,4,epithet,not_person,1.0,mighty:4
+ἀγελαῖος,βοῦς,4,epithet,not_person,0.75,droves:1 | ready:1 | herd:1
+ἀνάρσιος,ἀνήρ,4,epithet,male,0.75,cruel:2 | foemen:1
+τελεσφόρος,ἐνιαυτός,4,epithet,not_person,1.0,full:3 | full course:1
+ὑψόροφος,οἶκος,4,epithet,not_person,1.0,high roofed:3 | roofed:1
+ἐπαινός,Περσεφόνεια,4,epithet,female,1.0,dread:3 | soothsaying:1
+ἀμενηνός,κάρηνον,4,epithet,not_person,1.0,powerless:4
+μέγας,φᾶρος,4,epithet,not_person,1.0,long:2 | great:2
+ἴκμενος,οὖρος,4,epithet,not_person,1.0,eyed:2 | that:1 | aid:1
+ὑπερφίαλος,ἀνήρ,4,epithet,male,1.0,insolent:2 | proud:1 | overweening:1
+Ἀχαιός,ἄριστος,4,epithet,male,1.0,of achaeans:4
+ἀργαλέος,δεσμός,4,epithet,not_person,1.0,grievous:2 | hard:1 | bitter:1
+γναμπτός,μέλος,4,epithet,not_person,1.0,supple:3 | his supple:1
+εὐρύς,Τροία,4,epithet,not_person,1.0,wide:2 | broad land:1 | wide land:1
+Ἀργεῖος,ἄριστος,4,epithet,male,1.0,of argives:3 | argives:1
+αἰπός,πόλις,4,epithet,not_person,1.0,lofty:4
+μέγας,πέτρα,4,epithet,not_person,1.0,great:4
+μέλας,ὕδωρ,4,epithet,not_person,0.75,black:2 | dark:1
+εὐπλόκαμος,νύμφη,4,epithet,female,0.75,tressed:2 | fair tressed:1
+νήδυμος,ὕπνος,4,epithet,not_person,1.0,sweet:4
+ὑψίκομος,δρῦς,4,epithet,not_person,1.0,high crested:4
+θνητός,βροτός,4,epithet,generic,1.0,mortal:4
+μέσος,πόντος,4,epithet,not_person,1.0,the midst:4
+παντοῖος,ἀρετή,4,epithet,not_person,1.0,in all:2 | every:1 | manifold:1
+ἐυπλυνής,φᾶρος,4,epithet,not_person,1.0,newly washed:2 | well washed:1 | washed:1
+ἀεικής,πήρα,4,epithet,not_person,1.0,miserable:4
+ἐσθλός,ἀνήρ,4,epithet,male,1.0,trusty:1 | worthy:1 | noble:1
+κυδάλιμος,υἱός,4,epithet,male,1.0,glorious:4
+τηλεδαπός,ξένος,4,epithet,male,1.0,afar:1 | who:1 | strange:1
+ἀμβρόσιος,νύξ,4,epithet,not_person,1.0,immortal:4
+μέσος,Ἄργος,4,epithet,not_person,1.0,mid:4
+χρύσεος,ἄλεισον,4,epithet,not_person,1.0,golden:3 | of gold:1
+φίλος,μήτηρ,4,epithet,female,1.0,dear:3 | own:1
+ἐυκτίμενος,οἶκος,4,epithet,not_person,1.0,built:3 | well built:1
+ὑγρός,κέλευθος,4,epithet,not_person,1.0,watery:3 | swift:1
+κραναός,Ἰθάκη,4,epithet,not_person,1.0,rocky:4
+φίλος,τέκος,4,epithet,unlabeled,1.0,dear:4
+στυγερός,γάμος,4,epithet,not_person,1.0,hateful:4
+σιγαλόεις,ὑπερῷον,4,epithet,not_person,1.0,bright:4
+δῖος,Εὔμαιος,4,epithet,unlabeled,1.0,goodly:2 | goodly as:1 | now:1
+Ἀργεῖος,Ἑλένη,4,epithet,female,1.0,argive:3 | nay argive:1
+κεῖνος,ἀνήρ,4,epithet,male,1.0,that:2 | he:1 | the:1
+γλαφυρός,φόρμιγξ,4,epithet,not_person,1.0,hollow:4
+δεξιός,ὦμος,4,epithet,not_person,1.0,right:3 | the right:1
+πατρώιος,ξένος,4,epithet,male,1.0,ancestral:1 | father's:1 | fathers:1
+μακρός,δένδρεον,4,epithet,not_person,1.0,tall:4
+αἰδοῖος,ξένος,4,epithet,male,1.0,honored:2 | reverend:2
+ὀτρηρός,θεράπων,4,epithet,male,1.0,busy:4
+θνητός,ἄνθρωπος,4,epithet,generic,1.0,mortal:3 | mortals:1
+κλυτός,πατήρ,4,epithet,male,1.0,glorious:1 | guileful:1 | murderer:1
+περικλυτός,ἀοιδός,4,epithet,male,1.0,famous:4
+φίλος,μαῖα,4,epithet,unlabeled,1.0,dear:4
+εὐρύς,κλέος,4,epithet,not_person,1.0,well:1 | wide spread:1 | abroad:1
+σκηπτοῦχος,βασιλεύς,4,epithet,male,1.0,sceptred:3 | fostered:1
+ἀγακλυτός,δῶμα,4,epithet,not_person,1.0,glorious:3 | strong glorious:1
+ἐσθλός,πόσις,4,epithet,male,1.0,noble:3 | eminent noble:1
+λευκώλενος,Ναυσικάα,4,epithet,female,1.0,white armed:4
+λισσός,πέτρα,3,epithet,not_person,1.0,the:1 | cliff:1 | rock:1
+κακός,βουλή,3,epithet,not_person,1.0,evil:3
+αἰπύς,πτολίεθρον,3,epithet,not_person,1.0,steep:2 | lofty:1
+ἠλίβατος,πέτρα,3,epithet,not_person,1.0,sheer:2 | towering:1
+παιπαλόεις,σκοπιά,3,epithet,unlabeled,1.0,rock:1 | rugged:1 | rugged point:1
+ὑψηλός,ὄρος,3,epithet,not_person,1.0,lofty:2 | high:1
+πολυβενθής,λιμήν,3,epithet,not_person,1.0,deep:3
+εὐπλόκαμος,Κίρκη,3,epithet,female,0.67,dread:2
+τρίτος,ἦμαρ,3,epithet,not_person,1.0,third:3
+εὐπλόκαμος,ἠώς,3,epithet,not_person,1.0,fair tressed:2 | fair:1
+ἐρικυδής,δαίς,3,epithet,not_person,1.0,glorious:3
+χαλκήρης,κυνέη,3,epithet,not_person,1.0,brazen:1 | bronze:1 | of bronze:1
+καλός,ὄψ,3,epithet,not_person,1.0,sweet:3
+ἀργυρόηλος,ξίφος,3,epithet,not_person,1.0,silver:2 | silver studded:1
+κακός,ἦμαρ,3,epithet,not_person,1.0,evil:3
+καλός,θρόνος,3,epithet,not_person,1.0,beautiful:2 | richly:1
+πορφύρεος,ῥῆγος,3,epithet,not_person,1.0,of purple:2 | purple:1
+ἀργύρεος,κρατήρ,3,epithet,not_person,1.0,of silver:1 | silver:1 | cheeked:1
+χρύσεος,κύπελλον,3,epithet,unlabeled,1.0,golden:3
+καλός,χλαῖνα,3,epithet,not_person,1.0,fair:3
+λευκός,ἄλφιτον,3,epithet,not_person,1.0,white:2 | white ivy:1
+λεπτός,φᾶρος,3,epithet,not_person,1.0,finely woven:1 | fine:1 | finely:1
+ἀστερόεις,οὐρανός,3,epithet,not_person,1.0,starry:3
+δειλός,βροτός,3,epithet,generic,1.0,wretched:3
+ἠερόεις,ζόφος,3,epithet,unlabeled,1.0,murky:3
+πολιός,θάλασσα,3,epithet,not_person,1.0,grey:2 | sea:1
+καλός,ἱερόν,3,epithet,unlabeled,1.0,goodly:3
+λιπαρός,γῆρας,3,epithet,not_person,1.0,sleek:2 | old:1
+εὔπωλος,Ἴλιος,3,epithet,not_person,1.0,famed:2 | hollow:1
+μέγας,πένθος,3,epithet,not_person,1.0,great:3
+ἀγαυός,Περσεφόνεια,3,epithet,female,0.67,august:1 | the head:1
+λευκός,ὀστέον,3,epithet,not_person,1.0,white:2 | bones:1
+ἄριστος,βουλή,3,epithet,not_person,1.0,the best:3
+πορφύρεος,κῦμα,3,epithet,not_person,1.0,dark:3
+ἀγλαός,τέκνον,3,epithet,generic,1.0,glorious:2 | goodly:1
+φίλος,ἀνήρ,3,epithet,male,1.0,own:1 | love:1 | beloved:1
+λευκώλενος,Ἀρήτη,3,epithet,unlabeled,1.0,white armed:3
+ἔισος,φρήν,3,epithet,not_person,0.67,the:1 | excellest:1
+μέλας,γαῖα,3,epithet,not_person,1.0,black:2 | dark:1
+ἐσθλός,φρήν,3,epithet,not_person,1.0,understanding:2 | thee:1
+ἀργαλέος,ἄνεμος,3,epithet,not_person,1.0,cruel:3
+καλός,πῶυ,3,epithet,not_person,1.0,fair:3
+οὐλόμενος,ἄλοχος,3,epithet,female,1.0,accursed:3
+κουρίδιος,πόσις,3,epithet,male,1.0,wedded:2 | husband:1
+νήπιος,παῖς,3,epithet,male,1.0,babe:1 | a child:1 | child:1
+δῖος,Ὀρέστης,3,epithet,male,1.0,goodly:3
+ἀμύμων,Ἀντίλοχος,3,epithet,unlabeled,1.0,peerless:3
+ἄαπτος,χείρ,3,epithet,not_person,1.0,invincible:3
+ἐυκνήμις,Ἀχαιός,3,epithet,male,1.0,well greaved:3
+αἰνός,δηιοτής,3,epithet,unlabeled,1.0,dread:2 | awful:1
+ἀσφόδελος,λειμών,3,epithet,not_person,1.0,field:1 | wild:1 | of:1
+νήπιος,τέκνον,3,epithet,generic,1.0,little:3
+πλείων,δεσμός,3,epithet,not_person,1.0,bind:1 | fast:1 | more:1
+κυάνεος,νεφέλη,3,epithet,not_person,0.67,away:1 | black:1
+κοῖλος,σπέος,3,epithet,not_person,1.0,hollow:2 | vaulted:1
+ἀπήμων,οὖρος,3,epithet,not_person,0.67,gentle:1 | immortal:1
+μέγας,τροχός,3,epithet,unlabeled,1.0,great:3
+μέγας,κῦδος,3,epithet,not_person,1.0,great:3
+Ἀχαιός,κῦδος,3,epithet,not_person,1.0,of achaeans:3
+δεινός,Χάρυβδις,3,epithet,female,1.0,to dread:2 | dread:1
+ἀμφίρυτος,νῆσος,3,epithet,not_person,1.0,girt:2 | sea girt:1
+μέλας,νύξ,3,epithet,not_person,1.0,black:3
+ἕλιξ,βοῦς,3,epithet,not_person,1.0,sleek:3
+λευκός,κρῖ,3,epithet,not_person,1.0,white:3
+πρυμνός,ναῦς,3,epithet,not_person,1.0,stern:2 | the stern:1
+ὀλοός,ἄνεμος,3,epithet,not_person,1.0,direful:3
+εὐπλόκαμος,Καλυψώ,3,epithet,female,1.0,tressed:3
+ἀλεγεινός,κῦμα,3,epithet,not_person,1.0,grievous:3
+τανύφυλλος,ἐλαία,3,epithet,not_person,1.0,long leafed:3
+ἀγαυός,Φαίαξ,3,epithet,male,1.0,lordly:3
+καταπρηνής,χείρ,3,epithet,not_person,0.67,flat:2
+δολιχήρετμος,Φαίαξ,3,epithet,male,1.0,long:2 | famed:1
+ναυσικλυτός,ἀνήρ,3,epithet,male,1.0,famed:1 | oars:1 | long oars:1
+φίλος,γόνυ,3,epithet,not_person,0.33,dear:1
+χαλκήρης,δόρυ,3,epithet,not_person,0.67,bronze tipped:1 | bronze:1
+ἀγλαός,ἔργον,3,epithet,not_person,1.0,glorious:3
+κακός,οἶτος,3,epithet,not_person,1.0,evil:3
+ῥωγαλέος,πήρα,3,epithet,not_person,1.0,twisted:3
+σχέτλιος,ἔργον,3,epithet,not_person,1.0,reckless:1 | own reckless:1 | cruel:1
+ξένιος,τράπεζα,3,epithet,not_person,1.0,hospitable:3
+ὠκύπορος,ναῦς,3,epithet,not_person,1.0,swift:2 | shapely swift:1
+ἀλλοδαπός,ἀνήρ,3,epithet,male,1.0,foreign:1 | alien:1 | another:1
+Αἰγύπτιος,ἀνήρ,3,epithet,male,1.0,of egypt:2 | the egyptians:1
+ξένιος,Ζεύς,3,epithet,male,1.0,stranger's god:2 | god:1
+ἀγαθός,φρήν,3,epithet,not_person,1.0,understanding:3
+παιπαλόεις,Σάμος,3,epithet,unlabeled,1.0,rugged:3
+δουρικλειτός,Μενέλαος,3,epithet,male,1.0,famed:1 | famous spearman:1 | famous:1
+ἐσθλός,κειμήλιον,3,epithet,unlabeled,1.0,goodly:2 | rich:1
+ἐρίγδουπος,πόσις,3,epithet,male,1.0,loud thundering:2 | thundering:1
+ποικίλος,ἅρμα,3,epithet,unlabeled,1.0,inlaid:3
+κάλλιμος,δῶρον,3,epithet,not_person,1.0,beautiful:2 | goodly:1
+ἴσος,ναῦς,3,epithet,not_person,1.0,since:1 | faring:1 | rejoicing:1
+καλός,πρόσωπον,3,epithet,unlabeled,1.0,bright:1 | fair beautiful:1 | comely:1
+οὐλόμενος,γαστήρ,3,epithet,not_person,1.0,cursed:1 | ravening:1 | accursed plague:1
+κακός,κῆδος,3,epithet,not_person,0.67,sore:1 | evil:1
+ἀργυρότοξος,Ἀπόλλων,3,epithet,male,1.0,silver bow:3
+ἀλλόθροος,ἄνθρωπος,3,epithet,generic,1.0,strange:3
+ἡδύποτος,οἶνος,3,epithet,not_person,1.0,sweet:3
+δαίφρων,Πόλυβος,3,epithet,unlabeled,1.0,wise:2 | of wise:1
+ἄριστος,ἀνήρ,3,epithet,male,1.0,the best:3
+ἀκαχμένος,ἔγχος,3,epithet,not_person,1.0,tipped:2 | swift tipped:1
+ἄμφω,φάος,3,epithet,not_person,1.0,both:2 | two:1
+καλός,φάος,3,epithet,not_person,1.0,beautiful:3
+τεός,δῶμα,3,epithet,not_person,1.0,thy:3
+μέγας,νεῖκος,3,epithet,not_person,1.0,great:3
+περικλυτός,ἄστυ,3,epithet,not_person,1.0,famous:2 | glorious:1
+τεός,πατήρ,3,epithet,male,1.0,thy:3
+πτωχός,ἐναλίγκιος,3,epithet,not_person,1.0,of:1 | beggar:1 | staff:1
+λευγαλέος,ἐναλίγκιος,3,epithet,not_person,1.0,woeful:3
+ἄρειος,τεῦχος,3,epithet,not_person,1.0,of:1 | away:1 | battle:1
+ὑπέρθυμος,θεράπων,3,epithet,male,1.0,proud:3
+περικαλλής,δῶρον,3,epithet,not_person,1.0,beautiful:2 | beauteous:1
+θεῖος,βασιλεύς,3,epithet,male,1.0,divine:2 | godlike:1
+ὑπέρβιος,ὕβρις,3,epithet,not_person,1.0,overweening:2 | shambling:1
+δακρυόεις,γόος,3,epithet,not_person,1.0,tearful:3
+δύστηνος,ξένος,3,epithet,male,1.0,wretched:1 | stranger:1 | hapless:1
+ἀργός,κύων,3,epithet,not_person,1.0,swift:3
+θεσπέσιος,χάρις,3,epithet,not_person,1.0,wondrous:3
+πατρώιος,ἑταῖρος,3,epithet,male,1.0,father's:2 | of father's:1
+ταλαπείριος,ξένος,3,epithet,male,1.0,sore tried:2 | sore tired:1
+μέγας,ὄις,3,epithet,not_person,1.0,great:2 | large:1
+ψυχρός,ὕδωρ,3,epithet,not_person,1.0,cold:3
+ἀγακλειτός,βασίλεια,3,epithet,female,1.0,glorious:3
+ἄσχετος,Τηλέμαχος,3,epithet,male,1.0,unrestrained:2 | unrestrained daring:1
+δολιχός,ὁδός,3,epithet,not_person,1.0,long:2 | far:1
+εὔξεστος,δίφρος,3,epithet,not_person,1.0,polished:2 | polished glorious:1
+ὑψηλός,θύρα,3,epithet,not_person,1.0,polished lofty:1 | lofty:1 | in:1
+εὐρύς,ὦμος,3,epithet,not_person,1.0,broad:3
+πλησίος,ἄλλος,3,epithet,male,1.0,neighbor:3
+ἁγνός,Ἄρτεμις,3,epithet,female,0.67,pure:1 | famous:1
+κεδνός,ἀμφίπολος,3,epithet,female,1.0,handmaid:2 | knees:1
+θυμαλγής,λώβη,3,epithet,unlabeled,1.0,bitter:2 | grievous:1
+ὑλήεις,Ζάκυνθος,3,epithet,unlabeled,1.0,wooded:3
+τέτρατος,ἔτος,3,epithet,not_person,1.0,the fourth:2 | fourth:1
+πολυδάκρυτος,γόος,3,epithet,not_person,1.0,tearful:3
+πορφύρεος,χλαῖνα,3,epithet,not_person,1.0,purple:3
+ὀνομαστός,Κακοίλιος,3,epithet,unlabeled,1.0,be named:2 | named:1
+πολύκλυστος,πόντος,3,epithet,not_person,1.0,surging:3
+δολιχήρετμος,ναῦς,3,epithet,not_person,1.0,long oared:3
+πέπνυμαι,ἀνήρ,3,epithet,male,1.0,discreet:1 | wisdom:1 | wise:1
+θερμός,δάκρυον,3,epithet,not_person,1.0,hot:3
+λευκός,ὀδών,3,epithet,not_person,1.0,white:3
+αἰπύς,ὄρος,3,epithet,not_person,0.67,steep:1 | swift:1
+περίφρων,Εὐρύκλεια,3,epithet,unlabeled,0.67,wise:2
+πολύτρητος,σπόγγος,3,epithet,unlabeled,1.0,porous:3
+ἄγριος,ἀνήρ,3,epithet,male,1.0,cruel:1 | savage man:1 | savage:1
+δῖος,ὁ,3,contextual,female,1.0,beautiful:2 | fair:1
+ἐρίηρος,ἀοιδός,3,epithet,male,1.0,good:3
+ὑπέρτερος,κρέας,3,epithet,not_person,1.0,outer:3
+εὔδμητος,τοῖχος,3,epithet,unlabeled,1.0,well built:2 | well:1
+καρτερός,ἀνήρ,3,epithet,male,1.0,mighty:3
+πολιός,σίδηρος,3,epithet,not_person,1.0,grey:2 | gray:1
+ὠκύς,βέλος,3,epithet,not_person,1.0,swift:3
+καμπύλος,τόξον,3,epithet,not_person,1.0,curved:2 | our curved:1
+καλός,τεῦχος,3,epithet,not_person,1.0,beautiful:3
+ὀξύς,δόρυ,3,epithet,not_person,1.0,sharp:3
+τεός,ὀφθαλμός,3,epithet,unlabeled,1.0,thine own:2 | own:1
+μεγαλήτωρ,Ὀδυσσεύς,3,epithet,male,1.0,great:2 | hearted:1
+καλός,φᾶρος,3,epithet,not_person,1.0,fair:3
+πυκινός,λέχος,3,epithet,not_person,1.0,stout:2 | stout built:1
+μακρός,κῦμα,3,epithet,not_person,1.0,long:3
+ἐυκτίμενος,πτολίεθρον,3,epithet,not_person,1.0,well built:2 | built:1
+ἐσθλός,Ὀδυσσεύς,3,epithet,male,1.0,noble:2 | goodly:1
+ὠκύς,ἵππος,3,epithet,not_person,1.0,swift:3
+ἀγαπητός,παῖς,3,epithet,male,1.0,well loved:3
+πολύδεσμος,σχεδία,3,epithet,not_person,1.0,bound:2 | stoutly bound:1
+εὐρύς,σπέος,3,epithet,not_person,1.0,wide:3
+μέλας,οἶνος,3,epithet,not_person,1.0,dark:3
+παντοῖος,ἄνεμος,3,epithet,not_person,1.0,all manner:3
+κλυτός,Ἐννοσίγαιος,3,epithet,male,1.0,the:1 | the earth:1 | shaker:1
+ὑγρός,ἔλαιον,3,epithet,not_person,1.0,soft:3
+δαίφρων,Ἀλκίνοος,3,epithet,male,1.0,wise:3
+περικλυτός,ἀμφιγύεις,3,epithet,male,1.0,famous god:3
+μηκάς,αἴξ,3,epithet,not_person,1.0,goats:3
+μέγας,θυρεός,3,epithet,unlabeled,1.0,great:3
+νηλής,θυμός,3,epithet,not_person,1.0,pitiless:3
+μυρίος,ὄνειαρ,2,contextual,not_person,1.0,boundless:1 | in abundance:1
+Ἀργεῖος,ναῦς,2,contextual,not_person,1.0,of argives:2
+Ἀχαιός,νόστος,2,contextual,not_person,1.0,of achaeans:2
+πατρίς,ἄρουρα,2,contextual,not_person,1.0,our native:1 | native:1
+ἀμύμων,θυμός,2,contextual,not_person,1.0,goodly:1 | noble:1
+κακός,δαίμων,2,contextual,not_person,1.0,cruel:2
+κλυτός,λιμήν,2,contextual,not_person,1.0,goodly:2
+προβλής,ἀκτή,2,contextual,not_person,1.0,projecting:2
+ἴφθιμος,θυγάτηρ,2,contextual,female,1.0,goodly:1 | noble:1
+ἐπηρεφής,πέτρα,2,contextual,not_person,1.0,beetling:1 | are beetling:1
+φαεσίμβροτος,ἠέλιος,2,contextual,not_person,1.0,mortals:1 | give light:1
+ναύλοχος,λιμήν,2,contextual,not_person,1.0,our:1 | ships:1
+πυκνός,δρυμός,2,contextual,unlabeled,0.5,thick:1
+χάλκεος,δόρυ,2,contextual,not_person,0.5,bronze:1
+δεινός,πέλωρον,2,contextual,unlabeled,1.0,monstrous:1 | pale:1
+μέγας,θηρίον,2,contextual,unlabeled,1.0,mighty:2
+ξεστός,λᾶας,2,contextual,not_person,1.0,of polished:1 | polished:1
+κακός,φάρμακον,2,contextual,not_person,1.0,evil:1 | of ill:1
+λυγρός,φάρμακον,2,contextual,not_person,1.0,baneful:1 | are baneful:1
+μέγας,ἄχος,2,contextual,not_person,1.0,great:2
+περιμήκης,ῥάβδος,2,contextual,not_person,1.0,long:2
+θνητός,ἀνήρ,2,contextual,male,1.0,mortal:2
+ὑλήεις,νῆσος,2,contextual,not_person,1.0,wooded:1 | aslant:1
+ὀξύς,ἄορ,2,contextual,not_person,1.0,sharp:2
+περικαλλής,εὐνή,2,contextual,not_person,1.0,beautiful:2
+πότνια,Κίρκη,2,contextual,female,1.0,queenly:2
+μέγας,ἀνήρ,2,contextual,male,1.0,taller:1 | tall:1
+τραχύς,Ἰθάκη,2,contextual,not_person,1.0,rugged:2
+ἱερός,δῶμα,2,contextual,not_person,1.0,sacred:2
+τανυήκης,ἄορ,2,contextual,not_person,1.0,draw:1 | drew:1
+παχύς,μηρός,2,contextual,not_person,1.0,long stout:2
+ἄσπετος,κρέα,2,contextual,unlabeled,1.0,abundant:2
+ἀλαός,μάντις,2,contextual,male,1.0,blind:2
+εὐρώεις,δόμος,2,contextual,not_person,1.0,dank:2
+παμμέλας,ὄις,2,contextual,not_person,1.0,wholly black:1 | black:1
+νεκρός,ἔθνος,2,contextual,not_person,1.0,of dead:1 | of:1
+μέλας,θῆλυς,2,contextual,not_person,1.0,black:2
+ἴφθιμος,ᾍδης,2,contextual,unlabeled,1.0,mighty:2
+ἀργύφεος,φᾶρος,2,contextual,not_person,1.0,white:2
+χαρίες,φᾶρος,2,contextual,not_person,1.0,beautiful:2
+καλός,ζώνη,2,contextual,not_person,1.0,fair:2
+χρύσεος,ζώνη,2,contextual,not_person,1.0,of gold:2
+μακρός,κλῖμαξ,2,contextual,not_person,1.0,long:2
+πλησίστιος,οὖρος,2,contextual,not_person,0.0,
+βαθύρροος,Ὠκεανός,2,contextual,not_person,1.0,flowing:1 | deep flowing:1
+στεῖρα,βοῦς,2,contextual,not_person,1.0,barren:2
+κελαινεφής,αἷμα,2,contextual,not_person,1.0,dark:2
+χαλκήρης,ἐγχείη,2,contextual,unlabeled,1.0,bronze:2
+κακός,αἶσα,2,contextual,unlabeled,1.0,evil:2
+στυγερός,ἔπος,2,contextual,not_person,1.0,sad:2
+ἱρός,Ἴλιος,2,contextual,not_person,1.0,sacred:2
+χρύσεος,σκῆπτρον,2,contextual,unlabeled,1.0,golden:2
+ἀτερπής,χῶρος,2,contextual,not_person,1.0,is no:1 | cheerless:1
+ἀμύμων,μάντις,2,contextual,male,1.0,blameless:2
+ἰοειδής,πόντος,2,contextual,not_person,1.0,violet:2
+ἀλλότριος,ναῦς,2,contextual,not_person,1.0,another's:2
+ἀντίθεος,ἄλοχος,2,contextual,female,1.0,godlike:2
+τεός,μέγαρον,2,contextual,not_person,1.0,thy:2
+φοινικοπάρῃος,ναῦς,2,contextual,not_person,1.0,purple cheeks:2
+φαίδιμος,ὦμος,2,contextual,not_person,1.0,thy stout:1 | stout:1
+ὄλβιος,λαός,2,contextual,generic,1.0,prosperity:2
+ἁμός,γῆ,2,contextual,unlabeled,1.0,my own:2
+μνηστός,ἄλοχος,2,contextual,female,1.0,wife:1 | wedded:1
+οἰνόπεδος,ἀλωή,2,contextual,not_person,1.0,vineyard:2
+κρυερός,γόος,2,contextual,not_person,1.0,chill:1 | of:1
+δινήεις,ποταμός,2,contextual,not_person,1.0,eddying:2
+ἴσος,κῦμα,2,contextual,not_person,1.0,like:2
+Ἰφικληεῖος,βία,2,contextual,not_person,1.0,of iphicles:1 | iphicles:1
+τιμήεις,χρυσός,2,contextual,not_person,1.0,price:1 | precious:1
+θέσκελος,ἔργον,2,contextual,not_person,1.0,wondrous:2
+κύδιστος,Ἀτρείδης,2,contextual,unlabeled,1.0,glorious:2
+ἀμέγαρτος,ἀυτμή,2,contextual,unlabeled,1.0,furious:2
+οἴκτιστος,θάνατος,2,contextual,not_person,1.0,pitiful:1 | most piteous:1
+ἀφνειός,ἀνήρ,2,contextual,male,1.0,rich:1 | wealthy:1
+ποδώκης,Αἰακίδης,2,contextual,unlabeled,1.0,swift footed:1 | asphodel:1
+ἀμύμων,Πηλεύς,2,contextual,unlabeled,1.0,noble:1 | noble touching:1
+γύναιος,δῶρον,2,contextual,not_person,1.0,woman:1 | woman's:1
+κυδρός,παράκοιτις,2,contextual,female,1.0,glorious:1 | noble:1
+ἀγλαόκαρπος,μηλέα,2,contextual,unlabeled,1.0,bright:2
+γλυκύς,συκῆ,2,contextual,unlabeled,1.0,sweet:2
+σκιόεις,νέφος,2,contextual,unlabeled,0.5,shadowy:1
+κακός,μόρος,2,contextual,unlabeled,1.0,evil:2
+πρότερος,ἀνήρ,2,contextual,male,1.0,former:1 | former days:1
+θεσπέσιος,ἠχή,2,contextual,unlabeled,0.5,wondrous:1
+εὐρύπορος,θάλασσα,2,contextual,not_person,1.0,broad:2
+λιγυρός,ἀοιδή,2,contextual,not_person,1.0,clear toned:1 | clear:1
+τρήρων,πέλεια,2,contextual,unlabeled,1.0,timorous:1 | timid:1
+ἠεροειδής,σπέος,2,contextual,not_person,1.0,dim:1 | shadowy:1
+μέλας,θάνατος,2,contextual,not_person,1.0,black:1 | fate black:1
+μέγας,κῆτος,2,contextual,unlabeled,1.0,greater:1 | great:1
+δῖος,Χάρυβδις,2,contextual,female,1.0,divine:2
+ὀλοός,Χάρυβδις,2,contextual,female,1.0,fell:1 | way baneful:1
+νηνέμιος,γαλήνη,2,contextual,unlabeled,1.0,a:1 | windless:1
+ὠκύαλος,ναῦς,2,contextual,not_person,1.0,swift:2
+κρατερός,βία,2,contextual,not_person,1.0,brutal:2
+κλυτός,τεῦχος,2,contextual,not_person,1.0,glorious:2
+ἄγραυλος,βοῦς,2,contextual,not_person,1.0,steading:1 | farmstead:1
+καλός,βοῦς,2,contextual,not_person,1.0,fair:2
+Αἰαῖος,Κίρκη,2,contextual,female,1.0,of aeaean:2
+τερψίμβροτος,ἠέλιος,2,contextual,not_person,1.0,joy mortals:1 | gives mortals:1
+λαρός,δόρπον,2,contextual,unlabeled,1.0,savoury:2
+δυσαής,Ζέφυρος,2,contextual,unlabeled,1.0,blustering:1 | blowing:1
+κακός,ἀτασθαλία,2,contextual,unlabeled,1.0,blind:1 | wanton:1
+ζαής,ἄνεμος,2,contextual,not_person,0.5,strong:1
+θεσπέσιος,λαῖλαψ,2,contextual,unlabeled,1.0,wondrous:2
+γναμπτός,ἄγκιστρον,2,contextual,unlabeled,1.0,bent:2
+ἐρῆμος,νῆσος,2,contextual,not_person,1.0,desert:2
+ἀμφιέλισσα,ναῦς,2,contextual,not_person,1.0,curved:2
+εὔκομος,Καλυψώ,2,contextual,female,1.0,fair haired:1 | faired haired:1
+ὀπταλέος,κρέας,2,contextual,not_person,1.0,roast:1 | roast meats:1
+ἕβδομος,ἦμαρ,2,contextual,not_person,1.0,seventh:1 | six seventh:1
+χαλκοβατής,δῶμα,2,contextual,not_person,0.5,brazen:1
+κελαινεφής,Ζεύς,2,contextual,male,1.0,dark:2
+φίλος,θυμός,2,contextual,not_person,0.5,dear:1
+φίλος,δῶρον,2,contextual,not_person,1.0,friendship:1 | of friendship:1
+πολύφλοισβος,θάλασσα,2,contextual,not_person,1.0,loud:1 | loud sounding:1
+ἠριγένεια,ἠώς,2,contextual,not_person,1.0,early:2
+ἐπήρατος,ἄντρον,2,contextual,not_person,0.5,pleasant:1
+ἠεροειδής,ἄντρον,2,contextual,not_person,1.0,shadowy:2
+ἱερός,ἄντρον,2,contextual,not_person,1.0,sacred:2
+εὔζυγος,ναῦς,2,contextual,not_person,1.0,benched:2
+μεγάθυμος,Ἀθήνη,2,contextual,female,1.0,great hearted:2
+ἄσπετος,δῶρον,2,contextual,not_person,1.0,gifts:1 | counting:1
+ὑφαντός,ἐσθής,2,contextual,not_person,1.0,woven:1 | raiment:1
+περικαλλής,ναῦς,2,contextual,not_person,1.0,fair:1 | beautiful:1
+παλαίφατος,θέσφατος,2,contextual,not_person,1.0,ago:2
+ἀπήμων,πομπός,2,contextual,unlabeled,1.0,safe:1 | wroth:1
+πατρώιος,γαῖα,2,contextual,not_person,1.0,native:1 | of fathers:1
+ὑπερμενής,βασιλεύς,2,contextual,male,1.0,mighty:1 | proud:1
+δνοφερός,νύξ,2,contextual,not_person,1.0,dark:2
+καλός,γυνή,2,contextual,female,1.0,comely:2
+μέγας,γυνή,2,contextual,female,1.0,tall:2
+ποιητός,δόμος,2,contextual,not_person,1.0,built:1 | well:1
+κατηρεφής,σπέος,2,contextual,not_person,1.0,vaulted:1 | roofed:1
+θεσπέσιος,ἄντρον,2,contextual,not_person,1.0,wondrous:2
+ἄσπετος,οὖδας,2,contextual,unlabeled,1.0,vast:2
+ξανθός,θρίξ,2,contextual,unlabeled,1.0,flaxen:2
+εὐρύχορος,Λακεδαίμων,2,contextual,not_person,1.0,spacious:2
+κακός,ῥάκος,2,contextual,unlabeled,1.0,raiment:1 | vile:1
+μέγας,δέρμα,2,contextual,not_person,1.0,great:1 | large:1
+ὑψηλός,αὐλή,2,contextual,not_person,1.0,high wide:1 | high:1
+ῥυτός,λᾶας,2,contextual,not_person,1.0,huge:2
+ὑλακόμωρος,κύων,2,contextual,not_person,1.0,baying:2
+πυκνός,λιθάς,2,contextual,unlabeled,1.0,a shower:1 | close set:1
+ἄγριος,αἴξ,2,contextual,not_person,1.0,wild:2
+πλατύς,αἰπόλιον,2,contextual,unlabeled,1.0,packed:1 | graze:1
+στυγερός,ὁδός,2,contextual,not_person,1.0,borne:1 | hateful:1
+χαλεπός,φῆμις,2,contextual,unlabeled,1.0,hard:1 | evil:1
+δειλός,ἐγώ,2,contextual,male,1.0,wretched:2
+κουρίδιος,ἄλοχος,2,contextual,female,0.5,wedded:1
+ἀκραής,ἄνεμος,2,contextual,not_person,1.0,fresh:2
+καλός,ἄνεμος,2,contextual,not_person,1.0,fair:1 | and fair:1
+περικαλλής,ἀγρός,2,contextual,not_person,1.0,fair:2
+κακός,φύζα,2,contextual,unlabeled,1.0,evil:2
+ὀξύς,χαλκοῦς,2,contextual,not_person,1.0,sharp:2
+δέκατος,νύξ,2,contextual,not_person,1.0,tenth:1 | the tenth:1
+πολύκμητος,σίδηρος,2,contextual,not_person,1.0,wrought toil:1 | wrought:1
+δέκατος,γενεά,2,contextual,not_person,1.0,tenth:2
+πίων,δῆμος,2,contextual,not_person,1.0,rich:2
+πολύπυρος,Δουλίχιον,2,contextual,unlabeled,1.0,rich wheat:2
+δούλιος,ἦμαρ,2,contextual,not_person,1.0,of slavery:1 | slavery:1
+τεός,ἄναξ,2,contextual,male,1.0,thy:2
+νηλής,χαλκοῦς,2,contextual,not_person,1.0,pitiless:2
+πολύφρων,̓ὀδυσσεύς,2,contextual,male,1.0,wise:2
+πίων,δημός,2,contextual,unlabeled,1.0,rich:2
+κακός,νύξ,2,contextual,not_person,1.0,foul:2
+φοινικόεις,χλαῖνα,2,contextual,not_person,1.0,purple:1 | scarlet:1
+ταλαπείριος,ἱκέτης,2,contextual,unlabeled,1.0,sore:1 | sore tried:1
+πυκνός,χλαῖνα,2,contextual,not_person,1.0,thick:2
+στιβαρός,ὦμος,2,contextual,not_person,1.0,strong:1 | mighty:1
+ὀξύς,ἄκων,2,contextual,unlabeled,1.0,sharp:2
+τηύσιος,ὁδός,2,contextual,not_person,1.0,fruitless:2
+σιγαλόεις,χιτών,2,contextual,not_person,1.0,bright:1 | shining:1
+,Μενέλαος,2,contextual,male,1.0,fostered:1 | of:1
+καλός,δῶρον,2,contextual,not_person,1.0,fair:1 | fair fair:1
+κρατερός,Μεγαπένθης,2,contextual,unlabeled,1.0,strong:1 | well:1
+τανύπεπλος,Ἑλένη,2,contextual,female,1.0,long robed:2
+τηλεδαπός,ἀνήρ,2,contextual,male,1.0,far:1 | that dwell:1
+ἐλάτινος,ἱστός,2,contextual,not_person,1.0,fir:2
+κοῖλος,μεσόδμη,2,contextual,unlabeled,1.0,mast:1 | his:1
+εὔστρεπτος,βοεύς,2,contextual,unlabeled,1.0,twisted:2
+σιδήρεος,οὐρανός,2,contextual,not_person,1.0,iron:2
+λευγαλέος,θάνατος,2,contextual,not_person,1.0,miserable:2
+ἄξιος,ὦνος,2,contextual,not_person,1.0,goodly:2
+ἐύς,ἀνήρ,2,contextual,male,0.5,my whose:1
+ξένιος,ποθή,2,contextual,unlabeled,1.0,entertainment strangers:1 | to strangers:1
+βασίλειος,γένος,2,contextual,unlabeled,1.0,more kingly:1 | royal:1
+δουρικλειτός,Πείραιος,2,contextual,unlabeled,0.5,famous spearman:1
+ἄπιος,γαῖα,2,contextual,not_person,1.0,distant:2
+γλυκύς,φάος,2,contextual,not_person,1.0,sweet:2
+ἀίδηλος,ὅμιλος,2,contextual,unlabeled,1.0,destructive:2
+ἀμφήκης,ξίφος,2,contextual,not_person,1.0,edged sword:1 | two edged:1
+ἀτάσθαλος,ὕβρις,2,contextual,not_person,1.0,wanton:1 | of wanton:1
+αἰνός,ἄχος,2,contextual,not_person,1.0,dread:1 | bitter:1
+ἴφθιμος,ἀνήρ,2,contextual,male,1.0,mighty:2
+ἀλλότριος,φώς,2,contextual,male,1.0,some stranger:1 | stranger afar:1
+μέγας,τειχίον,2,contextual,unlabeled,1.0,great:2
+χρύσεος,ῥάβδος,2,contextual,not_person,1.0,golden:1 | of gold:1
+ἐλεεινός,δάκρυον,2,contextual,not_person,1.0,piteously:1 | pitiful:1
+ναυσικλυτός,Φαίαξ,2,contextual,male,1.0,famed ships:1 | the:1
+ὑψηλός,θάλαμος,2,contextual,not_person,1.0,lofty:1 | high wide:1
+ἠνεμόεις,ἄκρις,2,contextual,unlabeled,1.0,windy:1 | the windy:1
+αἰπύς,φόνος,2,contextual,unlabeled,0.5,utter:1
+ὀπτός,κρέας,2,contextual,not_person,1.0,meat:1 | floor:1
+ἀμφίγυος,ἔγχος,2,contextual,not_person,1.0,double pointed:2
+ἄντιτος,ἔργον,2,contextual,not_person,1.0,of requital:2
+εὔξεστος,ἀσάμινθος,2,contextual,unlabeled,0.5,and:1
+κρατερόφρων,ἀνήρ,2,contextual,male,1.0,of valiant:2
+κρατερός,λέων,2,contextual,not_person,1.0,mighty:2
+νεηγενής,νεβρός,2,contextual,unlabeled,1.0,new born:2
+γαλαθηνός,νεβρός,2,contextual,unlabeled,1.0,grassy:2
+ποιήεις,ἄγκος,2,contextual,unlabeled,1.0,vales:1 | seeking:1
+ἐυκτίμενος,Λέσβος,2,contextual,unlabeled,1.0,fair stablished:1 | stablished:1
+οὐδείς,ἔπος,2,contextual,not_person,1.0,not one:2
+τυκτός,δάπεδον,2,contextual,unlabeled,1.0,levelled:2
+ἔκπαγλος,ἔπος,2,contextual,not_person,1.0,terrible:1 | furious:1
+ἀμέγαρτος,συβώτης,2,contextual,unlabeled,1.0,filthy:1 | miserable:1
+ἀνιαρός,πτωχός,2,contextual,male,1.0,this:1 | of:1
+ἄναλτος,γαστήρ,2,contextual,not_person,1.0,may:1 | insatiate:1
+εἰκοστός,ἐνιαυτός,2,contextual,not_person,0.5,the twentieth:1
+χαλεπός,μῦθος,2,contextual,not_person,1.0,harsh:1 | angry:1
+ἀναγκαῖος,μῦθος,2,contextual,not_person,1.0,compulsion:1 | will:1
+ἀφνειός,οἶκος,2,contextual,not_person,1.0,wealthy:2
+μυρίος,δμώς,2,contextual,unlabeled,0.0,
+κλυτότοξος,Ἀπόλλων,2,contextual,male,1.0,famed archer:1 | famed:1
+νεώτερος,ἀνήρ,2,contextual,male,1.0,a younger:1 | younger:1
+ξεστός,οὐδός,2,contextual,not_person,1.0,rage:1 | smooth:1
+ἐπισπαστός,κακός,2,contextual,not_person,0.5,brought:1
+μέγας,κακός,2,contextual,not_person,1.0,withal:1 | great:1
+ἔμπλεος,γαστήρ,2,contextual,not_person,1.0,filled:1 | full:1
+εὐστέφανος,Κυθέρεια,2,contextual,unlabeled,1.0,fair crown:2
+πριστός,ἐλέφας,2,contextual,unlabeled,1.0,new:1 | ivory:1
+λευκώλενος,ἀμφίπολος,2,contextual,female,1.0,white:1 | armed:1
+αὔλειος,θύρα,2,contextual,not_person,1.0,court:2
+φίλος,γυῖον,2,contextual,unlabeled,0.5,provisions:1
+ὁμοίιος,πόλεμος,2,contextual,not_person,1.0,equal:2
+ἀλλότριος,βίοτος,2,contextual,not_person,1.0,of another:1 | without another:1
+ἱμερόεις,ἀοιδή,2,contextual,not_person,1.0,her:1 | gladsome:1
+μέλας,ἕσπερος,2,contextual,not_person,1.0,dark:2
+ἀμείνων,τις,2,contextual,male,1.0,against:1 | better:1
+ἀγήρωρ,μνηστήρ,2,contextual,male,1.0,proud:2
+ἐαρινός,ὥρα,2,contextual,unlabeled,1.0,of spring:2
+παγχάλκεος,κυνέη,2,contextual,not_person,1.0,all:1 | all bronze:1
+μέγας,ὅδε,2,contextual,not_person,1.0,greater:1 | harder:1
+ὀξυόεις,ἔγχος,2,contextual,not_person,1.0,sharp pointed:1 | sharp:1
+καλός,μεσόδμη,2,contextual,unlabeled,1.0,fair:2
+ἀλλότριος,οἶκος,2,contextual,not_person,0.5,another's:1
+τεός,γένος,2,contextual,unlabeled,1.0,of thy:1 | thy:1
+κλυτός,ὄνομα,2,contextual,not_person,1.0,younger:1 | glorious:1
+δῖος,Ἀχαιός,2,contextual,male,1.0,goodly:2
+κουρίδιος,ἀνήρ,2,contextual,male,1.0,wedded:2
+δύστηνος,ἐκεῖνος,2,contextual,male,1.0,hapless:2
+πίων,μηρία,2,contextual,unlabeled,1.0,fat:2
+ἔξαιτος,ἑκατόμβη,2,contextual,not_person,1.0,choice:2
+ἐπώνυμος,ὄνομα,2,contextual,not_person,1.0,named:1 | called:1
+μέγας,ὗς,2,contextual,not_person,1.0,great:1 | huge:1
+ὑγρός,μένος,2,contextual,not_person,0.5,wet:1
+θαλερός,φωνή,2,contextual,unlabeled,0.5,flow:1
+Πάνδαρος,κόρη,2,contextual,female,1.0,of pandareus:2
+κουρίδιος,δῶμα,2,contextual,not_person,1.0,wedded:1 | of:1
+ἔμπλεος,δῶμα,2,contextual,not_person,1.0,house:1 | filled:1
+ἱερός,πτολίεθρον,2,contextual,not_person,1.0,sacred:2
+εὔσκοπος,Ἀργειφόντης,2,contextual,male,1.0,keen sighted:1 | sighted:1
+ὕπατος,πατήρ,2,contextual,male,1.0,high above:1 | high all:1
+γαιήοχος,Ποσειδεών,2,contextual,unlabeled,1.0,enfolder:1 | earth:1
+γλαυκῶπις,Ἀθῆναι,2,contextual,unknown,1.0,flashing eyed:2
+νημερτής,βουλή,2,contextual,not_person,1.0,fixed:2
+ἀμβρόσιος,πέδιλον,2,contextual,not_person,1.0,immortal:2
+χρύσεος,πέδιλον,2,contextual,not_person,1.0,golden:2
+παντοῖος,κρέας,2,contextual,not_person,1.0,all manner:2
+δαίφρων,Ἀγχίαλος,2,contextual,unlabeled,1.0,of wise:2
+φιλήρετμος,Τάφιοι,2,contextual,unlabeled,1.0,loving:1 | oar loving:1
+φίλος,αἶα,2,contextual,not_person,1.0,dear:2
+πρῶτος,θύρα,2,contextual,not_person,1.0,outer:2
+Ἀχαιός,ἥρως,2,contextual,unlabeled,1.0,achaean:2
+ὀψίγονος,τις,2,contextual,male,1.0,born:1 | men born:1
+ἰσόθεος,φώς,2,contextual,male,1.0,godlike:2
+λυγρός,νόστος,2,contextual,not_person,1.0,woeful:2
+ὑψηλός,κλῖμαξ,2,contextual,not_person,1.0,high:2
+ἄλαστος,πένθος,2,contextual,not_person,1.0,be forgotten:1 | comfortless:1
+πέπνυμαι,μῦθος,2,contextual,not_person,1.0,to:1 | wise:1
+ὑμός,κτῆμα,2,contextual,not_person,1.0,your own:2
+εἷς,ἀνήρ,2,contextual,male,1.0,one:1 | man's:1
+παλίντιτος,ἔργον,2,contextual,not_person,1.0,of requital:2
+κεδνός,ἄλοχος,2,contextual,female,1.0,faithful:1 | wife:1
+ἀδέψητος,βοείη,2,contextual,unlabeled,1.0,undressed:1 | undressed fore:1
+ἴφθιμος,ἑταῖρος,2,contextual,male,1.0,mighty:2
+λυσιμελής,ὕπνος,2,contextual,not_person,1.0,that:1 | loosens:1
+δῖος,Ἀφροδίτη,2,contextual,female,1.0,fair:1 | beautiful:1
+θαλερός,γάμος,2,contextual,not_person,1.0,gladsome:2
+στυγερός,Ἐρινύς,2,contextual,unlabeled,1.0,hateful:1 | ills:1
+Ὀλύμπιος,δῶμα,2,contextual,not_person,1.0,olympus:1 | dwellers:1
+χείρων,ἀνήρ,2,contextual,male,1.0,baser:1 | weaker:1
+ἐρατεινός,δαίτη,2,contextual,unlabeled,1.0,glad:1 | goodly:1
+κάλη,δῶμα,2,contextual,not_person,1.0,fair:2
+ἀκάματος,πῦρ,2,contextual,not_person,1.0,unwearied:2
+πίων,αἴξ,2,contextual,not_person,1.0,fat:2
+κακός,φώς,2,contextual,male,1.0,evil:1 | evil man:1
+ἄφρων,φώς,2,contextual,male,1.0,a witless:2
+ἑκατηβόλος,Ἀπόλλων,2,contextual,male,1.0,of:1 | archer:1
+ἴσος,μοῖρα,2,contextual,not_person,1.0,equal:2
+ἄσβεστος,γέλως,2,contextual,unlabeled,1.0,unquenchable:2
+ἔμπαιος,ἀλήτης,2,contextual,male,0.5,hands:1
+περικαλλής,δίφρος,2,contextual,not_person,1.0,beautiful:2
+παλίντονος,τόξον,2,contextual,not_person,1.0,bent:2
+ἰοδόκος,φαρέτρα,2,contextual,unlabeled,1.0,arrows:2
+στονόεις,ὀιστός,2,contextual,not_person,1.0,groanings:2
+ἐπιείκελος,Ἴφιτος,2,contextual,unlabeled,1.0,like:2
+ἀθάνατος,Ἴφιτος,2,contextual,unlabeled,1.0,the immortals:1 | immortals:1
+ταλαεργός,ἡμίονος,2,contextual,unlabeled,0.5,sturdy:1
+μέγας,Εὔρυτος,2,contextual,unlabeled,1.0,great:2
+καλός,θύρετρα,2,contextual,unlabeled,1.0,bellows:1 | fair:1
+θυώδης,εἷμα,2,contextual,not_person,1.0,fragrant:2
+φίλος,ἀκοίτης,2,contextual,unlabeled,1.0,dear husband:1 | dear:1
+κολλητός,σανίς,2,contextual,not_person,1.0,jointed:2
+εὔξεστος,σανίς,2,contextual,not_person,1.0,polished:2
+καλός,κορώνη,2,contextual,not_person,1.0,fair:2
+δεινός,ἔπος,2,contextual,not_person,1.0,dread:1 | harsh:1
+θεοειδής,Εὐρύμαχος,2,contextual,unlabeled,1.0,godlike:2
+λευκός,ὀδούς,2,contextual,unlabeled,1.0,white:2
+μέγας,πῆμα,2,contextual,not_person,1.0,great:2
+ὑπερηνορέων,τις,2,contextual,male,1.0,proud:2
+εὐερκής,αὐλή,2,contextual,not_person,1.0,fenced:1 | well fenced:1
+νέος,ἄλλος,2,contextual,male,1.0,youths:1 | the youths:1
+ὑπερηνορέων,ἄλλος,2,contextual,male,1.0,proud:2
+ταχύς,ὀιστός,2,contextual,not_person,1.0,right:1 | terribly:1
+κακός,θάνατος,2,contextual,not_person,1.0,evil:2
+χολωτός,ἔπος,2,contextual,not_person,1.0,angry:2
+Ἰθακήσιος,Ὀδυσσεύς,2,contextual,male,1.0,of ithaca:1 | ithacan:1
+κυδάλιμος,Ὀδυσσεύς,2,contextual,male,1.0,at glorious:1 | glorious:1
+ἱπποδάσεια,κυνέη,2,contextual,not_person,1.0,plumes:1 | plumes horsehair:1
+κακός,πόλεμος,2,contextual,not_person,1.0,evil:2
+πλεκτός,σειρά,2,contextual,unlabeled,1.0,twisted:2
+ὑψηλός,κίων,2,contextual,not_person,1.0,tall:1 | roof:1
+χαλεπός,ἄλγος,2,contextual,not_person,1.0,grievous:1 | bitter:1
+μαλακός,εὐνή,2,contextual,not_person,1.0,soft:2
+χρυσόθρονος,ἠριγένεια,2,contextual,unlabeled,1.0,golden throned:1 | throned:1
+μακρός,ἔγχος,2,contextual,not_person,1.0,long:2
+ἀεικής,στόνος,2,contextual,unlabeled,1.0,hideous as:1 | hideous:1
+εὐεργής,χάρις,2,contextual,not_person,1.0,good deeds:2
+φίλος,ἄλοχος,2,contextual,female,1.0,dear:1 | his dear:1
+ἐσθλός,τις,2,contextual,male,1.0,good:1 | noble:1
+περικαλλής,θρόνος,2,contextual,not_person,1.0,beautiful:1 | beautiful high:1
+ἀμύμων,αὐλή,2,contextual,not_person,1.0,goodly:2
+μέγας,πῦρ,2,contextual,not_person,1.0,great:2
+πολύδενδρος,ἀγρός,2,contextual,not_person,1.0,wooded:1 | well wooded:1
+οὖλος,κόμη,2,contextual,unlabeled,0.5,curls:1
+ὑακίνθινος,ἄνθος,2,contextual,unlabeled,1.0,hyacinth:2
+ὁμοῖος,κόμη,2,contextual,unlabeled,0.5,like:1
+παντοῖος,τέχνη,2,contextual,unlabeled,1.0,all manner:2
+χαρίεις,ἔργον,2,contextual,not_person,1.0,of grace:2
+ἀθάνατος,ὅμοιος,2,contextual,unlabeled,1.0,the immortals:2
+ἄρειος,υἱός,2,contextual,male,1.0,warlike:2
+πηγός,κῦμα,2,contextual,not_person,1.0,wave:1 | waves:1
+γλυκερός,ὕπνος,2,contextual,not_person,1.0,sweet:2
+πίων,ἄρουρα,2,contextual,not_person,1.0,rich:2
+ψολόεις,κεραυνός,2,contextual,unlabeled,1.0,flaming:2
+κακός,κήρ,2,contextual,not_person,1.0,evil:2
+πολυκηδής,νόστος,2,contextual,not_person,1.0,journey:1 | home:1
+ἀθάνατος,ἅλιος,2,contextual,unlabeled,1.0,immortal:2
+ἄμβροτος,εἷμα,2,contextual,not_person,0.5,immortal:1
+περικλυτός,Ἥφαιστος,2,contextual,unlabeled,1.0,famed:1 | famous:1
+περικαλλής,ἆθλον,2,contextual,unlabeled,1.0,beautiful:2
+ἀντίθεος,Μενέλαος,2,contextual,male,1.0,godlike:2
+λεπτός,ἱστός,2,contextual,not_person,1.0,wide:2
+περίμετρος,ἱστός,2,contextual,not_person,1.0,thread:2
+ἀγλαός,ἱστός,2,contextual,not_person,1.0,splendid:2
+πολύκαρπος,ἀλωή,2,contextual,not_person,1.0,fruitful:2
+μέγας,ὄρχατος,2,contextual,unlabeled,1.0,great:2
+ἐυκτίμενος,ἀλωή,2,contextual,not_person,1.0,well ordered:2
+εὐεργής,χρυσός,2,contextual,not_person,1.0,wrought:1 | well wrought:1
+πανάργυρος,κρατήρ,2,contextual,not_person,1.0,of silver:1 | all:1
+ἀτάσθαλος,ἀνήρ,2,contextual,male,1.0,reckless:1 | blind folly:1
+ἐσθλός,ὁ,2,contextual,male,1.0,goodly:1 | noble:1
+νῶροψ,χαλκός,2,contextual,not_person,1.0,gleaming:2
+δήμιος,τις,2,contextual,not_person,1.0,public matter:2
+μέσος,ἀγορά,2,contextual,unlabeled,1.0,in midst:1 | the middle:1
+περικαλλής,ἔργον,2,contextual,not_person,1.0,fair:2
+πυκνός,πτερόν,2,contextual,unlabeled,1.0,rapidly:1 | thick:1
+ὑψόροφος,θάλαμος,2,contextual,not_person,1.0,high roofed:1 | roofed:1
+ἐυρραφής,δορός,2,contextual,unlabeled,1.0,sewn:1 | well sewn:1
+ἅλιος,ψάμαθος,2,contextual,unlabeled,1.0,fleeces:1 | sea:1
+γαιήοχος,Ποσειδῶν,2,contextual,unlabeled,1.0,earth enfolder:2
+ἀγακλειτός,ἑκατόμβη,2,contextual,not_person,1.0,glorious:2
+ἀτάλαντος,μήστωρ,2,contextual,unlabeled,1.0,counsel:2
+παντοῖος,δόλος,2,contextual,unlabeled,1.0,all manner:1 | all:1
+λιγύς,οὖρος,2,contextual,not_person,1.0,shrill:2
+μέγας,πέλαγος,2,contextual,unlabeled,1.0,great:2
+τέτρατος,ἦμαρ,2,contextual,not_person,1.0,fourth:2
+δολομήτης,Αἴγισθος,2,contextual,male,0.5,guileful plan:1
+μεγάθυμος,Τηλέμαχος,2,contextual,male,1.0,great hearted:1 | great:1
+αἰδοῖος,παράκοιτις,2,contextual,female,1.0,wife:1 | revered:1
+ξεστός,λίθος,2,contextual,not_person,1.0,polished:2
+ἀγλαός,ὕδωρ,2,contextual,not_person,1.0,clear:1 | bright:1
+ὁπλότατος,θυγάτηρ,2,contextual,female,1.0,bathed:1 | youngest:1
+Διοτρεφής,βασιλεύς,2,contextual,male,1.0,fostered:2
+διοτρεφής,βασιλεύς,2,contextual,male,1.0,fostered:1 | sceptred:1
+ὀγδόατος,ἔτος,2,contextual,not_person,1.0,eighth:1 | eight:1
+ἀργύρεος,τάλαρος,2,contextual,unlabeled,1.0,silver:2
+ἰοδνεφής,εἶρος,2,contextual,unlabeled,1.0,violet dark:1 | dark:1
+κοῖλος,λόχος,2,contextual,not_person,1.0,hollow:2
+εὔορμος,λιμήν,2,contextual,not_person,1.0,good:1 | rich safe:1
+ἀργαλέος,ὁδός,2,contextual,not_person,1.0,grievous:1 | weary:1
+δόλιος,τέχνη,2,contextual,unlabeled,1.0,crafty:1 | treacherous:1
+διιπετής,ποταμός,2,contextual,not_person,1.0,fed:2
+ἄριστος,φώς,2,contextual,male,1.0,the best:1 | were best:1
+ξανθός,Ῥαδάμανθυς,2,contextual,unlabeled,1.0,fair haired:1 | haired:1
+δερμάτινος,τροπός,2,contextual,unlabeled,1.0,leathern:1 | straps:1
+ἀμαυρός,εἴδωλον,2,contextual,unlabeled,1.0,dim:1 | vain:1
+εἰκοστός,ἦμαρ,2,contextual,not_person,1.0,twentieth:2
+κρατύς,Ἀργειφόντης,2,contextual,male,1.0,strong:2
+μαλακός,λειμών,2,contextual,not_person,1.0,soft:2
+φαεινός,θρόνος,2,contextual,not_person,1.0,bright:2
+μέγας,πέλεκυς,2,contextual,not_person,1.0,great great:1 | great:1
+λιαρός,οὖρος,2,contextual,not_person,1.0,warm:2
+σκιόεις,ὄρος,2,contextual,not_person,1.0,shadowy:2
+μεγαλήτωρ,θυμός,2,contextual,not_person,1.0,mighty:1 | great hearted:1
+ἁλιπόρφυρος,ἠλάκατα,2,contextual,unlabeled,1.0,purple:2
+ὑψηλός,ἀπήνη,2,contextual,not_person,1.0,high:1 | high and:1
+εὔκυκλος,ἀπήνη,2,contextual,not_person,1.0,wheel:1 | of wheel:1
+χρύσεος,λήκυθος,2,contextual,unlabeled,1.0,gold:2
+ὀρεσιτρόφος,λέων,2,contextual,not_person,1.0,mountain nurtured:1 | nurtured:1
+εὐπλόκαμος,κόρη,2,contextual,female,1.0,tressed:2
+εὐπλόκαμος,ἀμφίπολος,2,contextual,female,1.0,tressed:2
+ξένος,πάτηρ,2,contextual,unlabeled,1.0,stranger:2
+ὠκύς,ναῦς,2,contextual,not_person,0.5,speed:1
+πυκινός,δόμος,2,contextual,not_person,1.0,built:2
+χάλκεος,οὐδός,2,contextual,not_person,1.0,of bronze:1 | bronze:1
+αἰδοῖος,ἱκέτης,2,contextual,unlabeled,0.5,the:1
+ἀμύμων,Ἀλκίνοος,2,contextual,male,1.0,of noble:1 | peerless:1
+ἀγαθός,παῖς,2,contextual,male,1.0,good:2
+θερμός,λουτρόν,2,contextual,unlabeled,1.0,warm:2
+κήλεος,πῦρ,2,contextual,not_person,1.0,filling:1 | blazing:1
+δουράτεος,ἵππος,2,contextual,not_person,1.0,wood:1 | the:1
+νηλής,ἦμαρ,2,contextual,not_person,1.0,pitiless:2
+ἐριστάφυλος,οἶνος,2,contextual,not_person,1.0,rich:2
+μέγας,ἀλκή,2,contextual,unlabeled,1.0,great:2
+βαθύς,αὐλή,2,contextual,not_person,1.0,deep:2
+ἀνδρόμεος,κρέας,2,contextual,not_person,1.0,human:2
+καλλίτριχος,μῆλον,2,contextual,not_person,0.5,goodly:1
+ἐλάινος,μοχλός,2,contextual,not_person,1.0,olive:1 | olive wood:1
+νήιος,δόρυ,2,contextual,not_person,1.0,ship's:1 | timbers:1
+κρατερός,Πολύφημος,2,contextual,unlabeled,1.0,mighty:2
+φίλος,Αἴολος,1,contextual,unlabeled,1.0,dear:1
+πλωτός,νῆσος,1,contextual,not_person,1.0,floating:1
+χάλκεος,τεῖχος,1,contextual,not_person,1.0,is:1
+ἄρρηκτος,τεῖχος,1,contextual,not_person,1.0,unbreakable:1
+κεδνός,μήτηρ,1,contextual,female,1.0,good:1
+κνισήεις,δῶμα,1,contextual,not_person,1.0,filled:1
+αἰδοῖος,ἄλοχος,1,contextual,female,0.0,
+ἐννέωρος,βοῦς,1,contextual,not_person,1.0,nine old:1
+φαεινός,μέρμις,1,contextual,unlabeled,1.0,bright:1
+ἀργύρεος,μέρμις,1,contextual,unlabeled,1.0,of silver:1
+μεγαλήτωρ,Αἴολος,1,contextual,unlabeled,1.0,great hearted:1
+καλός,κειμήλιος,1,contextual,unlabeled,1.0,goodly:1
+ὁμός,ὁδός,1,contextual,not_person,1.0,the same:1
+κενός,χείρ,1,contextual,not_person,1.0,empty:1
+κακός,θύελλα,1,contextual,unlabeled,1.0,evil:1
+κακός,ἑταῖρος,1,contextual,male,1.0,evil:1
+σχέτλιος,ὕπνος,1,contextual,not_person,1.0,accursed:1
+ἀλεγεινός,εἰρεσία,1,contextual,unlabeled,1.0,folly:1
+ἄυπνος,ἀνήρ,1,contextual,male,1.0,never slept:1
+δοιοί,μισθός,1,contextual,unlabeled,1.0,double:1
+ἄργυφος,μῆλον,1,contextual,not_person,1.0,white:1
+κοῖλος,λιμήν,1,contextual,not_person,1.0,hollow:1
+λευκός,γαλήνη,1,contextual,unlabeled,1.0,bright:1
+λεῖος,ὁδός,1,contextual,not_person,1.0,smooth:1
+καλλιρέεθρος,κρήνη,1,contextual,not_person,1.0,fair:1
+κλυτός,Ἀντιφάτης,1,contextual,unlabeled,1.0,the:1
+ἴφθιμος,Λαιστρυγών,1,contextual,unlabeled,1.0,mighty:1
+ἀνδραχθής,χερμάδιον,1,contextual,unlabeled,1.0,man:1
+κακός,κόναβος,1,contextual,unlabeled,1.0,dreadful:1
+ἀτερπής,δαίς,1,contextual,not_person,1.0,loathly:1
+αἶθοψ,καπνός,1,contextual,unlabeled,1.0,flaming:1
+ὑψίκερως,ἔλαφος,1,contextual,not_person,1.0,high:1
+μέγας,ἔλαφος,1,contextual,not_person,1.0,great:1
+μέσος,νῶτον,1,contextual,not_person,1.0,in middle:1
+ἐυστρεφής,πεῖσμα,1,contextual,unlabeled,1.0,twisted:1
+μόρσιμος,ἦμαρ,1,contextual,not_person,1.0,of fate:1
+ἀπείριτος,πόντος,1,contextual,not_person,1.0,the boundless:1
+ἀνδροφάγος,Κύκλωψ,1,contextual,male,1.0,eater:1
+θεοειδής,Εὐρύλοχος,1,contextual,unlabeled,1.0,godlike:1
+ὀρέστερος,λύκος,1,contextual,unlabeled,1.0,mountain:1
+μακρός,οὐρά,1,contextual,unlabeled,1.0,long:1
+κρατερῶνυξ,λύκος,1,contextual,unlabeled,1.0,stout:1
+αἰνός,πέλωρον,1,contextual,unlabeled,1.0,dread:1
+ἄμβροτος,ἱστός,1,contextual,not_person,1.0,imperishable:1
+χλωρός,μέλι,1,contextual,unlabeled,1.0,yellow:1
+ἀδευκής,πότμος,1,contextual,not_person,1.0,shameful:1
+μέγας,ξίφος,1,contextual,not_person,1.0,great:1
+χάλκεος,ξίφος,1,contextual,not_person,1.0,bronze:1
+κρατερός,ἀνάγκη,1,contextual,unlabeled,1.0,strong:1
+πολυφάρμακος,Κίρκη,1,contextual,female,1.0,golden:1
+χρυσόραπις,Ἑρμῆς,1,contextual,male,1.0,wand:1
+πυκνός,κευθμών,1,contextual,unlabeled,1.0,close barred:1
+ὀλοφώιος,δῆνος,1,contextual,unlabeled,1.0,baneful:1
+ἀκήλητος,νόος,1,contextual,not_person,1.0,not beguiled:1
+πολύτροπος,Ὀδυσσεύς,1,contextual,male,1.0,ready device:1
+χρυσόρραπις,Ἀργειφόντης,1,contextual,male,1.0,golden wand:1
+τεός,εὐνή,1,contextual,not_person,1.0,thy:1
+ἱερός,ποταμός,1,contextual,not_person,1.0,sacred:1
+ἀργύρεος,τράπεζα,1,contextual,not_person,1.0,of silver:1
+χρύσεος,κάνεον,1,contextual,unlabeled,1.0,golden:1
+θυμοφθόρος,κάματος,1,contextual,unlabeled,1.0,consuming weariness:1
+κρατερός,πένθος,1,contextual,not_person,1.0,sore:1
+ἄναυδος,ἴσος,1,contextual,male,1.0,dumb:1
+ἐννέωρος,σίαλος,1,contextual,unlabeled,1.0,nine:1
+οὐλόμενος,φάρμακον,1,contextual,not_person,1.0,baneful:1
+καλός,ἀνήρ,1,contextual,male,1.0,comelier:1
+ἱμερόεις,γόος,1,contextual,not_person,1.0,passionate:1
+ἄγραυλος,πόρις,1,contextual,unlabeled,1.0,in:1
+θρασύς,Ὀδυσσεύς,1,contextual,male,1.0,reckless:1
+ἔκπαγλος,ἐνιπή,1,contextual,unlabeled,1.0,reproof:1
+θαλερός,γόος,1,contextual,not_person,1.0,plenteous:1
+χαλεπός,ἄλη,1,contextual,unlabeled,1.0,weary:1
+μακρός,ἦμαρ,1,contextual,not_person,1.0,long:1
+λάχεια,ἀκτή,1,contextual,not_person,1.0,shore:1
+μακρός,αἴγειρος,1,contextual,unlabeled,1.0,tall:1
+ὠλεσίκαρπος,ἰτέα,1,contextual,unlabeled,1.0,shed:1
+βαθυδίνης,Ὠκεανός,1,contextual,not_person,1.0,deep eddying:1
+ἐρίδουπος,ποταμός,1,contextual,not_person,1.0,roaring:1
+κλυτός,ἔθνος,1,contextual,not_person,1.0,glorious:1
+νέος,Ἐλπήνωρ,1,contextual,unlabeled,1.0,the youngest:1
+ἄλκιμος,Ἐλπήνωρ,1,contextual,unlabeled,1.0,valiant:1
+ὀλοός,νύξ,1,contextual,not_person,1.0,baneful:1
+πολύτλητος,γέρων,1,contextual,male,1.0,unwedded:1
+νεοπενθής,θυμός,1,contextual,not_person,1.0,new sorrow:1
+ἀρείφατος,ἀνήρ,1,contextual,male,1.0,slain:1
+θεσπέσιος,ἰαχή,1,contextual,unlabeled,1.0,wondrous:1
+εὐρυόδεια,χθών,1,contextual,unlabeled,1.0,wayed:1
+ἀθέσφατος,οἶνος,1,contextual,not_person,1.0,measureless:1
+δύστηνος,ἀνήρ,1,contextual,male,1.0,unhappy:1
+μεγαλήτωρ,Αὐτόλυκος,1,contextual,unlabeled,1.0,great hearted:1
+μελιηδής,νόστος,1,contextual,not_person,1.0,sweet:1
+μέγας,ποταμός,1,contextual,not_person,1.0,great:1
+δεινός,ῥεῖθρον,1,contextual,unlabeled,1.0,dread:1
+δῖος,Ἀγαμέμνων,1,contextual,unlabeled,1.0,goodly:1
+δολιχός,νοῦσος,1,contextual,unlabeled,1.0,long:1
+καλός,γέρας,1,contextual,unlabeled,1.0,fair:1
+ἔισος,δαῖς,1,contextual,unlabeled,1.0,unharassed:1
+χθαμαλός,εὐνή,1,contextual,not_person,1.0,beds leaves:1
+χαλεπός,γῆρας,1,contextual,not_person,1.0,heavy:1
+εὔσκοπος,ἰοχέαιρα,1,contextual,unlabeled,1.0,keen:1
+στυγερός,τηκεδών,1,contextual,unlabeled,1.0,grievous:1
+μελιηδής,θυμός,1,contextual,not_person,1.0,honey sweet:1
+ὀξύς,ἄχος,1,contextual,not_person,1.0,sharper:1
+κάμμορος,τέκνον,1,contextual,generic,1.0,fated:1
+κρατερός,μένος,1,contextual,not_person,1.0,strong:1
+τεός,γυνή,1,contextual,female,1.0,thy:1
+εὐπατέρεια,Τυρώ,1,contextual,unlabeled,1.0,high born:1
+ἀμύμων,Σαλμωνεύς,1,contextual,unlabeled,1.0,noble:1
+θεῖος,Ἐνιπεύς,1,contextual,unlabeled,1.0,son divine:1
+καλός,ῥεῖθρον,1,contextual,unlabeled,1.0,fair:1
+γαιήοχος,Ἐννοσίγαιος,1,contextual,male,1.0,of earth:1
+θνητός,γυνή,1,contextual,female,1.0,the mortal:1
+παρθένιος,ζώνη,1,contextual,not_person,1.0,maiden:1
+φιλοτήσιος,ἔργον,1,contextual,not_person,1.0,of love:1
+ἀθάνατος,εὐνή,1,contextual,not_person,1.0,of god:1
+κρατερός,θεράπων,1,contextual,male,1.0,strong:1
+εὐρύχορος,Ἰαωλκός,1,contextual,unlabeled,1.0,spacious:1
+ἑπτάπυλος,Θήβη,1,contextual,not_person,1.0,seven gated:1
+εὐρύχορος,Θήβη,1,contextual,not_person,1.0,spacious:1
+θρασυμέμνων,Ἡρακλέης,1,contextual,unlabeled,1.0,fight:1
+θυμαλέων,Ἡρακλέης,1,contextual,unlabeled,1.0,hearted:1
+ὑπέρθυμος,Κρείων,1,contextual,unlabeled,1.0,high heart:1
+ἀτειρής,υἱός,1,contextual,male,1.0,stubborn:1
+καλός,Ἐπικάστη,1,contextual,unlabeled,1.0,fair:1
+πολυήρατος,Θήβη,1,contextual,not_person,1.0,lord lovely:1
+ὀλοός,βουλή,1,contextual,not_person,1.0,baneful:1
+κρατερός,πυλάρτης,1,contextual,unlabeled,1.0,strong:1
+αἰπύς,βρόχος,1,contextual,unlabeled,1.0,high:1
+ὑψηλός,μέλαθρον,1,contextual,unlabeled,1.0,lofty:1
+περικαλλής,Χλῶρις,1,contextual,unlabeled,1.0,beauteous:1
+μυρίος,ἕδνον,1,contextual,unlabeled,1.0,countless:1
+ὁπλότατος,κόρη,1,contextual,female,1.0,youngest:1
+Μινύειος,Ὀρχομενός,1,contextual,unlabeled,1.0,minyae:1
+ἀγέρωχος,Περικλύμενος,1,contextual,unlabeled,1.0,lordly:1
+ἴφθιμος,Πηρώ,1,contextual,unlabeled,0.0,
+ἀργαλέος,βοῦς,1,contextual,not_person,1.0,sleek:1
+χαλεπός,μοῖρα,1,contextual,not_person,1.0,hard grievous:1
+ἀγριοώτης,βουκόλος,1,contextual,unlabeled,0.0,
+κρατερόφρων,παῖς,1,contextual,male,1.0,stout heart:1
+ἱππόδαμος,Κάστωρ,1,contextual,unlabeled,1.0,tamer horses:1
+ἀγαθός,Πολυδεύκης,1,contextual,unlabeled,1.0,the:1
+φυσίζους,αἶα,1,contextual,not_person,1.0,giver:1
+ἀντίθεος,Ὦτος,1,contextual,unlabeled,1.0,godlike:1
+τηλεκλειτός,Ἐφιάλτης,1,contextual,unlabeled,1.0,famed:1
+κλυτός,Ὠρίων,1,contextual,unlabeled,1.0,famous:1
+πολυάιξ,πόλεμος,1,contextual,not_person,1.0,furious:1
+εἰνοσίφυλλος,Πήλιον,1,contextual,unlabeled,1.0,waving:1
+εὔκομος,Λητώ,1,contextual,unlabeled,1.0,fair haired:1
+εὐανθής,λάχνη,1,contextual,unlabeled,1.0,full:1
+καλός,Ἀριάδνη,1,contextual,unlabeled,1.0,fair:1
+ὀλοόφρων,Μίνως,1,contextual,unlabeled,1.0,baneful mind:1
+ἱερός,Ἀθῆναι,1,contextual,unknown,1.0,sacred:1
+ἀμφίρυτος,Δίη,1,contextual,unlabeled,1.0,sea girt:1
+στυγερός,Ἐριφύλη,1,contextual,unlabeled,1.0,hateful:1
+ἄμβροτος,νύξ,1,contextual,not_person,1.0,immortal:1
+περίφρων,βασίλεια,1,contextual,female,1.0,wise:1
+πλέως,χείρ,1,contextual,not_person,1.0,fuller:1
+πολυσπερής,ἄνθρωπος,1,contextual,generic,1.0,wide:1
+Ἀργεῖος,κῆδος,1,contextual,not_person,1.0,the argives:1
+λυγρός,κῆδος,1,contextual,not_person,1.0,grievous:1
+οἰκτρός,ἄλλος,1,contextual,not_person,0.0,
+στονόεις,ἀυτή,1,contextual,unlabeled,1.0,dread:1
+κακός,γυνή,1,contextual,female,1.0,evil:1
+ἁγνός,Περσεφόνεια,1,contextual,female,1.0,holy:1
+κρατερός,ὑσμίνη,1,contextual,unlabeled,1.0,fight:1
+οἰκτρός,ὄψ,1,contextual,not_person,1.0,most piteous:1
+δολομήτης,Κλυταιμνήστρη,1,contextual,unlabeled,1.0,guileful:1
+γυναικεῖος,βουλή,1,contextual,not_person,1.0,of women:1
+νέος,νύμφη,1,contextual,female,1.0,wed:1
+εὐρύς,Σπάρτη,1,contextual,unlabeled,1.0,wide:1
+ἀμύμων,Πηλείων,1,contextual,unlabeled,1.0,the peerless:1
+ἀφραδής,νεκρός,1,contextual,unlabeled,1.0,unheeding:1
+παιπαλόεις,Ἰθάκη,1,contextual,not_person,1.0,rugged:1
+ἄκληρος,ἀνήρ,1,contextual,male,1.0,portionless:1
+ἀγαυός,παῖς,1,contextual,male,1.0,lordly:1
+ἄριστος,λαός,1,contextual,generic,1.0,best:1
+φίλος,Νεοπτόλεμος,1,contextual,unlabeled,1.0,dear:1
+ἀντίθεος,Νέστωρ,1,contextual,male,1.0,godlike:1
+δῖος,Μέμνων,1,contextual,unlabeled,1.0,goodly:1
+πυκνός,λόχος,1,contextual,not_person,1.0,stout:1
+κάλλιμος,χρώς,1,contextual,not_person,1.0,pale:1
+χαλκοβαρής,δόρυ,1,contextual,not_person,1.0,heavy:1
+ἐσθλός,γέρας,1,contextual,unlabeled,1.0,goodly:1
+ἀμύμων,Αἴας,1,contextual,unlabeled,1.0,peerless:1
+ἀμύμων,Τελαμών,1,contextual,unlabeled,1.0,of peerless:1
+οὐλόμενος,τεῦχος,1,contextual,not_person,1.0,accursed:1
+εὐρυπυλής,δῶμα,1,contextual,not_person,1.0,wide gated:1
+πελώριος,Ὠρίων,1,contextual,unlabeled,1.0,huge:1
+οἰοπόλος,ὄρος,1,contextual,not_person,1.0,lonely:1
+παγχάλκεος,ῥόπαλον,1,contextual,not_person,1.0,all:1
+ἀαγής,ῥόπαλον,1,contextual,not_person,1.0,unbroken:1
+ἐρικυδής,Γαῖα,1,contextual,not_person,1.0,of glorious:1
+καλλίχορος,Πανοπεύς,1,contextual,unlabeled,1.0,lovely:1
+ὑψιπέτηλος,δένδρον,1,contextual,unlabeled,1.0,leafy:1
+πελώριος,λᾶας,1,contextual,not_person,1.0,monstrous:1
+ἀναιδής,λᾶας,1,contextual,not_person,1.0,ruthless:1
+Ἡράκλειος,βία,1,contextual,not_person,1.0,heracles:1
+χρυσοπέδιλος,Ἥρα,1,contextual,unlabeled,1.0,golden sandals:1
+ἐρεμνός,νύξ,1,contextual,not_person,1.0,dark:1
+γυμνός,τόξον,1,contextual,not_person,1.0,bare:1
+σμερδαλέος,ἀορτήρ,1,contextual,unlabeled,1.0,terribly:1
+χρύσεος,τελαμών,1,contextual,unlabeled,1.0,gold:1
+ἀγρότερος,ὗς,1,contextual,not_person,1.0,wild:1
+χαροπός,λέων,1,contextual,not_person,1.0,wild:1
+ἀπειρέσιος,ὀιζύς,1,contextual,unlabeled,1.0,measure:1
+χείρων,φώς,1,contextual,male,1.0,worse:1
+χαλεπός,ἆθλος,1,contextual,not_person,1.0,hard:1
+ἐρικυδής,τέκνον,1,contextual,generic,1.0,glorious:1
+μυρίος,ἔθνος,1,contextual,not_person,1.0,myriad:1
+Γόργειος,κεφαλή,1,contextual,unlabeled,0.0,
+κάλλιμος,οὖρος,1,contextual,not_person,1.0,was fair:1
+ἠριγένεια,Ἠοῦς,1,contextual,unlabeled,1.0,early:1
+ἄκρος,τύμβος,1,contextual,unlabeled,1.0,the top:1
+ἀλεγεινός,κακορραφία,1,contextual,unlabeled,0.0,
+μελιηδής,κηρός,1,contextual,unlabeled,1.0,wax:1
+ὁπότερος,ὁδός,1,contextual,not_person,1.0,which:1
+κυανῶπις,Ἀμφιτρίτη,1,contextual,unlabeled,1.0,dark eyed:1
+λίς,πέτρα,1,contextual,not_person,1.0,smooth:1
+ὀλοός,πῦρ,1,contextual,not_person,1.0,baneful:1
+ὀξύς,κορυφή,1,contextual,unlabeled,1.0,broad:1
+βροτός,ἀνήρ,1,contextual,male,1.0,mortal:1
+μέσος,σκόπελος,1,contextual,unlabeled,1.0,midst:1
+αἰζηός,ἀνήρ,1,contextual,male,1.0,of might:1
+νεογιλός,σκύλαξ,1,contextual,unlabeled,1.0,new born:1
+κακός,πέλωρ,1,contextual,unlabeled,1.0,evil:1
+περιμήκης,δειρή,1,contextual,unlabeled,1.0,exceeding long:1
+σμερδαλέος,κεφαλή,1,contextual,unlabeled,1.0,awful:1
+πυκνός,ὀδών,1,contextual,not_person,1.0,thick:1
+θαμέες,ὀδών,1,contextual,not_person,1.0,full:1
+πλέως,ὀδών,1,contextual,not_person,1.0,close:1
+δεινός,βάραθρον,1,contextual,unlabeled,1.0,dread:1
+ἀγάστονος,Ἀμφιτρίτη,1,contextual,unlabeled,1.0,moaning:1
+μέγας,ἐρινεός,1,contextual,unlabeled,1.0,great:1
+πολεμήιος,ἔργον,1,contextual,not_person,1.0,of war:1
+ἀθάνατος,κακός,1,contextual,not_person,1.0,immortal:1
+δεινός,κακός,1,contextual,not_person,0.0,
+ἀργαλέος,κακός,1,contextual,not_person,1.0,dread:1
+ἄγριος,κακός,1,contextual,not_person,1.0,dire:1
+δῖος,Νέαιρα,1,contextual,unlabeled,1.0,beautiful:1
+πατρώιος,μῆλον,1,contextual,not_person,1.0,of father:1
+θεσπέσιος,Σειρήν,1,contextual,unlabeled,1.0,wondrous:1
+ἀνθεμόεις,λειμών,1,contextual,not_person,1.0,flowery:1
+ξεστός,ἐλάτη,1,contextual,unlabeled,1.0,polished:1
+μέγας,ἴς,1,contextual,male,1.0,strong:1
+πολύαινος,Ὀδυσσεύς,1,contextual,male,1.0,farest:1
+νωίτερος,ὄψ,1,contextual,not_person,1.0,two:1
+κάλλιμος,ὄψ,1,contextual,not_person,1.0,beautiful:1
+προήκης,ἐρετμόν,1,contextual,not_person,1.0,plied:1
+κακός,ἀδαήμων,1,contextual,unlabeled,1.0,sorrow:1
+βαθύς,ῥηγμίς,1,contextual,unlabeled,1.0,keep:1
+ἄπρακτος,ἀνία,1,contextual,unlabeled,1.0,a cureless:1
+ἀλεγεινός,ἐφημοσύνη,1,contextual,unlabeled,1.0,hard:1
+πετραῖος,Σκύλλα,1,contextual,unlabeled,1.0,of:1
+ἠεροειδής,πέτρα,1,contextual,not_person,1.0,misty:1
+ἄκρος,σκόπελος,1,contextual,unlabeled,1.0,the tops:1
+ὀλίγος,ἰχθύς,1,contextual,unlabeled,1.0,little:1
+ἀμύμων,νῆσος,1,contextual,not_person,1.0,goodly:1
+αἰνός,κακός,1,contextual,not_person,1.0,most:1
+στυγερός,μῦθος,1,contextual,not_person,1.0,hateful:1
+θοός,νύξ,1,contextual,not_person,1.0,swift:1
+χαλεπός,ἄνεμος,1,contextual,not_person,1.0,fierce:1
+μέγας,πῶυ,1,contextual,not_person,1.0,great:1
+ἀθάνατος,Κίρκη,1,contextual,female,1.0,immortal:1
+γλαφυρός,λιμήν,1,contextual,not_person,1.0,hollow:1
+γλυκύς,ὕδωρ,1,contextual,not_person,1.0,sweet:1
+καλός,χορός,1,contextual,unlabeled,1.0,fair dancing:1
+ἐσθλός,ἄγαλμα,1,contextual,unlabeled,1.0,goodly:1
+ὀρθόκραιρος,βοῦς,1,contextual,not_person,1.0,straight horned:1
+τέρην,φύλλον,1,contextual,unlabeled,1.0,tender:1
+ἡδύς,ἀυτμή,1,contextual,unlabeled,1.0,hot:1
+νηλής,ὕπνος,1,contextual,not_person,1.0,pitiless:1
+τανύπεπλος,Λαμπετίη,1,contextual,unlabeled,1.0,long robes:1
+ἐπιεικής,ἀμοιβή,1,contextual,unlabeled,1.0,fit:1
+ὠμός,κρέας,1,contextual,not_person,1.0,raw:1
+μέγας,λαῖλαψ,1,contextual,unlabeled,1.0,furious:1
+μακρός,ἐρινεός,1,contextual,unlabeled,1.0,tall:1
+αἰζηός,νεῖκος,1,contextual,not_person,1.0,young men:1
+περιμήκης,δόρυ,1,contextual,not_person,1.0,the long:1
+ἴφθιμος,ἄλοχος,1,contextual,female,1.0,noble:1
+γερούσιος,οἶνος,1,contextual,not_person,1.0,to:1
+εὔξεστος,χηλός,1,contextual,not_person,1.0,polished:1
+πολυδαίδαλος,χρυσός,1,contextual,not_person,1.0,curiously wrought:1
+εὐήνωρ,χαλκός,1,contextual,not_person,1.0,strength:1
+ἐρικυδής,,1,contextual,female,1.0,glorious:1
+πηκτός,ἄροτρον,1,contextual,unlabeled,1.0,plough:1
+ἀμύμων,ἄκοιτις,1,contextual,unlabeled,1.0,peerless:1
+κουρίδιος,γυνή,1,contextual,female,1.0,wives:1
+μεταδήμιος,κακός,1,contextual,not_person,1.0,upon:1
+πυκνός,χηλός,1,contextual,not_person,1.0,strong:1
+ἀγαυός,πομπεύς,1,contextual,unlabeled,1.0,lordly:1
+τρητός,λίθος,1,contextual,not_person,1.0,pierced:1
+νήγρετος,ὕπνος,1,contextual,not_person,1.0,unawakening sleep:1
+τετράορος,ἵππος,1,contextual,not_person,1.0,four:1
+πετεινός,ἐλαφρός,1,contextual,unlabeled,1.0,of things:1
+ἐναλίγκιος,μῆδος,1,contextual,unlabeled,1.0,peer:1
+φαάντατος,ἀστήρ,1,contextual,unlabeled,0.0,
+ἀπορρῶξ,ἀκτή,1,contextual,not_person,1.0,side:1
+δυσαής,ἄνεμος,1,contextual,not_person,1.0,raised heavy:1
+λίθεος,ἱστός,1,contextual,not_person,1.0,stone:1
+περιμήκης,ἱστός,1,contextual,not_person,1.0,long:1
+ἁλιπόρφυρος,φᾶρος,1,contextual,not_person,1.0,purple:1
+ἀέναος,ὕδωρ,1,contextual,not_person,1.0,flowing:1
+ἀθάνατος,ὁδός,1,contextual,not_person,1.0,of immortals:1
+εὐρυσθενης,Ἐννοσίγαιος,1,contextual,male,1.0,sway:1
+ἴκελος,λίθος,1,contextual,not_person,0.0,
+περιμήκης,ὄρος,1,contextual,not_person,1.0,lofty:1
+διηνεκής,ἀτραπός,1,contextual,unlabeled,1.0,long:1
+πάνορμος,λιμήν,1,contextual,not_person,1.0,safe:1
+ἱκετήσιος,Ζεύς,1,contextual,male,1.0,suppliant's:1
+περικαλλής,τρίπους,1,contextual,not_person,1.0,beautiful:1
+ὑφαντός,εἷμα,1,contextual,not_person,1.0,woven:1
+πανάπαλος,ἀνήρ,1,contextual,male,1.0,fold:1
+δίπτυχος,λώπη,1,contextual,unlabeled,1.0,double:1
+εὐεργής,λώπη,1,contextual,unlabeled,1.0,well wrought:1
+κακός,νόος,1,contextual,not_person,1.0,evil:1
+εὐδείελος,τις,1,contextual,female,1.0,clear seen:1
+ἀθέσφατος,σῖτος,1,contextual,unlabeled,1.0,measure:1
+ἀγαθός,αἰγίβοτος,1,contextual,unlabeled,1.0,good:1
+παντοῖος,ὕλη,1,contextual,not_person,1.0,every sort:1
+ἐπηετανός,ἀρδμός,1,contextual,unlabeled,1.0,fail:1
+πολυκερδής,νόος,1,contextual,not_person,1.0,great:1
+ὠκύς,Ὀρσίλοχος,1,contextual,unlabeled,1.0,swift:1
+ταχύς,πούς,1,contextual,not_person,0.0,
+ἀγαυός,Φοῖνιξ,1,contextual,male,1.0,lordly:1
+μενοεικής,ληίς,1,contextual,unlabeled,1.0,hearts:1
+,Ἦλις,1,contextual,not_person,1.0,goodly:1
+κλόπιος,μῦθος,1,contextual,not_person,1.0,deceitful:1
+ἀγανός,εὐχωλή,1,contextual,unlabeled,1.0,with prayers:1
+ἀτειρής,χαλκός,1,contextual,not_person,1.0,stubborn:1
+εὐποίητος,εἷμα,1,contextual,not_person,1.0,finely wrought:1
+ἱερός,ἐλαία,1,contextual,not_person,1.0,sacred:1
+πολυθαρσής,μένος,1,contextual,not_person,1.0,dauntless:1
+τριακόσιοι,ἀνήρ,1,contextual,male,1.0,three hundred:1
+μενοεικής,βάλανος,1,contextual,unlabeled,1.0,content:1
+,Σπάρτη,1,contextual,unlabeled,1.0,fair women:1
+τεός,υἱός,1,contextual,male,1.0,thy:1
+παλαιός,γέρων,1,contextual,male,1.0,aged old:1
+κακός,καπνός,1,contextual,unlabeled,1.0,foul:1
+ταχύς,ἔλαφος,1,contextual,not_person,1.0,swift:1
+ψιλός,δέρμα,1,contextual,not_person,1.0,stripped:1
+τραχύς,ἀτραπός,1,contextual,unlabeled,1.0,path:1
+ὑλήεις,χῶρος,1,contextual,not_person,1.0,heights:1
+καλός,αὐλή,1,contextual,not_person,1.0,goodly:1
+μέγας,αὐλή,1,contextual,not_person,1.0,great:1
+περίδρομος,αὐλή,1,contextual,not_person,1.0,court space:1
+πυκνός,σταυρός,1,contextual,unlabeled,0.0,
+θαμέες,σταυρός,1,contextual,unlabeled,1.0,stakes:1
+θῆλυς,τοκάς,1,contextual,unlabeled,0.0,
+ἀντίθεος,μνηστήρ,1,contextual,male,1.0,godlike:1
+ζατρεφής,σίαλος,1,contextual,unlabeled,1.0,fatted:1
+βόειος,δέρμα,1,contextual,not_person,1.0,good:1
+εὐχροής,δέρμα,1,contextual,not_person,1.0,color:1
+ἀεικής,ἄλγος,1,contextual,not_person,1.0,cruel:1
+κραιπνός,πούς,1,contextual,not_person,1.0,swift:1
+ἀντίθεος,ἄναξ,1,contextual,male,1.0,godlike master:1
+ἀλλόθροος,ἀνήρ,1,contextual,male,1.0,strange:1
+ὁπόσος,κῆδος,1,contextual,not_person,1.0,all:1
+δασύς,ῥώψ,1,contextual,unlabeled,1.0,thick:1
+ἰονθάς,αἴξ,1,contextual,not_person,1.0,goat:1
+ἐνεύναιος,δέρμα,1,contextual,not_person,0.0,
+δασύς,δέρμα,1,contextual,not_person,1.0,hairy:1
+εὔθυμος,ἄναξ,1,contextual,male,0.0,
+σιάλος,ὗς,1,contextual,not_person,1.0,hogs:1
+αἴσιμος,ἔργον,1,contextual,not_person,1.0,righteous:1
+δυσμενής,ὁ,1,contextual,male,1.0,foemen:1
+ἀνάρσιος,ὁ,1,contextual,male,1.0,cruel:1
+ἀλλότριος,γαῖα,1,contextual,not_person,1.0,of others:1
+κρατερός,δέος,1,contextual,not_person,1.0,great:1
+εἷς,ἱερεῖον,1,contextual,unlabeled,1.0,one:1
+μέλας,ἤπειρος,1,contextual,unlabeled,1.0,dark:1
+,ἄφενος,1,contextual,unlabeled,1.0,so great:1
+ζατρεφής,αἴξ,1,contextual,not_person,1.0,wooers:1
+ταχύς,οἰωνός,1,contextual,unlabeled,1.0,swift:1
+ἤπιος,ἄναξ,1,contextual,male,0.0,
+κεδνός,ἄναξ,1,contextual,male,1.0,my good:1
+νώνυμος,φῦλον,1,contextual,unlabeled,1.0,wait:1
+ἀντίθεος,Ἀρκείσιος,1,contextual,unlabeled,1.0,godlike:1
+γλυκύς,μέθυ,1,contextual,not_person,1.0,sweet:1
+ὠνητός,μήτηρ,1,contextual,female,1.0,bore:1
+ἰθαγενής,ἴσος,1,contextual,not_person,1.0,his:1
+ὑπέρθυμος,παῖς,1,contextual,male,1.0,proud:1
+πολύκληρος,ἄνθρωπος,1,contextual,generic,1.0,wide possessions:1
+εὔξεστος,ἄκων,1,contextual,unlabeled,1.0,polished:1
+ἀγακλυτός,Ἰδομενεύς,1,contextual,unlabeled,1.0,glorious:1
+οἶος,μείς,1,contextual,unlabeled,1.0,a only:1
+εὔτυκτος,κυνέα,1,contextual,unlabeled,1.0,well wrought:1
+ὄγδοος,ἔτος,1,contextual,not_person,1.0,eighth:1
+ποντόπορος,ναῦς,1,contextual,not_person,1.0,seafaring:1
+ἄσπετος,ὦνος,1,contextual,not_person,1.0,vast:1
+ἀμαιμάκετος,ἱστός,1,contextual,not_person,1.0,tossing:1
+ἐυστρεφής,ὅπλον,1,contextual,unlabeled,1.0,benched:1
+ξεστός,ἐφόλκαιον,1,contextual,unlabeled,1.0,smooth:1
+πολυανθής,ὕλη,1,contextual,not_person,1.0,leafy:1
+νήποινος,βίοτος,1,contextual,not_person,1.0,without:1
+Αἰτωλός,ἀνήρ,1,contextual,male,1.0,aetolian:1
+πολυμενθης,γέρων,1,contextual,male,1.0,many:1
+ἄσπετος,κλαγγή,1,contextual,unlabeled,1.0,wondrous:1
+πενταέτηρος,ὗς,1,contextual,not_person,1.0,five:1
+διηνεκής,νῶτον,1,contextual,not_person,1.0,long:1
+αἰειγενέτης,θεός,1,contextual,male,1.0,that:1
+σκοτομήνιος,νύξ,1,contextual,not_person,1.0,moon:1
+μέγας,ζέφυρος,1,contextual,unlabeled,1.0,strong:1
+ἔφυδρος,ζέφυρος,1,contextual,unlabeled,1.0,blew:1
+ἠλεός,οἶνος,1,contextual,not_person,1.0,befooling:1
+αἰπύς,τεῖχος,1,contextual,not_person,1.0,steep:1
+πυκνός,ῥωπήιον,1,contextual,unlabeled,1.0,thick:1
+πηγυλίς,νύξ,1,contextual,not_person,1.0,arms:1
+ψυχρός,χιών,1,contextual,unlabeled,1.0,bitter cold:1
+φαεινός,ζῶμα,1,contextual,unlabeled,1.0,bright:1
+ὀλίγος,ὄψ,1,contextual,not_person,1.0,low:1
+θεῖος,ὄνειρος,1,contextual,not_person,1.0,from gods:1
+ἐύς,φώς,1,contextual,male,1.0,brave warrior:1
+νηκερδής,ἔπος,1,contextual,not_person,1.0,unprofitably:1
+ἐπημοιβός,χιτών,1,contextual,not_person,1.0,changes:1
+μέγας,χλαῖνα,1,contextual,not_person,1.0,great:1
+ἀλεξάνεμος,χλαῖνα,1,contextual,not_person,1.0,off wind:1
+εὐτρεφής,αἴξ,1,contextual,not_person,1.0,well fatted:1
+μέγας,αἴξ,1,contextual,not_person,1.0,large:1
+μεγάθυμος,Ὀδυσσεύς,1,contextual,male,1.0,great:1
+μαλακός,ὕπνος,1,contextual,not_person,1.0,soft:1
+ἀμύμων,μήτηρ,1,contextual,female,1.0,noble:1
+πρότερος,παῖς,1,contextual,male,1.0,former:1
+ἀθάνατος,ὅς,1,contextual,male,1.0,of immortals:1
+πρῶτος,ἀκτή,1,contextual,not_person,1.0,nearest:1
+ἀγανός,μῦθος,1,contextual,not_person,1.0,kindly:1
+ἴσος,κακός,1,contextual,not_person,1.0,equal:1
+εὔχαλκος,τρίπους,1,contextual,not_person,1.0,fair brazen:1
+ἀντίθεος,πατήρ,1,contextual,male,1.0,god like:1
+κηώεις,θάλαμος,1,contextual,not_person,1.0,vaulted treasure:1
+παμποίκιλος,πέπλος,1,contextual,not_person,1.0,broidered:1
+Σιδόνιος,βασιλεύς,1,contextual,male,1.0,of sidonians:1
+φαεινός,κρατήρ,1,contextual,not_person,1.0,bright:1
+καλλιπάρηος,Ἑλένη,1,contextual,female,1.0,fair:1
+πολυήρατος,γάμος,1,contextual,not_person,1.0,longed:1
+ἀργός,χήν,1,contextual,unlabeled,1.0,white:1
+πέλωρος,χήν,1,contextual,unlabeled,1.0,fowl:1
+ἀρηίφιλος,Μενέλαος,1,contextual,male,1.0,dear to:1
+Πύλιος,ἄστυ,1,contextual,not_person,1.0,of pylians:1
+ἔξοχος,δῶμα,1,contextual,not_person,1.0,had:1
+μεγάθυμος,Νηλεύς,1,contextual,unlabeled,1.0,great hearted:1
+ἀγαυός,Νηλεύς,1,contextual,unlabeled,1.0,the lordliest:1
+βαρύς,ἄτη,1,contextual,unlabeled,1.0,terrible:1
+δασυπλῆτις,θεά,1,contextual,unlabeled,1.0,brings:1
+ἐρίμυκος,βοῦς,1,contextual,not_person,1.0,deep lowing:1
+ἀντίθεος,Νηλεύς,1,contextual,unlabeled,1.0,godlike:1
+κραταιός,υἱός,1,contextual,male,1.0,stalwart:1
+μεγάθυμος,Οϊκλῆς,1,contextual,unlabeled,1.0,great hearted:1
+λαοσσόος,Ἀμφιάραος,1,contextual,unlabeled,1.0,rouser host:1
+παντοῖος,φιλότης,1,contextual,unlabeled,1.0,all manner:1
+ὑπέρθυμος,Πολυφείδης,1,contextual,unlabeled,1.0,high heart:1
+ἄριστος,μάντις,1,contextual,male,1.0,the best:1
+ἔμφυλος,ἀνήρ,1,contextual,male,1.0,kin:1
+καλλιρέεθρος,Χαλκίς,1,contextual,unlabeled,1.0,beautiful dark:1
+δῖος,Ἦλις,1,contextual,not_person,1.0,goodly:1
+θοός,νῆσος,1,contextual,not_person,1.0,sharp:1
+ἐσθλός,ἡγεμών,1,contextual,unlabeled,0.0,
+δανός,ξύλον,1,contextual,unlabeled,1.0,dry:1
+λιπαρός,νέος,1,contextual,male,1.0,sleek:1
+εὔξεστος,τράπεζα,1,contextual,not_person,0.0,
+αἰνός,ὀιζύς,1,contextual,unlabeled,1.0,grievous:1
+κακός,ἄλλος,1,contextual,not_person,1.0,more evil:1
+δαίφρων,ἄλοχος,1,contextual,female,1.0,wise:1
+ὠμός,γῆρας,1,contextual,not_person,1.0,untimely:1
+κυδάλιμος,παῖς,1,contextual,male,1.0,glorious:1
+τανύπεπλος,Κτιμένη,1,contextual,unlabeled,1.0,long robed:1
+πολυήρατος,ἥβη,1,contextual,unlabeled,1.0,youth:1
+ἀνακτόριος,ὗς,1,contextual,not_person,1.0,master's:1
+λευγαλέος,κῆδος,1,contextual,not_person,1.0,grievous:1
+περιπληθής,νῆσος,1,contextual,not_person,1.0,settled:1
+ἀγαθός,νῆσος,1,contextual,not_person,1.0,good:1
+εὔβοτος,νῆσος,1,contextual,not_person,0.0,
+εὔμηλος,νῆσος,1,contextual,not_person,1.0,herds:1
+οἰνοπληθής,νῆσος,1,contextual,not_person,1.0,abounding:1
+πολύπυρος,νῆσος,1,contextual,not_person,1.0,rich:1
+στυγερός,νοῦσος,1,contextual,unlabeled,1.0,hateful:1
+ναυσικλυτός,Φοῖνιξ,1,contextual,male,1.0,famed:1
+μυρίος,ἄθυρμα,1,contextual,unlabeled,1.0,countless:1
+καλός,Φοῖνιξ,1,contextual,female,1.0,comely:1
+μέγας,Φοῖνιξ,1,contextual,female,1.0,tall:1
+πολυπαίπαλος,Φοῖνιξ,1,contextual,male,1.0,wily:1
+πολύχαλκος,Σιδών,1,contextual,unlabeled,1.0,rich in:1
+ἀφνειός,Ἀρύβας,1,contextual,unlabeled,1.0,streams:1
+ὁδαῖος,ὦνος,1,contextual,not_person,1.0,of wares:1
+κερδαλέος,παῖς,1,contextual,male,1.0,cunning:1
+μυρίος,ὦνος,1,contextual,not_person,1.0,vast:1
+χρύσεος,ὅρμος,1,contextual,unlabeled,1.0,of gold:1
+ἰοχέαιρα,Ἄρτεμις,1,contextual,female,1.0,with:1
+ἐνάλιος,κήξ,1,contextual,unlabeled,1.0,sea:1
+ἤπιος,ἀνήρ,1,contextual,male,1.0,kindly:1
+ἀγαθός,βίος,1,contextual,unlabeled,1.0,well:1
+ταχύς,ἄγγελος,1,contextual,unlabeled,1.0,swift:1
+πιστός,ἑταῖρος,1,contextual,male,1.0,trusty:1
+δέκατος,ἐνιαυτός,1,contextual,not_person,1.0,tenth:1
+μόνος,παῖς,1,contextual,male,1.0,son:1
+τηλύγετος,παῖς,1,contextual,male,1.0,beloved:1
+ἐνεύναιος,χῆτος,1,contextual,unlabeled,1.0,bedding:1
+κακός,ἀράχνιον,1,contextual,unlabeled,1.0,haply foul:1
+χλωρός,ῥώψ,1,contextual,unlabeled,1.0,green:1
+θυμαλγής,ἔπος,1,contextual,not_person,1.0,stings heart:1
+ἀνήνυστος,ἔργον,1,contextual,not_person,1.0,no end:1
+μυρίος,δυσμενής,1,contextual,male,1.0,counting:1
+ὑλήεις,,1,contextual,male,1.0,wooded:1
+̓ἀχαιός,τις,1,contextual,male,1.0,the achaeans:1
+δύσμορος,Λαέρτης,1,contextual,unlabeled,1.0,wretched:1
+ἀμφίπολος,ταμία,1,contextual,female,1.0,housewife:1
+χρύσεος,δῶρον,1,contextual,not_person,1.0,golden:1
+φίλος,,1,contextual,male,1.0,thy:1
+ποῖος,ναῦς,1,contextual,not_person,1.0,what manner:1
+,βουλή,1,contextual,not_person,1.0,wise:1
+Ἀχαιός,κόρος,1,contextual,unlabeled,1.0,of achaeans:1
+δοιώ,θεράπων,1,contextual,male,1.0,meats:1
+δαήμων,θεράπων,1,contextual,male,1.0,skilled:1
+πρόφρων,θυμός,1,contextual,not_person,1.0,a ready:1
+κρατερός,φύλοπις,1,contextual,unlabeled,1.0,mighty:1
+αἴσιμος,ἦμαρ,1,contextual,not_person,1.0,of doom:1
+πολύβουλος,̓ἀθήνη,1,contextual,female,1.0,rich counsel:1
+δοιοί,βοάγριον,1,contextual,unlabeled,1.0,hide:1
+ἴφθιμος,βασίλεια,1,contextual,female,1.0,noble:1
+τέρην,δάκρυον,1,contextual,not_person,1.0,grow:1
+θυμηδής,χρῆμα,1,contextual,unlabeled,1.0,pleasant:1
+πολύπυρος,δουλιχίον,1,contextual,unlabeled,1.0,rich:1
+ποιήεις,δουλιχίον,1,contextual,unlabeled,1.0,came:1
+ξεστός,θρόνος,1,contextual,not_person,1.0,polished:1
+κακομήχανος,Ἀντίνοος,1,contextual,unlabeled,1.0,deviser evil:1
+μενοεικής,ζωή,1,contextual,unlabeled,1.0,pleasant:1
+ἄτιμος,οἶκος,1,contextual,not_person,1.0,without:1
+ἐνιαύσιος,ὗς,1,contextual,not_person,1.0,a year:1
+ὠκύς,ἄγγελος,1,contextual,unlabeled,1.0,swift:1
+ἑρμαῖος,λόφος,1,contextual,unlabeled,1.0,of hermes:1
+ἔισος,δαίς,1,contextual,not_person,1.0,equal:1
+στυγερός,κλαυθμός,1,contextual,unlabeled,1.0,woeful:1
+ὑπηοῖος,στίβη,1,contextual,unlabeled,1.0,overcome:1
+λεπτός,ἠλάκατα,1,contextual,unlabeled,0.0,
+ἐπιχθόνιος,τις,1,contextual,unknown,1.0,earth:1
+κολλητός,ἅρμα,1,contextual,unlabeled,1.0,jointed:1
+,τις,1,contextual,not_person,1.0,bad:1
+θυμαρής,σκῆπτρον,1,contextual,unlabeled,1.0,liking:1
+λευγαλέος,πτωχός,1,contextual,male,1.0,woeful:1
+παιπαλόεις,ὁδός,1,contextual,not_person,1.0,rugged:1
+τυκτός,κρήνη,1,contextual,not_person,1.0,flowing:1
+καλλίρους,κρήνη,1,contextual,not_person,1.0,fair:1
+ὑδατοτρεφής,αἴγειρος,1,contextual,unlabeled,1.0,waters:1
+κυκλοτερής,ἄλσος,1,contextual,not_person,1.0,circling sides:1
+ἀεικής,ἔπος,1,contextual,not_person,1.0,unseemly:1
+κρηναῖος,νύμφη,1,contextual,female,1.0,fountain:1
+κακός,νομεύς,1,contextual,unlabeled,1.0,evil:1
+εὐερκής,θύρα,1,contextual,not_person,1.0,well:1
+ἀγρότερος,αἴξ,1,contextual,not_person,1.0,wild:1
+μέγας,τέμενος,1,contextual,unlabeled,1.0,wide:1
+ἄμφω,οὖς,1,contextual,unlabeled,1.0,both:1
+βαθύς,ὕλη,1,contextual,not_person,1.0,thick:1
+μέλινος,οὐδός,1,contextual,not_person,1.0,threshold:1
+κυπαρίσσινος,σταθμός,1,contextual,unlabeled,1.0,of cypress:1
+οὖλος,ἄρτος,1,contextual,unlabeled,1.0,whole:1
+περικαλλής,κάνεον,1,contextual,unlabeled,1.0,beautiful:1
+ἀρίγνωτος,συβώτης,1,contextual,unlabeled,1.0,notorious:1
+κακός,ἰατήρ,1,contextual,unlabeled,1.0,of ills:1
+,ἀοιδός,1,contextual,male,1.0,minstrel:1
+Ἀχαιός,προίξ,1,contextual,unlabeled,1.0,the achaeans:1
+Ἀχαιός,κακός,1,contextual,not_person,1.0,of achaeans:1
+πολύπλαγκτος,λῃστήρ,1,contextual,unlabeled,1.0,roaming:1
+θαρσαλέος,προίκτης,1,contextual,unlabeled,1.0,bold:1
+ἀναιδής,προίκτης,1,contextual,unlabeled,1.0,shameless:1
+πρυμνός,νῶτον,1,contextual,not_person,1.0,base:1
+ἐύπλειος,πήρα,1,contextual,not_person,1.0,filled:1
+ἀργεννός,ὄις,1,contextual,not_person,1.0,white:1
+λυγρός,γαστήρ,1,contextual,not_person,1.0,wretched:1
+δύστηνος,ἀλήτης,1,contextual,male,1.0,wretched:1
+ἐπουράνιος,θεός,1,contextual,male,1.0,heaven:1
+ἀλλοδαπός,ξένος,1,contextual,male,1.0,strangers afar:1
+ἱμερόεις,ἔπος,1,contextual,not_person,1.0,longing:1
+ἀτελής,θάνατος,1,contextual,not_person,1.0,utter:1
+ὁμός,ὀιζύς,1,contextual,unlabeled,1.0,in common:1
+χαλεπός,μνηστήρ,1,contextual,male,1.0,harsh:1
+αἰδοῖος,ἀλήτης,1,contextual,male,1.0,shame:1
+Ἀχαιός,πολύς,1,contextual,unlabeled,1.0,of achaeans:1
+καλός,ἱερεῖον,1,contextual,unlabeled,1.0,goodly:1
+πανδήμιος,πτωχός,1,contextual,male,1.0,public:1
+μάργος,γαστήρ,1,contextual,not_person,0.0,
+κακοείμων,πτωχός,1,contextual,male,1.0,tattered:1
+κακοῦργος,γαστήρ,1,contextual,not_person,1.0,worker evil:1
+βαρύς,χείρ,1,contextual,not_person,1.0,heavy:1
+καλός,μηρός,1,contextual,not_person,1.0,comely:1
+μέγας,μηρός,1,contextual,not_person,1.0,great:1
+στιβαρός,βραχίων,1,contextual,unlabeled,1.0,mighty:1
+ἄμφω,ὁ,1,contextual,male,1.0,both:1
+πόλυτλας,Ὀδυσσεύς,1,contextual,male,1.0,much enduring:1
+φοίνιος,στόμα,1,contextual,unlabeled,1.0,red:1
+πτωχός,κοίρανος,1,contextual,unlabeled,1.0,beggars:1
+μέγας,γαστήρ,1,contextual,not_person,1.0,great:1
+ἀκιδνός,οὐδείς,1,contextual,not_person,1.0,feebler:1
+ἄμβροτος,δῶρον,1,contextual,not_person,1.0,relaxed immortal:1
+ἀμβρόσιος,κάλλος,1,contextual,unlabeled,1.0,balm ambrosial:1
+ἱμερόεις,χορός,1,contextual,unlabeled,1.0,lovely:1
+αἰνοπαθής,ἐγώ,1,contextual,female,1.0,wretchedness:1
+μαλακός,κῶμα,1,contextual,unlabeled,1.0,slumber:1
+μαλακός,θάνατος,1,contextual,not_person,1.0,soft soft:1
+ὄλβιος,ἀνήρ,1,contextual,male,1.0,rich:1
+ἀλεγεινός,ῥυστακτύς,1,contextual,unlabeled,1.0,grievous:1
+κεῖνος,Ἶρος,1,contextual,unlabeled,1.0,sits:1
+Ἴασος,Ἄργος,1,contextual,not_person,1.0,iasian:1
+πλείων,μνηστήρ,1,contextual,male,1.0,more:1
+ἐϋκνήμις,Ἀχαιός,1,contextual,male,1.0,well greaved:1
+ἀγαθός,γυνή,1,contextual,female,1.0,worth:1
+ἀφνειός,θυγάτηρ,1,contextual,female,1.0,rich:1
+φίλος,δαί̓ς,1,contextual,unlabeled,1.0,for friends:1
+μέγας,πέπλος,1,contextual,not_person,1.0,large:1
+περικαλλής,πέπλος,1,contextual,not_person,1.0,beautiful:1
+ποικίλος,πέπλος,1,contextual,not_person,1.0,richly:1
+χρύσεος,περόνη,1,contextual,unlabeled,1.0,golden:1
+εὔγναμπτος,κλείς,1,contextual,unlabeled,1.0,curved:1
+πολυδαίδαλος,ὅρμος,1,contextual,unlabeled,1.0,cunningly:1
+τρίγληνος,ἕρμα,1,contextual,unlabeled,1.0,three:1
+μορόεις,ἕρμα,1,contextual,unlabeled,1.0,clustering:1
+περικαλλής,ἄγαλμα,1,contextual,unlabeled,1.0,exceeding:1
+Ἀχαιός,ἄλλος,1,contextual,male,1.0,of achaeans:1
+κάγκανος,ξύλον,1,contextual,unlabeled,1.0,faggots:1
+αὖος,ξύλον,1,contextual,unlabeled,1.0,newly:1
+περίκηλος,ξύλον,1,contextual,unlabeled,0.0,
+αἰδοῖος,βασίλεια,1,contextual,female,1.0,honored:1
+καλλιπάρηος,Μελανθώ,1,contextual,unlabeled,1.0,cheeked:1
+ὀνείδειος,ἔπος,1,contextual,not_person,1.0,reviling:1
+τάλας,ξένος,1,contextual,male,1.0,but:1
+χαλκήιος,δόμος,1,contextual,not_person,0.0,
+ἀγακλειτός,βασιλεία,1,contextual,unlabeled,1.0,glorious:1
+Ὀδύσσειος,δόμος,1,contextual,not_person,1.0,of odysseus:1
+ἠβαιός,θρίξ,1,contextual,unlabeled,1.0,a trace:1
+ἐπηετανός,σῖτος,1,contextual,unlabeled,1.0,year:1
+εὐκαμπής,δρέπανον,1,contextual,unlabeled,1.0,curved:1
+διηνεκής,ὤλξ,1,contextual,unlabeled,1.0,straight end:1
+πρῶτος,πρόμαχος,1,contextual,unlabeled,1.0,foremost:1
+μέγας,τις,1,contextual,male,1.0,great:1
+κραταιός,τις,1,contextual,male,1.0,mighty:1
+φίλος,δῶμα,1,contextual,not_person,1.0,cared:1
+Δουλίχιον,κῆρυξ,1,contextual,male,1.0,dulichium:1
+καλός,ἔντεα,1,contextual,unlabeled,1.0,goodly:1
+ἀκηδής,ὁ,1,contextual,not_person,1.0,uncared:1
+ὀμφαλόεις,ἀσπίς,1,contextual,unlabeled,1.0,bossy:1
+χρύσεος,λύχνον,1,contextual,unlabeled,1.0,golden:1
+περικαλλής,φάος,1,contextual,not_person,1.0,most beauteous:1
+μέγας,θαῦμα,1,contextual,unlabeled,1.0,great:1
+ἐλάτινος,δοκός,1,contextual,unlabeled,1.0,fir:1
+δινωτός,κλισία,1,contextual,unlabeled,1.0,chair:1
+προσφυής,θρῆνυς,1,contextual,unlabeled,1.0,foot:1
+μέγας,κῶας,1,contextual,unlabeled,1.0,great:1
+λευκώλενος,δμωή,1,contextual,unlabeled,1.0,white armed:1
+ἀδεής,κύων,1,contextual,not_person,1.0,shameless:1
+ἀμύμων,βασιλεύς,1,contextual,male,1.0,blameless:1
+περίμετρος,φᾶρος,1,contextual,not_person,1.0,wide:1
+ταφήιος,φᾶρος,1,contextual,not_person,1.0,a shroud:1
+παλαίφατος,δρῦς,1,contextual,not_person,1.0,ancient:1
+πλείων,ἄχος,1,contextual,not_person,1.0,more:1
+καλός,γαῖα,1,contextual,not_person,1.0,fair:1
+περίρρυτος,γαῖα,1,contextual,not_person,1.0,begirt:1
+ἀπειρέσιος,ἄνθρωπος,1,contextual,generic,1.0,past counting:1
+δῖος,Πελασγός,1,contextual,unlabeled,1.0,goodly:1
+μέγας,πόλις,1,contextual,not_person,1.0,great:1
+μεγάθυμος,Δευκαλίων,1,contextual,unlabeled,1.0,great hearted:1
+ὁπλότερος,Αἴθων,1,contextual,unlabeled,1.0,famous:1
+χαλεπός,λιμήν,1,contextual,not_person,1.0,difficult:1
+δέκατος,ἠώς,1,contextual,not_person,1.0,tenth:1
+ἑνδέκατος,ἠώς,1,contextual,not_person,1.0,the eleventh:1
+μέγας,ἄνεμος,1,contextual,not_person,1.0,strong:1
+χαλεπός,δαίμων,1,contextual,not_person,1.0,angry:1
+ἔτυμος,ψεῦδος,1,contextual,unlabeled,1.0,truth:1
+ὅμοιος,ψεῦδος,1,contextual,unlabeled,1.0,like:1
+ἀκροπόλος,ὄρος,1,contextual,not_person,1.0,lofty:1
+καλός,παρήιον,1,contextual,unlabeled,1.0,fair:1
+διπλόος,χλαῖνα,1,contextual,not_person,1.0,double fold:1
+δίδυμος,αὐλός,1,contextual,unlabeled,1.0,double:1
+πρότερος,πούς,1,contextual,not_person,1.0,front:1
+ποικίλος,ἑλλός,1,contextual,unlabeled,0.0,
+ἰσχαλέος,κρόμυον,1,contextual,unlabeled,1.0,dried:1
+Ἀχαιός,παῦρος,1,contextual,male,1.0,of achaeans:1
+χάλκειος,ἄορ,1,contextual,not_person,1.0,bronze:1
+καλός,δίπλαξ,1,contextual,unlabeled,1.0,fair:1
+πορφύρεος,δίπλαξ,1,contextual,unlabeled,1.0,purple:1
+τερμιόεις,χιτών,1,contextual,not_person,1.0,fringed:1
+προγενής,κῆρυξ,1,contextual,male,0.0,
+φαεινός,περόνη,1,contextual,unlabeled,1.0,shining:1
+κακός,αἶσις,1,contextual,unlabeled,1.0,evil:1
+ἀλλοῖος,ἀνήρ,1,contextual,male,0.0,
+ὕπατος,Ζεύς,1,contextual,male,1.0,highest:1
+ἄριστος,Ζεύς,1,contextual,male,1.0,best:1
+θυμοφθόρος,ὅς,1,contextual,male,1.0,with pain:1
+ἐπίφρων,μῆτις,1,contextual,unlabeled,1.0,prudent:1
+νιφόεις,ὄρος,1,contextual,not_person,1.0,snowy:1
+ἄυπνος,νύξ,1,contextual,not_person,1.0,sleepless:1
+ἀεικής,κοίτη,1,contextual,unlabeled,1.0,foul:1
+παλαιός,γραῦς,1,contextual,female,1.0,old true:1
+φίλιος,ξένος,1,contextual,male,1.0,welcome:1
+πυκνός,μῆδος,1,contextual,unlabeled,1.0,old:1
+ὀλοφυδνός,ἔπος,1,contextual,not_person,1.0,lamentation:1
+θεουδής,θυμός,1,contextual,not_person,1.0,god fearing:1
+μητρῷος,δῶμα,1,contextual,not_person,1.0,mother's:1
+πενταέτηρος,βοῦς,1,contextual,not_person,1.0,five years:1
+ἴσος,δαίς,1,contextual,not_person,1.0,equal:1
+ἠνεμόεις,πτύξ,1,contextual,unlabeled,1.0,windy:1
+πυκνός,λόχμη,1,contextual,unlabeled,1.0,wild thick:1
+δολιχός,δόρυ,1,contextual,not_person,1.0,long:1
+φαεινός,δόρυ,1,contextual,not_person,1.0,bright:1
+στερεός,λίθος,1,contextual,not_person,1.0,hard:1
+ἡδύς,κοῖτος,1,contextual,unlabeled,1.0,rest:1
+ἀμετρητος,πένθος,1,contextual,not_person,1.0,beyond measure:1
+ἀμφίπολος,ἔργον,1,contextual,not_person,1.0,my women:1
+πυκνός,μελεδών,1,contextual,unlabeled,1.0,crowding close:1
+ἀδινός,κῆρ,1,contextual,not_person,1.0,throbbing:1
+ὀξύς,μελεδών,1,contextual,unlabeled,1.0,sharp:1
+πυκινός,πέταλον,1,contextual,unlabeled,1.0,thick:1
+πολυηχής,φωνή,1,contextual,unlabeled,1.0,rich:1
+ἀπερείσιος,ἕδνον,1,contextual,unlabeled,1.0,past counting:1
+μέγας,ἀετός,1,contextual,unlabeled,1.0,great:1
+δῖος,αἰθήρ,1,contextual,unlabeled,1.0,bright:1
+βρότεος,φωνή,1,contextual,unlabeled,1.0,of mortal:1
+τηλεκλειτός,κόρη,1,contextual,female,1.0,of famed:1
+ἐσθλός,ὕπαρ,1,contextual,unlabeled,1.0,vision:1
+τεός,πόσις,1,contextual,male,1.0,thy:1
+μελιηδής,ὕπνος,1,contextual,not_person,1.0,sweet:1
+ἀμενηνός,ὄνειρος,1,contextual,not_person,1.0,shadowy:1
+ἀκράαντος,ἔπος,1,contextual,not_person,1.0,no fulfillment:1
+ξεστός,κέρας,1,contextual,unlabeled,1.0,polished:1
+αἰνός,ὄνειρος,1,contextual,not_person,1.0,strange:1
+δυσώνυμος,ἠώς,1,contextual,not_person,1.0,evil:1
+πολύτροπος,ἀνήρ,1,contextual,male,1.0,many devices:1
+ἔσχατος,Αἰθίοψ,1,contextual,unlabeled,1.0,the farthermost:1
+ἀμύμων,Αἴγισθος,1,contextual,male,1.0,of noble:1
+τηλεκλυτός,Ὀρέστης,1,contextual,male,1.0,famed:1
+ἀθρόος,πᾶς,1,contextual,not_person,1.0,full:1
+δύσμορος,Ὀδυσσεύς,1,contextual,male,1.0,hapless man:1
+δενδρήεις,νῆσος,1,contextual,not_person,1.0,wooded:1
+ὀλοόφρων,Ἄτλας,1,contextual,unlabeled,1.0,baneful:1
+μαλακός,λόγος,1,contextual,unlabeled,1.0,soft:1
+αἱμύλος,λόγος,1,contextual,unlabeled,1.0,wheedling:1
+ἀντίθεος,Πολύφημος,1,contextual,unlabeled,1.0,godlike:1
+ἁδινός,μῆλον,1,contextual,not_person,0.0,
+βριθύς,ἔγχος,1,contextual,not_person,1.0,heavy and:1
+μέγας,ἔγχος,1,contextual,not_person,1.0,huge:1
+στιβαρός,ἔγχος,1,contextual,not_person,1.0,strong:1
+αὔλειος,οὐδός,1,contextual,not_person,1.0,court:1
+φίλος,ἤτορ,1,contextual,unlabeled,0.0,
+εὔξοος,δουροδόκη,1,contextual,unlabeled,1.0,set:1
+ποικίλος,κλισμός,1,contextual,unlabeled,1.0,inlaid:1
+περικαλλής,κίθαρις,1,contextual,unlabeled,1.0,beautiful:1
+οἶνοψ,πόντος,1,contextual,not_person,1.0,wine dark:1
+αἴθων,σίδηρος,1,contextual,not_person,1.0,shining:1
+ὑλήεις,Νήιον,1,contextual,unlabeled,1.0,woody:1
+ἀμφίπολος,γραῦς,1,contextual,female,1.0,aged:1
+χαλεπός,ἀνήρ,1,contextual,male,1.0,savage:1
+ἀέκων,ἐκεῖνος,1,contextual,male,1.0,will:1
+σιδήρεος,δέσμα,1,contextual,unlabeled,1.0,of iron:1
+καλός,ὄμμα,1,contextual,unlabeled,1.0,beautiful:1
+μάκαρος,υἱός,1,contextual,male,1.0,man:1
+οἶος,ἐκεῖνος,1,contextual,male,1.0,alone:1
+ἄριστος,ὅσος,1,contextual,male,1.0,princes:1
+ἀνδροφόνος,φάρμακον,1,contextual,not_person,1.0,deadly:1
+χαλκήρης,ἰός,1,contextual,unlabeled,1.0,bronze tipped:1
+μέγας,μέγαρον,1,contextual,not_person,1.0,mighty:1
+δῖος,Νέστωρ,1,contextual,male,1.0,goodly:1
+Ἀχαιός,δεύτατος,1,contextual,unlabeled,1.0,of achaeans:1
+χαλκοχίτων,δεύτατος,1,contextual,unlabeled,1.0,coated:1
+λυγρός,ἀοιδή,1,contextual,not_person,1.0,woeful:1
+Ἀχαιός,βασιλεύς,1,contextual,male,1.0,of achaeans:1
+νέος,βασιλεύς,1,contextual,male,1.0,young:1
+παλαιός,βασιλεύς,1,contextual,male,1.0,old:1
+ἀέκων,σύ,1,contextual,unknown,1.0,by:1
+ποῖος,γαῖα,1,contextual,not_person,1.0,what:1
+περικαλλής,αὐλή,1,contextual,not_person,1.0,beautiful:1
+κεδνός,Εὐρύκλεια,1,contextual,unlabeled,1.0,hearted:1
+ποιητός,θάλαμος,1,contextual,not_person,1.0,well:1
+μαλακός,χιτών,1,contextual,not_person,1.0,soft:1
+πυκιμηδής,γραῖα,1,contextual,unlabeled,1.0,wise:1
+ἀργύρεος,κορώνη,1,contextual,not_person,1.0,silver:1
+ἀμαλός,σκύλαξ,1,contextual,unlabeled,1.0,tender:1
+κύντερος,ἄλλος,1,contextual,not_person,1.0,worse:1
+ἄσχετος,Κύκλωψ,1,contextual,male,1.0,unrestrained:1
+μαλακός,λέκτρον,1,contextual,unlabeled,1.0,soft:1
+ἠερόεις,κέλευθος,1,contextual,not_person,1.0,murky:1
+ἀψόρροος,Ὠκεανός,1,contextual,not_person,1.0,backward flowing:1
+γλυκύς,μέλι,1,contextual,unlabeled,1.0,sweet:1
+κλυτός,ἔργον,1,contextual,not_person,1.0,in:1
+εὐπλόκαμος,Ἄρτεμις,1,contextual,female,1.0,fair tressed:1
+στυγερός,γαῖα,1,contextual,not_person,1.0,hateful:1
+ἀνεκτός,κακός,1,contextual,not_person,0.0,
+κακός,ὄνειρος,1,contextual,not_person,1.0,evil:1
+αἰγλήεις,Ὄλυμπος,1,contextual,not_person,1.0,gleaming:1
+θυμαλγής,κάματος,1,contextual,unlabeled,1.0,labour:1
+ὀξύς,ἔγχος,1,contextual,not_person,1.0,sharp:1
+εὐποίητος,θρόνον,1,contextual,unlabeled,1.0,shapely:1
+πορφύρεος,τάπης,1,contextual,unlabeled,1.0,of purple:1
+μελάνυδρος,κρήνη,1,contextual,not_person,1.0,of dark:1
+Ἀχαιός,δρηστήρ,1,contextual,unlabeled,1.0,of acheans:1
+καλός,ἕρκος,1,contextual,unlabeled,1.0,fair:1
+Ἀχαιός,δαίτη,1,contextual,unlabeled,1.0,the achaeans:1
+πολύπλαγκτος,ἄνθρωπος,1,contextual,generic,1.0,far wandering:1
+λευγαλέος,ἄλγος,1,contextual,not_person,1.0,wretched:1
+ἀλλότριος,βοῦς,1,contextual,not_person,1.0,others:1
+δύστηνος,ὁ,1,contextual,male,1.0,hapless:1
+ἀριστερός,ὄρνις,1,contextual,not_person,1.0,on left:1
+καλός,κάνεον,1,contextual,unlabeled,1.0,beautiful:1
+ἀεικής,δίφρος,1,contextual,not_person,1.0,mean:1
+ὀλίγος,τράπεζα,1,contextual,not_person,1.0,little:1
+λιγύς,ἀγορητής,1,contextual,unlabeled,1.0,clear:1
+σκιερός,ἄλσος,1,contextual,not_person,1.0,shady:1
+θεσπέσιος,κτέαρ,1,contextual,unlabeled,1.0,boundless:1
+ἀντίβιος,ἔπος,1,contextual,not_person,0.0,
+ἤπιος,μῦθος,1,contextual,not_person,1.0,gentle:1
+ἀλλότριος,γναθμός,1,contextual,unlabeled,1.0,alien:1
+αἱμοφόρυκτος,κρέας,1,contextual,not_person,1.0,bedabbled blood:1
+κακός,ἀχλύς,1,contextual,unlabeled,1.0,evil:1
+ἄμφω,πούς,1,contextual,not_person,1.0,two:1
+ἀεικής,νόος,1,contextual,not_person,1.0,wise meanly:1
+ἐπίμαστος,ἀλήτης,1,contextual,male,1.0,filthy wanting:1
+ἡδύς,δεῖπνον,1,contextual,unlabeled,1.0,sweet:1
+μενοεικής,δεῖπνον,1,contextual,unlabeled,1.0,one:1
+ἀχάριστος,ἄλλος,1,contextual,not_person,1.0,graceless:1
+εὐκαμπής,κλείς,1,contextual,unlabeled,1.0,bent:1
+καλός,κλείς,1,contextual,unlabeled,1.0,goodly:1
+χάλκειος,κλείς,1,contextual,unlabeled,1.0,of bronze:1
+δαίφρων,Ὀρτίλοχος,1,contextual,unlabeled,1.0,wise:1
+τριακόσιοι,μῆλον,1,contextual,not_person,1.0,three hundred:1
+θῆλυς,ὅς,1,contextual,female,1.0,mares:1
+καρτερόθυμος,υἱός,1,contextual,male,1.0,stout hearted:1
+ὑψηλός,δῶμα,1,contextual,not_person,1.0,lofty:1
+προσκηδής,ξενοσύνη,1,contextual,unlabeled,1.0,loving:1
+δρύινος,οὐδός,1,contextual,not_person,1.0,oak:1
+ὑψηλός,σανίς,1,contextual,not_person,1.0,high:1
+φαεινός,ὅς,1,contextual,male,1.0,case:1
+νήπιος,ἀγροιώτης,1,contextual,unlabeled,1.0,boors:1
+ἀάατος,ἆθλος,1,contextual,not_person,1.0,decisive:1
+ἄφρων,θυμός,1,contextual,not_person,1.0,witless:1
+εἷς,τάφρος,1,contextual,unlabeled,1.0,one:1
+μακρός,τάφρος,1,contextual,unlabeled,1.0,long:1
+καλός,κρατήρ,1,contextual,not_person,1.0,fair:1
+ἄτριπτος,χείρ,1,contextual,not_person,1.0,unworn:1
+ἁπαλός,χείρ,1,contextual,not_person,1.0,delicate:1
+εὔπεπλος,Ἀχαιίς,1,contextual,unlabeled,1.0,fair robed:1
+ἀργαλέος,ἔπος,1,contextual,not_person,1.0,grievous:1
+μέγας,δίφρος,1,contextual,not_person,1.0,great:1
+μέγας,οὐλή,1,contextual,unlabeled,1.0,great:1
+δῖος,Φιλοίτιος,1,contextual,unlabeled,1.0,goodly:1
+κυδάλιμος,κῆρ,1,contextual,not_person,1.0,noble:1
+ἁγνός,ἑορτή,1,contextual,unlabeled,1.0,holy:1
+ἀγκύλος,τόξον,1,contextual,not_person,1.0,curved:1
+θεοειδής,Ἀντίνοος,1,contextual,unlabeled,1.0,godlike:1
+ἠβαιός,φρήν,1,contextual,not_person,1.0,content:1
+ὑπερφίαλος,ἐγώ,1,contextual,male,0.0,
+ἀγακλυτός,Εὐρυτίων,1,contextual,unlabeled,1.0,foolish glorious:1
+μεγάθυμος,Πειρίθοος,1,contextual,unlabeled,1.0,of greathearted:1
+ἀεσίφρων,θυμός,1,contextual,not_person,1.0,folly:1
+κουρότερος,ἀνήρ,1,contextual,male,1.0,younger:1
+ἀμύμων,ἀνήρ,1,contextual,male,1.0,noble:1
+πτωχός,ἀνήρ,1,contextual,male,1.0,beggar:1
+ἀγαθός,πατήρ,1,contextual,male,1.0,good:1
+ἱππόβοτος,Ἦλις,1,contextual,not_person,1.0,horse pasturing:1
+ταχύς,κύων,1,contextual,not_person,1.0,swift:1
+χαλεπός,χόλος,1,contextual,unlabeled,1.0,of:1
+βύβλινος,ὅπλον,1,contextual,unlabeled,1.0,curved:1
+κακός,ἀλήτης,1,contextual,male,1.0,rascally:1
+νέος,κόλλοψ,1,contextual,unlabeled,0.0,
+ἐυστρεφής,ἔντερον,1,contextual,unlabeled,1.0,twisted:1
+ἀγκυλομήτης,Κρόνος,1,contextual,unlabeled,1.0,counselling:1
+ὠκύς,ὀιστός,1,contextual,not_person,1.0,swift:1
+κοῖλος,φαρέτρα,1,contextual,unlabeled,1.0,hollow:1
+πρῶτος,στειλειή,1,contextual,unlabeled,1.0,one:1
+χαλκοβαρής,ἰός,1,contextual,unlabeled,1.0,weighted:1
+μέγας,οὐδός,1,contextual,not_person,1.0,great threshold:1
+ἔμπλεος,φαρέτρα,1,contextual,unlabeled,1.0,full:1
+πικρός,ὀιστός,1,contextual,not_person,1.0,bitter:1
+ἁπαλός,αὐχήν,1,contextual,unlabeled,1.0,tender:1
+παχύς,αὐλός,1,contextual,unlabeled,1.0,thick:1
+ἀνδρόμεος,αἷμα,1,contextual,not_person,1.0,man:1
+ἐυκτίμενος,Ἰθάκη,1,contextual,not_person,1.0,settled:1
+εἰκοσάβοιος,τιμή,1,contextual,unlabeled,1.0,twenty:1
+ὠκύμορος,ἰός,1,contextual,unlabeled,1.0,bring swift:1
+χάλκεος,φάσγανον,1,contextual,not_person,1.0,of bronze:1
+ἀκαχμένος,φάσγανον,1,contextual,not_person,1.0,edged:1
+θοός,βέλος,1,contextual,not_person,1.0,swift:1
+τετραθέλυμνος,σάκος,1,contextual,unlabeled,1.0,four fold:1
+ἴφθιμος,κράς,1,contextual,unlabeled,0.0,
+εὔτυκτος,κυνέη,1,contextual,not_person,1.0,well wrought:1
+ἄλκιμος,δόρυ,1,contextual,not_person,1.0,mighty:1
+ἄκρος,οὐδός,1,contextual,not_person,1.0,topmost:1
+εἷς,ἐφορμή,1,contextual,unlabeled,1.0,a single:1
+διοτρεφής,Ἀγέλαος,1,contextual,unlabeled,1.0,fostered:1
+ἀίδηλος,ἀνήρ,1,contextual,male,1.0,pestilent:1
+καλός,τρυφάλεια,1,contextual,unlabeled,1.0,goodly:1
+εὐρύς,σάκος,1,contextual,unlabeled,1.0,broad:1
+γέρων,σάκος,1,contextual,unlabeled,1.0,old:1
+θυμαλγής,δεσμός,1,contextual,not_person,1.0,galling:1
+ὀλοός,δεσμός,1,contextual,not_person,1.0,direful:1
+λαοσσόος,Ἀθήνη,1,contextual,female,1.0,rouser hosts:1
+λευκώλενος,Ἑλένη,1,contextual,female,1.0,white:1
+ἑτεραλκής,νίκη,1,contextual,unlabeled,1.0,turn:1
+αἰθαλόεις,μέγαρον,1,contextual,not_person,1.0,trial:1
+ταρφύς,ἰός,1,contextual,unlabeled,1.0,swiftly falling:1
+κενός,εὖγμα,1,contextual,unlabeled,1.0,empty:1
+πρότερος,κακός,1,contextual,not_person,1.0,their former:1
+ἄκρος,ῥινόν,1,contextual,unlabeled,1.0,surface:1
+φιλοκέρτομος,Πολυθερσείδης,1,contextual,unlabeled,1.0,lover of:1
+μέσος,κενεών,1,contextual,unlabeled,1.0,full:1
+φθισίμβροτος,αἰγίς,1,contextual,unlabeled,1.0,mortals:1
+αἰόλος,οἶστρος,1,contextual,unlabeled,1.0,darting:1
+γαμψῶνυξ,αἰγυπιός,1,contextual,unlabeled,1.0,vultures:1
+ἀγκυλχείλης,αἰγυπιός,1,contextual,unlabeled,1.0,crooked:1
+ἀτάσθαλος,τις,1,contextual,not_person,1.0,wanton:1
+γλυκύς,νόστος,1,contextual,not_person,1.0,joyous:1
+δυσηλεγής,θάνατος,1,contextual,not_person,1.0,grievous:1
+ἑρκεῖος,Ζεύς,1,contextual,male,1.0,court:1
+παντοῖος,οἴμη,1,contextual,unlabeled,1.0,all manner:1
+ἀναίτιος,οὗτος,1,contextual,male,1.0,guiltless:1
+νεόδαρτος,δέρμα,1,contextual,not_person,1.0,newly:1
+πολύφημος,ἀοιδός,1,contextual,male,1.0,of many:1
+κοῖλος,αἰγιαλός,1,contextual,unlabeled,1.0,meshes:1
+πολυωπός,δίκτυον,1,contextual,unlabeled,0.0,
+παλαιγενής,γραῦς,1,contextual,female,1.0,aged:1
+ἄσπετος,αἷμα,1,contextual,not_person,1.0,great:1
+τανυήκης,ξίφος,1,contextual,not_person,1.0,swords:1
+καθαρός,θάνατος,1,contextual,not_person,1.0,clean:1
+μέγας,κίων,1,contextual,not_person,1.0,great:1
+τανυσίπτερος,κίχλη,1,contextual,unlabeled,1.0,winged:1
+στυγερός,κοῖτος,1,contextual,unlabeled,1.0,hateful:1
+κακός,ἄκος,1,contextual,unlabeled,1.0,pollution:1
+γλυκύς,ἵμερος,1,contextual,unlabeled,1.0,sweet:1
+πολυπενθής,θυμός,1,contextual,not_person,1.0,of sorrow:1
+φίλος,βλέφαρον,1,contextual,unlabeled,1.0,sweet:1
+εὔπηκτος,θάλαμος,1,contextual,not_person,1.0,built:1
+κραταίπεδος,οὖδας,1,contextual,unlabeled,1.0,hard:1
+περικαλλής,δῶμα,1,contextual,not_person,1.0,fair:1
+μακρός,ἔλδωρ,1,contextual,unlabeled,1.0,long:1
+θυμαλγής,ὕβρις,1,contextual,not_person,1.0,grievous:1
+οἴκτιστος,ὄλεθρος,1,contextual,not_person,1.0,most pitiful:1
+ἴφθιμος,παράκοιτις,1,contextual,female,1.0,noble:1
+ἀπηνής,θυμός,1,contextual,not_person,1.0,unyielding:1
+φιλοπαίγμων,ὀρχηθμός,1,contextual,unlabeled,1.0,gladsome:1
+γλυκερός,μολπή,1,contextual,unlabeled,1.0,sweet:1
+ἀμύμων,ὀρχηθμός,1,contextual,unlabeled,1.0,goodly:1
+πολυμνήστη,βασίλεια,1,contextual,female,1.0,many:1
+ἴδρις,ἀνήρ,1,contextual,male,1.0,cunning workman:1
+ἀτέραμνος,κῆρ,1,contextual,not_person,1.0,that softened:1
+εὐσταθής,θάλαμος,1,contextual,not_person,1.0,well built:1
+ζωός,βροτός,1,contextual,generic,1.0,lives:1
+μέγας,σῆμα,1,contextual,not_person,1.0,great:1
+ἀσκητός,λέχος,1,contextual,not_person,1.0,fashioned:1
+τανύφυλλος,θάμνος,1,contextual,unlabeled,1.0,leafed:1
+ἀκμηνός,θάμνος,1,contextual,unlabeled,1.0,vigorous:1
+κολλητός,θύρα,1,contextual,not_person,1.0,jointed:1
+φαεινός,ἱμάς,1,contextual,unlabeled,1.0,bright:1
+κακός,κέρδος,1,contextual,unlabeled,1.0,evil:1
+λυγρός,ἄτη,1,contextual,unlabeled,1.0,grievous:1
+εἷς,ἀμφίπολος,1,contextual,female,1.0,one:1
+πυκινός,θάλαμος,1,contextual,not_person,1.0,strong:1
+θυμαρής,ἄλοχος,1,contextual,female,1.0,hearted:1
+λευκός,πῆχυς,1,contextual,unlabeled,1.0,white:1
+δολιχός,νύξ,1,contextual,not_person,1.0,long:1
+ἀμέτρητος,πόνος,1,contextual,unlabeled,1.0,measureless:1
+χαλεπός,πόνος,1,contextual,unlabeled,1.0,hard:1
+ἀβληχρός,θάνατος,1,contextual,not_person,1.0,gentle:1
+ἀρείων,γῆρας,1,contextual,not_person,1.0,happier:1
+κακός,ὑπάλυξις,1,contextual,unlabeled,1.0,from evil:1
+μαλακός,ἐσθής,1,contextual,not_person,1.0,soft:1
+πυκνός,λέχος,1,contextual,not_person,1.0,stout:1
+παλαιός,λέκτρον,1,contextual,unlabeled,1.0,of old:1
+ἐρατεινός,φιλότης,1,contextual,unlabeled,1.0,of:1
+Λαιστρυγονίη,Τηλέπυλος,1,contextual,unlabeled,1.0,of laestrygonians:1
+ἀδινός,Σειρήν,1,contextual,unlabeled,1.0,sing unceasingly:1
+ὑψιβρεμέτης,Ζεύς,1,contextual,male,1.0,thunders:1
+πολυήρατος,εὐνή,1,contextual,not_person,1.0,of desire:1
+ἄρειος,ἔντεα,1,contextual,unlabeled,1.0,weapons war:1
+Κυλλήνη,Ἑρμῆς,1,contextual,male,1.0,cyllenian:1
+καλός,ῥάβδος,1,contextual,not_person,1.0,fair:1
+ἀκάκητα,Ἑρμῆς,1,contextual,male,1.0,led down:1
+εὐρώεις,κέλευθος,1,contextual,not_person,1.0,dank:1
+ἀμύμων,Πηλείδης,1,contextual,unlabeled,1.0,the peerless:1
+ὄλβιος,υἱός,1,contextual,male,1.0,fortunate:1
+ἐπιείκελος,Ἀχιλλεύς,1,contextual,unlabeled,0.0,
+ἄριστος,υἱός,1,contextual,male,1.0,the best:1
+μέγας,σύ,1,contextual,unknown,1.0,mighty:1
+λιαρός,ὕδωρ,1,contextual,not_person,1.0,warm ointment:1
+θεσπέσιος,βοή,1,contextual,unlabeled,1.0,wondrous:1
+Ἀχαιός,κοῦρος,1,contextual,unlabeled,1.0,achaean:1
+μεγάθυμος,Ἀχαιός,1,contextual,male,1.0,great hearted:1
+Ἀργεῖος,τις,1,contextual,male,1.0,argive:1
+λιγύς,Μοῦσα,1,contextual,unlabeled,1.0,toned:1
+γλυκερός,μέλι,1,contextual,unlabeled,1.0,sweet:1
+ἄκρατος,οἶνος,1,contextual,not_person,1.0,unmixed:1
+χρύσεος,ἀμφιφορεύς,1,contextual,unlabeled,1.0,golden:1
+φαίδιμος,Ἀχιλλεύς,1,contextual,unlabeled,1.0,glorious:1
+μέγας,τύμβος,1,contextual,unlabeled,1.0,great:1
+ἀμύμων,τύμβος,1,contextual,unlabeled,1.0,goodly:1
+Ἀργεῖος,αἰχμητής,1,contextual,unlabeled,1.0,of argive:1
+ἱερός,στρατός,1,contextual,unlabeled,1.0,mighty:1
+πλατύς,Ἑλλήσποντος,1,contextual,unlabeled,1.0,broad:1
+μέσος,ἀγών,1,contextual,unlabeled,1.0,the midst:1
+Ἀχαιός,ἀριστεύς,1,contextual,unlabeled,1.0,of achaeans:1
+ἀργυρόπεζα,Θέτις,1,contextual,unlabeled,1.0,silver footed:1
+ἀγακλυτός,Ἀμφιμέδων,1,contextual,unlabeled,1.0,glorious:1
+ἐρεμνός,γαῖα,1,contextual,not_person,1.0,dark:1
+οὖλος,μείς,1,contextual,unlabeled,1.0,sea:1
+κακός,τέλος,1,contextual,unlabeled,1.0,evil:1
+ἐναλίγκιος,ἱστός,1,contextual,not_person,1.0,like:1
+γέρων,ἐναλίγκιος,1,contextual,not_person,1.0,beggar:1
+κακός,ἔπος,1,contextual,not_person,1.0,evil:1
+περικαλλής,τεῦχος,1,contextual,not_person,1.0,beautiful:1
+αἰνόμορος,ἐγώ,1,contextual,male,1.0,fated:1
+κρατερός,βιός,1,contextual,unlabeled,1.0,mighty:1
+στονόεις,βέλος,1,contextual,not_person,1.0,groanings:1
+μέλας,βρότος,1,contextual,unlabeled,1.0,black:1
+ὄλβιος,παῖς,1,contextual,male,1.0,happy son:1
+μέγας,ἀρετή,1,contextual,not_person,1.0,all:1
+ἀμύμων,Πηνελόπεια,1,contextual,female,1.0,peerless:1
+χαρίεις,ἀοιδή,1,contextual,not_person,1.0,in honor:1
+καλός,ἀγρός,1,contextual,not_person,1.0,fair:1
+ἀναγκαῖος,δμώς,1,contextual,unlabeled,0.0,
+Σικελός,γυνή,1,contextual,female,1.0,sicilian:1
+ἐυκτίμενος,δόμος,1,contextual,not_person,1.0,well built:1
+ῥαπτός,χιτών,1,contextual,not_person,1.0,patched:1
+ἀεικής,χιτών,1,contextual,not_person,1.0,and:1
+βόειος,κνημίς,1,contextual,unlabeled,1.0,of ox:1
+ῥαπτός,κνημίς,1,contextual,unlabeled,1.0,stitched:1
+αἴγειος,κυνέα,1,contextual,unlabeled,1.0,goatskin:1
+βλωθρός,ὄγχνη,1,contextual,unlabeled,1.0,tall:1
+κερτόμιος,ἔπος,1,contextual,not_person,1.0,mocking:1
+ἀγαθός,κομιδή,1,contextual,unlabeled,1.0,good:1
+λυγρός,γῆρας,1,contextual,not_person,1.0,woeful:1
+,ἀνήρ,1,contextual,male,1.0,king:1
+φίλος,βροτός,1,contextual,generic,1.0,that:1
+,δῶρον,1,contextual,not_person,1.0,friendship:1
+ἀνθεμόεις,κρατήρ,1,contextual,not_person,1.0,embossed:1
+ἁπλοίς,χλαῖνα,1,contextual,not_person,1.0,single:1
+ἀμύμων,ἔργον,1,contextual,not_person,1.0,goodly:1
+εἰδάλιμος,γυνή,1,contextual,female,1.0,skilled:1
+ἀγαθός,ξενία,1,contextual,unlabeled,1.0,good:1
+πόστος,ἔτος,1,contextual,not_person,1.0,how:1
+δύσμορος,παῖς,1,contextual,male,1.0,ill:1
+πολύδωρος,ἄλοχος,1,contextual,female,1.0,many:1
+πέμπτος,ἔτος,1,contextual,not_person,1.0,fifth:1
+ἐσθλός,ὄρνις,1,contextual,not_person,1.0,good:1
+δεξιός,ὄρνις,1,contextual,not_person,1.0,the right:1
+μέλας,νεφέλη,1,contextual,not_person,1.0,dark:1
+αἰθαλόεις,κόνις,1,contextual,unlabeled,1.0,dark:1
+πολιός,κεφαλή,1,contextual,unlabeled,0.0,
+δριμύς,μένος,1,contextual,not_person,1.0,keen:1
+παντοῖος,σταφυλή,1,contextual,unlabeled,1.0,all sorts:1
+μεγαλήτωρ,Λαέρτης,1,contextual,unlabeled,1.0,hearted:1
+,θεός,1,contextual,male,1.0,that are:1
+πέπνυμαι,Λαέρτης,1,contextual,unlabeled,1.0,wise:1
+Σικελός,γραῦς,1,contextual,female,1.0,sicilian:1
+κλυτός,Ὀδυσσεύς,1,contextual,male,1.0,gathered:1
+στυγερός,θάνατος,1,contextual,not_person,1.0,terrible:1
+δι~ος,Ἦλις,1,contextual,not_person,1.0,goodly:1
+ἄμβροτος,θεός,1,contextual,male,1.0,immortal:1
+μέγας,ἀλαλητός,1,contextual,unlabeled,1.0,loud:1
+πλείων,ὁ,1,contextual,male,1.0,more:1
+εὐρύχορος,ἄστυ,1,contextual,not_person,1.0,spacious:1
+αἰνός,φύλοπις,1,contextual,unlabeled,1.0,dread:1
+πιστός,ὅρκιον,1,contextual,unlabeled,1.0,solemn:1
+μελίφρων,σῖτος,1,contextual,unlabeled,1.0,hearted:1
+ἀναγκαῖος,πολεμιστής,1,contextual,unlabeled,1.0,perforce:1
+φίλος,θεός,1,contextual,male,1.0,kind:1
+φίλτατος,Ἀρκεισιάδης,1,contextual,unlabeled,1.0,the dearest:1
+γλαυκῶπις,κόρη,1,contextual,female,1.0,flashing:1
+μέγας,μένος,1,contextual,not_person,1.0,great:1
+χαλκοπάρῃος,κόρυς,1,contextual,unlabeled,1.0,bronze:1
+ἀργαλέος,πόλεμος,1,contextual,not_person,1.0,grievous:1
+ὑψιπετήεις,ἀετός,1,contextual,unlabeled,1.0,of lofty:1
+οβριμοπάτρη,γλαυκω~πις,1,contextual,unlabeled,1.0,sire:1
+λιγύφθογγος,κῆρυξ,1,contextual,male,1.0,voiced:1
+ἄγριος,Κύκλωψ,1,contextual,male,1.0,savage:1
+πύματος,δόρπον,1,contextual,unlabeled,1.0,meal:1
+πατρώιος,ἔργον,1,contextual,not_person,1.0,father's:1
+πέπνυμαι,μῆδος,1,contextual,unlabeled,1.0,in:1
+δοιοί,κακός,1,contextual,not_person,1.0,wise:1
+,ἦμαρ,1,contextual,not_person,1.0,day:1
+ἀνσχετός,ἔργον,1,contextual,not_person,1.0,enduring:1
+οἶος,ἐγώ,1,contextual,male,1.0,alone:1
+λυγρός,πένθος,1,contextual,not_person,1.0,bitter:1
+εὐκνήμις,Ἀχαιός,1,contextual,male,1.0,greaved:1
+ἄπρακτος,ὀδύνη,1,contextual,unlabeled,1.0,past cure:1
+οἶος,Ἀντίνοος,1,contextual,unlabeled,1.0,alone:1
+Ἀχαιός,μνηστήρ,1,contextual,male,1.0,achaean:1
+τρίτος,ἔτος,1,contextual,not_person,1.0,the third:1
+Ἀχαιός,θυμός,1,contextual,not_person,1.0,of achaeans:1
+μεταμώνιος,νῆμα,1,contextual,unlabeled,1.0,my:1
+παλαιός,τις,1,contextual,female,1.0,of old:1
+εὐπλοκαμίς,Ἀχαιός,1,contextual,female,1.0,fair tressed:1
+εὐστέφανος,Μυκήνη,1,contextual,unlabeled,1.0,fair crown:1
+ὅμοιος,νόημα,1,contextual,unlabeled,1.0,like:1
+ἐναίσιμος,οὗτος,1,contextual,not_person,1.0,aright:1
+τεός,βίοτος,1,contextual,not_person,1.0,thy thy:1
+πολύφημος,ἀγορά,1,contextual,unlabeled,1.0,many voiced:1
+ἀργαλέος,μνηστύς,1,contextual,unlabeled,1.0,grievous:1
+ἀγαυός,ἄλλος,1,contextual,male,1.0,lordly:1
+βίαιος,ἔργον,1,contextual,not_person,1.0,violence:1
+παῦρος,μνηστήρ,1,contextual,male,1.0,rebuke:1
+ἀταρτηρός,Μέντωρ,1,contextual,male,1.0,wanderer:1
+ἠλεός,Μέντωρ,1,contextual,male,1.0,thou:1
+πλείων,ἀνήρ,1,contextual,male,1.0,moreover:1
+ὑπερηνορέων,μνηστήρ,1,contextual,male,1.0,their insolence:1
+ἐύς,μένος,1,contextual,not_person,0.0,
+παῦρος,παῖς,1,contextual,male,1.0,few:1
+ἀφραδής,μνηστήρ,1,contextual,male,1.0,fools:1
+πυκνός,δέρμα,1,contextual,not_person,1.0,stout:1
+νέος,ναῦς,1,contextual,not_person,1.0,new:1
+παλαιός,ναῦς,1,contextual,not_person,1.0,old:1
+ἔξαιτος,ἐρέτης,1,contextual,unlabeled,1.0,chosen:1
+ἀγαυός,πατήρ,1,contextual,male,1.0,noble:1
+ὑπερφίαλος,σύ,1,contextual,unknown,1.0,overweening company:1
+ἐσθλός,κτῆμα,1,contextual,not_person,1.0,goodly:1
+θυμοφθόρος,φάρμακον,1,contextual,not_person,1.0,deadly:1
+εὐρύς,θάλαμος,1,contextual,not_person,1.0,wide:1
+εὐώδης,ἔλαιον,1,contextual,not_person,1.0,fragrant:1
+παλαιός,οἶνος,1,contextual,not_person,1.0,old and:1
+ἄκρατος,ποτός,1,contextual,not_person,1.0,great unmixed:1
+θεῖος,ποτός,1,contextual,not_person,1.0,divine:1
+κλειστός,σανίς,1,contextual,not_person,1.0,grievous:1
+μυλήφατος,ἄλφιτον,1,contextual,not_person,1.0,ground:1
+ἀθρόος,ὁ,1,contextual,not_person,1.0,together:1
+ἀλλόγνωτος,δῆμος,1,contextual,not_person,1.0,strange:1
+εὐκνήμις,ἑταῖρος,1,contextual,male,1.0,well greaved:1
+ἀκραής,Ζέφυρος,1,contextual,unlabeled,1.0,dark:1
+οἶνωψ,πόντος,1,contextual,not_person,1.0,wine:1
+μέσος,ἱστίον,1,contextual,not_person,1.0,belly:1
+ἐπιστεφής,κρατήρ,1,contextual,not_person,1.0,brim full:1
+περικαλλής,λίμνη,1,contextual,unlabeled,1.0,beauteous:1
+πολύχαλκος,οὐρανός,1,contextual,not_person,1.0,brazen:1
+παμμέλας,ταῦρος,1,contextual,unlabeled,1.0,shaker:1
+κυανοχαίτης,Ἐνοσίχθων,1,contextual,unlabeled,1.0,haired:1
+ἱππόδαμος,Νέστωρ,1,contextual,male,1.0,tamer horses:1
+πυκνός,μῦθος,1,contextual,not_person,1.0,subtle:1
+Πύλιος,ἀνήρ,1,contextual,male,1.0,of pylos:1
+μαλακός,κῶας,1,contextual,unlabeled,1.0,soft:1
+δίκαιος,ἀνήρ,1,contextual,male,0.0,
+χαρίεις,ἀμοιβή,1,contextual,unlabeled,1.0,gracious:1
+καλός,δέπας,1,contextual,not_person,1.0,fair:1
+ὑπονήιος,Ἰθάκη,1,contextual,not_person,1.0,is below:1
+ἄσχετος,υἱός,1,contextual,male,1.0,unrestrained:1
+μέγας,ἄστυ,1,contextual,not_person,1.0,great:1
+ἄρειος,Αἴας,1,contextual,unlabeled,1.0,warlike:1
+εἷς,θυμός,1,contextual,not_person,1.0,one:1
+ἐπίφρων,βουλή,1,contextual,not_person,1.0,shrewd:1
+ὀλοός,μῆνις,1,contextual,unlabeled,1.0,eyed:1
+δεινός,χόλος,1,contextual,unlabeled,1.0,dread:1
+χαλεπός,ἔπος,1,contextual,not_person,1.0,harsh:1
+βαθύζωνος,γυνή,1,contextual,female,1.0,low girdled:1
+ἥμισυς,λαός,1,contextual,generic,1.0,half:1
+μεγακήτης,πόντος,1,contextual,not_person,1.0,cavernous:1
+κακός,ἔρις,1,contextual,unlabeled,1.0,evil:1
+ἀολλής,ναῦς,1,contextual,not_person,1.0,full company:1
+δολιχός,πλόος,1,contextual,unlabeled,1.0,long:1
+παιπαλόεις,Χίος,1,contextual,unlabeled,1.0,rugged:1
+ἠνεμόεις,Μίμας,1,contextual,unlabeled,1.0,windy:1
+μέσος,πέλαγος,1,contextual,unlabeled,1.0,the midst:1
+ἰχθυόεις,κέλευθος,1,contextual,not_person,1.0,teeming:1
+ἱππόδαμος,Διομήδης,1,contextual,unlabeled,1.0,tamer shapely:1
+ἐγχεσίμωρος,Μυρμιδόνες,1,contextual,unlabeled,1.0,rage spear:1
+μεγάθυμος,Ἀχιλλεύς,1,contextual,unlabeled,1.0,great hearted:1
+τοσόσδε,δύναμις,1,contextual,unlabeled,1.0,such:1
+ἀλεγεινός,ὑπερβασία,1,contextual,unlabeled,0.0,
+ὁμοίιος,θάνατος,1,contextual,not_person,1.0,common:1
+Ἀχαιικός,Ἄργος,1,contextual,not_person,1.0,in achaean:1
+χυτός,γαῖα,1,contextual,not_person,1.0,piled:1
+Ἀγαμεμνόνεος,ἄλοχος,1,contextual,female,1.0,of agamemnon:1
+δῖος,Κλυταιμνήστρη,1,contextual,unlabeled,1.0,beautiful:1
+ἱερός,βωμός,1,contextual,unlabeled,1.0,holy:1
+ἱερός,Σούνιον,1,contextual,unlabeled,1.0,holy:1
+λιγύς,ἄνεμος,1,contextual,not_person,1.0,shrill:1
+πελώριος,κῦμα,1,contextual,not_person,1.0,the:1
+αἰπύς,πέτρα,1,contextual,not_person,1.0,smooth:1
+σκαιός,ῥίον,1,contextual,unlabeled,1.0,headland:1
+μικρός,λίθος,1,contextual,not_person,1.0,little:1
+κυανοπρῴρειος,νέα,1,contextual,unlabeled,1.0,prowed:1
+λυγρός,οὗτος,1,contextual,not_person,1.0,woeful:1
+πολύχρυσος,Μυκήνη,1,contextual,unlabeled,1.0,rich in:1
+στυγερός,μήτηρ,1,contextual,female,1.0,guileful:1
+ἄναλκις,Αἴγισθος,1,contextual,male,1.0,glorious:1
+ἀνείμων,τις,1,contextual,unknown,1.0,raiment:1
+πενιχρός,τις,1,contextual,unknown,1.0,poor:1
+φίλος,γέρων,1,contextual,male,1.0,friend:1
+μεγάθυμος,Καύκωνες,1,contextual,unlabeled,1.0,hearted:1
+νέος,χρέος,1,contextual,unlabeled,1.0,new:1
+ὀλίγος,χρέος,1,contextual,unlabeled,1.0,small:1
+νέος,σύ,1,contextual,unknown,1.0,young:1
+κύδιστος,Τριτογένεια,1,contextual,unlabeled,1.0,most glorious:1
+ἄδμητος,βοῦς,1,contextual,not_person,1.0,unbroken:1
+ἑνδέκατος,ἐνιαυτός,1,contextual,not_person,1.0,eleventh:1
+ἐυμμελίης,Πεισίστρατος,1,contextual,unlabeled,1.0,spear:1
+λευκός,ὅς,1,contextual,male,1.0,white:1
+Γερήνιος,Νέστωρ,1,contextual,male,1.0,of gerenia:1
+Ἀχαιός,οὖρος,1,contextual,not_person,1.0,of achaeans:1
+ἀντίθεος,Θρασυμήδης,1,contextual,unlabeled,1.0,godlike:1
+θεοείκελος,Τηλέμαχος,1,contextual,male,1.0,godlike:1
+μεγαλήτωρ,Τηλέμαχος,1,contextual,male,1.0,great hearted:1
+χάλκειος,ὅπλον,1,contextual,unlabeled,1.0,bronze:1
+εὐποίητος,πυράγρα,1,contextual,unlabeled,1.0,well made:1
+δῖος,Ἐχέφρων,1,contextual,unlabeled,1.0,goodly:1
+ἀνθεμόεις,λέβης,1,contextual,not_person,1.0,embossed:1
+μενεπτόλεμος,Θρασυμήδης,1,contextual,unlabeled,1.0,steadfast:1
+ὀξύς,πέλεκυς,1,contextual,not_person,1.0,sharp:1
+ὑπέρθυμος,Θρασυμήδης,1,contextual,unlabeled,1.0,high:1
+αὐχένιος,τένων,1,contextual,unlabeled,1.0,of neck:1
+μέλας,αἷμα,1,contextual,not_person,1.0,black:1
+ἀκροπόρος,ὀβελός,1,contextual,unlabeled,1.0,pointed:1
+καλός,Πολυκάστη,1,contextual,unlabeled,1.0,fair:1
+πυρηφόρος,πεδίον,1,contextual,unlabeled,1.0,bearing:1
+κοῖλος,Λακεδαίμων,1,contextual,not_person,1.0,hollow land:1
+κητώεις,Λακεδαίμων,1,contextual,not_person,1.0,many ravines:1
+ἀμύμων,θυγάτηρ,1,contextual,female,1.0,noble:1
+ἐρατεινός,παῖς,1,contextual,female,1.0,lovely:1
+δοιώ,κυβιστητήρ,1,contextual,unlabeled,1.0,two:1
+ἵππειος,κάπη,1,contextual,unlabeled,1.0,of horses:1
+θεῖος,δόμος,1,contextual,not_person,1.0,divine:1
+πίων,νῶτον,1,contextual,not_person,0.0,
+ἠχήεις,δῶμα,1,contextual,not_person,1.0,flashing:1
+ἄσπετος,ὅδε,1,contextual,not_person,1.0,untold:1
+γλυκύς,γάλα,1,contextual,unlabeled,1.0,of sweet:1
+ἐπηετανός,γάλα,1,contextual,unlabeled,1.0,milking:1
+τρίτατος,μοῖρα,1,contextual,not_person,1.0,third:1
+θυώδης,θάλαμος,1,contextual,not_person,1.0,fragrant:1
+χρυσηλάκατος,Ἄρτεμις,1,contextual,female,1.0,golden:1
+εὔτυκτος,κλισία,1,contextual,unlabeled,1.0,beautifully:1
+μαλακός,ἔριον,1,contextual,unlabeled,1.0,soft:1
+Αἰγύπτιος,Θῆβαι,1,contextual,unlabeled,1.0,of egypt:1
+πλεῖστος,κτῆμα,1,contextual,not_person,1.0,greatest:1
+ἀργύρεος,ἀσάμινθος,1,contextual,unlabeled,1.0,silver:1
+δοιοί,τρίπους,1,contextual,not_person,1.0,two:1
+χρύσεος,ἠλακάτη,1,contextual,unlabeled,1.0,golden:1
+ὑπόκυκλος,τάλαρος,1,contextual,unlabeled,1.0,beneath:1
+ἀσκητός,νῆμα,1,contextual,unlabeled,1.0,finely:1
+θρασύς,πόλεμος,1,contextual,not_person,1.0,fierce:1
+πικρός,δάκρυον,1,contextual,not_person,1.0,bitter:1
+Ἀργεῖος,ἔξοχος,1,contextual,unlabeled,1.0,argives:1
+εἷς,πόλις,1,contextual,not_person,1.0,some one:1
+μέλας,νέφος,1,contextual,unlabeled,1.0,black:1
+φαεινός,ἠώς,1,contextual,not_person,1.0,bright:1
+οἶος,γέρας,1,contextual,unlabeled,1.0,due:1
+ὀιζυρός,βροτός,1,contextual,generic,1.0,miserable:1
+κακός,ἀδελφός,1,contextual,unlabeled,1.0,meanest:1
+Ἀργεῖος,ἀδελφός,1,contextual,unlabeled,1.0,of argives:1
+νηπενθής,φάρμακον,1,contextual,not_person,1.0,quiet:1
+ἄχολος,φάρμακον,1,contextual,not_person,1.0,strife forgetfulness:1
+ἐπίληθος,φάρμακον,1,contextual,not_person,1.0,bring:1
+μητιόεις,φάρμακον,1,contextual,not_person,1.0,cunning:1
+Αἰγύπτιος,παράκοιτις,1,contextual,female,1.0,of egypt:1
+πλεῖστος,φάρμακον,1,contextual,not_person,1.0,greatest:1
+ἀεικέλιος,πληγή,1,contextual,unlabeled,1.0,cruel:1
+κακός,σπεῖρον,1,contextual,unlabeled,1.0,wretched:1
+εὐρυάγυια,πόλις,1,contextual,not_person,1.0,wayed:1
+Ἀχαιός,ναῦς,1,contextual,not_person,1.0,of achaeans:1
+Ἀχαιός,νόος,1,contextual,not_person,1.0,of achaeans:1
+ταναήκης,χαλκός,1,contextual,not_person,1.0,long:1
+ξεστός,ἵππος,1,contextual,not_person,1.0,carven:1
+Ἀργεῖος,ἄλοχος,1,contextual,female,1.0,the argives:1
+κρατερός,χείρ,1,contextual,not_person,1.0,strong:1
+πίων,ἔργον,1,contextual,not_person,1.0,that:1
+ἀδινός,μῆλον,1,contextual,not_person,1.0,thronging:1
+ἁλιαής,οὖρος,1,contextual,not_person,1.0,deep:1
+ἴφθιμος,Πρωτεύς,1,contextual,unlabeled,1.0,of:1
+ἀθάνατος,Πρωτεύς,1,contextual,unlabeled,1.0,immortal:1
+Αἰγύπτιος,Πρωτεύς,1,contextual,unlabeled,1.0,of egypt:1
+θεῖος,γέρων,1,contextual,male,1.0,divine:1
+μέσος,οὐρανός,1,contextual,not_person,1.0,mid:1
+μέλας,φρίξ,1,contextual,unlabeled,1.0,dark:1
+καλός,Ἁλοσύδνη,1,contextual,unlabeled,1.0,fair:1
+πολυβενθής,ἅλς,1,contextual,not_person,1.0,depths:1
+θεσπιδαής,πῦρ,1,contextual,not_person,1.0,wondrous:1
+εὐρύς,κόλπος,1,contextual,unlabeled,1.0,broad:1
+αἰνός,λόχος,1,contextual,not_person,1.0,most terrible:1
+ἁλιοτρεφής,φώκη,1,contextual,unlabeled,1.0,bred:1
+ὀλοός,ὀσμή,1,contextual,unlabeled,1.0,deadly:1
+εἰνάλιος,κῆτος,1,contextual,unlabeled,1.0,a:1
+μέγας,ὄνειαρ,1,contextual,not_person,1.0,great:1
+ζατρεφής,φώκη,1,contextual,unlabeled,1.0,fatted:1
+εὐγένειος,λέων,1,contextual,not_person,1.0,bearded:1
+ὑγρός,ὕδωρ,1,contextual,not_person,1.0,flowing high:1
+ὑψιπέτηλος,δένδρεον,1,contextual,not_person,1.0,leafy:1
+καλός,ἱερός,1,contextual,not_person,0.0,
+ἀδευκής,ὄλεθρος,1,contextual,not_person,1.0,cruel:1
+Ἀχαιός,ἀρχός,1,contextual,unlabeled,1.0,achaeans:1
+ὑπερφίαλος,ἔπος,1,contextual,not_person,1.0,boastful:1
+Γυραί,πέτρα,1,contextual,not_person,1.0,of gyrae:1
+ἀπείρων,πόντος,1,contextual,not_person,1.0,boundless:1
+ἀπήμων,νόστος,1,contextual,not_person,1.0,safe him:1
+δοιοί,τάλαντον,1,contextual,unlabeled,1.0,talents:1
+τρίτος,ἀνήρ,1,contextual,male,1.0,the third:1
+Ἠλύσιος,πεδίον,1,contextual,unlabeled,1.0,elysian:1
+εὔξοος,δίφρος,1,contextual,not_person,1.0,car:1
+καλός,ἄλεισον,1,contextual,not_person,1.0,beautiful:1
+εὐρύς,πεδίον,1,contextual,unlabeled,1.0,wide:1
+εὐρυφυής,κρῖ,1,contextual,not_person,1.0,broad:1
+εὐρύς,δρόμος,1,contextual,unlabeled,1.0,widespread:1
+ἱππόβοτος,ἐπήρατος,1,contextual,unlabeled,1.0,horses:1
+ἀγαθός,αἷμα,1,contextual,not_person,1.0,noble:1
+Σιδών,βασιλεύς,1,contextual,male,1.0,of sidonians:1
+εὐρύχορος,Ἦλις,1,contextual,not_person,1.0,spacious:1
+θῆλυς,ἵππος,1,contextual,not_person,1.0,mares:1
+Νηλεύς,Πύλος,1,contextual,not_person,1.0,telemachus neleian:1
+δῖος,Μέντωρ,1,contextual,male,1.0,goodly:1
+ἀμφιμέλας,φρήν,1,contextual,not_person,1.0,wholly:1
+νέος,παῖς,1,contextual,male,1.0,the:1
+δαίφρων,Τηλέμαχος,1,contextual,male,1.0,wise:1
+πλεῖστος,κακός,1,contextual,not_person,1.0,greatest:1
+μέγας,ἄλλος,1,contextual,not_person,1.0,greater:1
+ἀργαλέος,ἄλλος,1,contextual,not_person,1.0,more grievous:1
+θυμοφθόρος,ἄχος,1,contextual,not_person,1.0,soul consuming:1
+πολύκμητος,θάλαμος,1,contextual,not_person,1.0,fair wrought:1
+νέος,ὅσος,1,contextual,female,1.0,both young:1
+παλαιός,ὅσος,1,contextual,female,1.0,old:1
+πολύδενδρος,κῆπος,1,contextual,unlabeled,1.0,of many:1
+φίλος,νύμφη,1,contextual,female,1.0,dear:1
+ὑπερφίαλος,μῦθος,1,contextual,not_person,1.0,haughty:1
+ἀμύμων,υἱός,1,contextual,male,1.0,peerless:1
+δόλιος,κύκλος,1,contextual,unlabeled,1.0,crafty:1
+ὀνείρειος,πύλη,1,contextual,unlabeled,1.0,of dreams:1
+ὀιζυρός,ἐκεῖνος,1,contextual,male,1.0,hapless:1
+μέσος,ἅλς,1,contextual,not_person,1.0,the midst:1
+ἀγαυός,Τιθωνός,1,contextual,unlabeled,1.0,lordly:1
+πρόφρων,βασιλεύς,1,contextual,male,1.0,ready heart:1
+ἐριβῶλαξ,Σχερία,1,contextual,unlabeled,1.0,soiled:1
+δεινός,κόλπος,1,contextual,unlabeled,1.0,dread:1
+μέγας,σπέος,1,contextual,not_person,1.0,great:1
+εὐκέατος,θύον,1,contextual,unlabeled,1.0,cleft:1
+χρύσεος,κερκίς,1,contextual,unlabeled,1.0,golden:1
+εὐώδης,κυπάρισσος,1,contextual,unlabeled,1.0,sweet smelling:1
+τανυσίπτερος,ὄρνις,1,contextual,not_person,1.0,long of:1
+τανύγλωσσος,ἱέραξ,1,contextual,unlabeled,1.0,chattering:1
+εἰνάλιος,κορώνη,1,contextual,not_person,1.0,crows:1
+θαλάσσιος,ἔργον,1,contextual,not_person,1.0,the sea:1
+λευκός,ὕδωρ,1,contextual,not_person,1.0,bright:1
+σιγαλόεις,θρόνος,1,contextual,not_person,1.0,shining:1
+ἐρυθρός,νέκταρ,1,contextual,unlabeled,1.0,ruddy:1
+ἄσπετος,ὕδωρ,1,contextual,not_person,1.0,great:1
+ὀιζυρός,ἀνήρ,1,contextual,male,1.0,most:1
+κακός,ἄνεμος,1,contextual,not_person,1.0,evil:1
+χρυσόθρονος,Ἄρτεμις,1,contextual,female,1.0,golden:1
+εὐπλόκαμος,Δημήτηρ,1,contextual,unlabeled,1.0,fair tressed:1
+τρίπολος,νειός,1,contextual,unlabeled,1.0,thrice ploughed:1
+γλυκύς,αἰών,1,contextual,unlabeled,1.0,sweet:1
+εὐρύς,σχεδία,1,contextual,not_person,1.0,broad:1
+μενοεικής,οἶνος,1,contextual,not_person,1.0,satisfy:1
+δεινός,λαῖτμα,1,contextual,not_person,1.0,dread:1
+ἀργαλέος,λαῖτμα,1,contextual,not_person,1.0,grievous:1
+δεινός,ὅρκος,1,contextual,not_person,1.0,most:1
+ἐναίσιμος,νόος,1,contextual,not_person,1.0,that righteous:1
+σιδήρεος,θυμός,1,contextual,not_person,1.0,of iron:1
+ἐλεήμων,θυμός,1,contextual,not_person,1.0,hath compassion:1
+κεῖνος,χερείων,1,contextual,unlabeled,1.0,her:1
+ταλαπενθής,θυμός,1,contextual,not_person,1.0,that affliction:1
+χάλκεος,πέλεκυς,1,contextual,not_person,1.0,axe bronze:1
+ἀκαχμένος,πέλεκυς,1,contextual,not_person,1.0,sharpened:1
+περικαλλής,στειλειόν,1,contextual,unlabeled,1.0,beautiful:1
+ἐλάινος,στειλειόν,1,contextual,unlabeled,1.0,wood:1
+εὔξοος,σκέπαρνον,1,contextual,unlabeled,1.0,polished:1
+οὐρανομήκης,ἐλάτη,1,contextual,unlabeled,1.0,the skies:1
+αὖος,ἐσχατιά,1,contextual,unlabeled,1.0,long:1
+περίκηλος,ἐσχατιά,1,contextual,unlabeled,1.0,dry seasoned:1
+εὐρύς,ναῦς,1,contextual,not_person,1.0,of:1
+θαμέες,σταμίνες,1,contextual,unlabeled,1.0,set:1
+μακρός,ἐπηγκενίδες,1,contextual,unlabeled,1.0,long:1
+οἰσύινος,ῥίψ,1,contextual,unlabeled,1.0,willow:1
+μέγας,ἕτερος,1,contextual,unlabeled,1.0,great:1
+μενοεικής,ὄψος,1,contextual,unlabeled,1.0,of dainties:1
+μέγας,πεῖραρ,1,contextual,unlabeled,1.0,great:1
+νημερτής,πᾶς,1,contextual,not_person,1.0,true:1
+πλεῖστος,Τρώς,1,contextual,unlabeled,0.0,
+δεινός,θύελλα,1,contextual,unlabeled,1.0,fierce:1
+πικρός,ἅλμη,1,contextual,unlabeled,1.0,bitter:1
+καλλίσφυρος,Ἰνώ,1,contextual,unlabeled,1.0,of fair:1
+αὐδήεις,βροτός,1,contextual,generic,1.0,speech:1
+ἄμβροτος,κρήδεμνον,1,contextual,not_person,1.0,is immortal:1
+ὀ͂νοψ,πόντος,1,contextual,not_person,1.0,wine dark:1
+μέλας,κῦμα,1,contextual,not_person,1.0,dark:1
+δεινός,κῦμα,1,contextual,not_person,1.0,dread:1
+ἀργαλέος,κῦμα,1,contextual,not_person,1.0,grievous:1
+κατηρεφής,κῦμα,1,contextual,not_person,1.0,arching:1
+καρφαλέος,ἤια,1,contextual,unlabeled,1.0,dry:1
+Διοτρεφής,ἄνθρωπος,1,contextual,generic,1.0,fostered:1
+κραιπνός,Βορέας,1,contextual,unlabeled,1.0,swift:1
+στυγερός,δαίμων,1,contextual,not_person,1.0,cruel:1
+ἀελπής,γαῖα,1,contextual,not_person,1.0,beyond:1
+ὀξύς,πάγος,1,contextual,unlabeled,1.0,sharp:1
+ῥόθιος,κῦμα,1,contextual,not_person,1.0,sheer:1
+κλυτός,Ἀμφιτρίτη,1,contextual,unlabeled,1.0,monster:1
+τραχύς,ἀκτή,1,contextual,not_person,1.0,rugged:1
+πυκνός,λᾶιγξ,1,contextual,unlabeled,1.0,many:1
+θρασύς,χείρ,1,contextual,not_person,1.0,strong:1
+δύστηνος,Ὀδυσσεύς,1,contextual,male,1.0,hapless:1
+καλλίρους,ποταμός,1,contextual,not_person,1.0,fair:1
+ἄριστος,χῶρος,1,contextual,not_person,1.0,the best:1
+λεῖος,χῶρος,1,contextual,not_person,0.0,
+ἄμφω,γόνυ,1,contextual,not_person,1.0,two:1
+αἰνός,κάματος,1,contextual,unlabeled,1.0,terrible:1
+ἁλιμυρήεις,ποταμός,1,contextual,not_person,0.0,
+δυσκηδής,νύξ,1,contextual,not_person,1.0,weary:1
+κακός,στίβη,1,contextual,unlabeled,1.0,bitter:1
+θῆλυς,ἔρσα,1,contextual,unlabeled,1.0,dew:1
+ψυχρός,αὔρα,1,contextual,unlabeled,1.0,cold:1
+δάσκιος,ὕλη,1,contextual,not_person,1.0,rest:1
+πυκινός,θάμνος,1,contextual,unlabeled,1.0,thick:1
+δοιοί,θάμνος,1,contextual,unlabeled,1.0,two:1
+εὐρύς,εὐνή,1,contextual,not_person,1.0,broad:1
+χειμέριος,ὥρα,1,contextual,unlabeled,1.0,winter:1
+μέλας,σποδιά,1,contextual,unlabeled,1.0,dark:1
+εὐρύχορος,Ὑπέρεια,1,contextual,unlabeled,1.0,spacious:1
+ὑπερηνορέων,ἀνήρ,1,contextual,male,1.0,overweening:1
+θεοειδής,Ναυσίθοος,1,contextual,unlabeled,1.0,the godlike:1
+πολυδαίδαλος,θάλαμος,1,contextual,not_person,1.0,richly wrought:1
+ὅμοιος,κόρη,1,contextual,female,1.0,like:1
+ναυσικλειτός,Δύμας,1,contextual,unlabeled,1.0,ships:1
+σιγαλόεις,εἷμα,1,contextual,not_person,1.0,uncared:1
+ἐσθλός,φάτις,1,contextual,unlabeled,1.0,honored:1
+ἀσφαλής,ἕδος,1,contextual,unlabeled,1.0,that fast:1
+ἀνέφελος,αἴθρη,1,contextual,unlabeled,1.0,outspread cloudless:1
+λευκός,αἴγλη,1,contextual,unlabeled,1.0,radiant:1
+εὔπεπλος,Ναυσικάα,1,contextual,female,1.0,beautiful robes:1
+κλειτός,βασιλεύς,1,contextual,male,1.0,glorious:1
+φίλος,πάππας,1,contextual,unlabeled,1.0,dear:1
+κλυτός,εἷμα,1,contextual,not_person,1.0,goodly:1
+νεόπλυτος,εἷμα,1,contextual,not_person,1.0,freshly washed:1
+εὔτροχος,ἄμαξα,1,contextual,unlabeled,1.0,light:1
+ἡμιόνειος,ἄμαξα,1,contextual,unlabeled,1.0,mule:1
+φαεινός,ἐσθής,1,contextual,not_person,1.0,bright:1
+εὔξεστος,ἀπήνη,1,contextual,not_person,1.0,polished:1
+μενοεικής,ἐδωδή,1,contextual,unlabeled,1.0,to:1
+παντοῖος,ἐδωδή,1,contextual,unlabeled,1.0,all sorts:1
+αἴγειος,ἀσκός,1,contextual,unlabeled,1.0,goat:1
+σιγαλόεις,ἡνία,1,contextual,unlabeled,1.0,bright:1
+περικαλλής,ῥόος,1,contextual,unlabeled,1.0,beautiful:1
+ἐπηετανός,πλυνός,1,contextual,unlabeled,1.0,washing:1
+καλός,ὕδωρ,1,contextual,not_person,1.0,clear:1
+μελιηδής,ἄγρωστις,1,contextual,unlabeled,1.0,sweet grass:1
+περιμήκετος,Ταύγετον,1,contextual,unlabeled,1.0,lofty:1
+ὠκύς,ἔλαφος,1,contextual,not_person,1.0,swift:1
+ἀγρονόμος,νύμφη,1,contextual,female,1.0,who:1
+βαθύς,δίνη,1,contextual,unlabeled,1.0,a:1
+θῆλυς,ἀυτή,1,contextual,unlabeled,1.0,a:1
+αἰπεινός,κάρηνον,1,contextual,not_person,1.0,towering:1
+ποιήεις,πῖσος,1,contextual,unlabeled,1.0,feed:1
+αὐδήεις,ἄνθρωπος,1,contextual,generic,1.0,speech:1
+πυκνός,ὕλη,1,contextual,not_person,1.0,thick:1
+ἀγρότερος,ἔλαφος,1,contextual,not_person,1.0,wild:1
+πυκνός,δόμος,1,contextual,not_person,1.0,close:1
+μειλίχιος,μῦθος,1,contextual,not_person,1.0,gentle:1
+κερδαλέος,μῦθος,1,contextual,not_person,1.0,crafty:1
+νέος,ἔρνος,1,contextual,unlabeled,1.0,young:1
+χαλεπός,πένθος,1,contextual,not_person,1.0,sore:1
+κραιπνός,θύελλα,1,contextual,unlabeled,1.0,swift:1
+ἐσθλός,ὁμοφροσύνη,1,contextual,unlabeled,1.0,goodly gift:1
+διερός,ἀνήρ,1,contextual,male,1.0,mortal:1
+ἀντίθεος,Φαίαξ,1,contextual,male,1.0,the godlike:1
+καλός,ἀπήνη,1,contextual,not_person,1.0,fair:1
+δαίφρων,πατήρ,1,contextual,male,1.0,wise:1
+ὑψηλός,πύργος,1,contextual,unlabeled,1.0,lofty:1
+καλός,λιμήν,1,contextual,not_person,1.0,fair:1
+καλός,Ποσιδήιος,1,contextual,unlabeled,1.0,fair:1
+κατῶρυξ,λᾶας,1,contextual,not_person,1.0,fitted:1
+ἀδευκής,φῆμις,1,contextual,unlabeled,1.0,ungentle:1
+καλός,ξένος,1,contextual,male,1.0,comely man:1
+μέγας,ξένος,1,contextual,male,1.0,tall:1
+πολυάρητος,θεός,1,contextual,male,1.0,long:1
+ἀμφάδιος,γάμος,1,contextual,not_person,1.0,open:1
+ἀγλαός,ἄλσος,1,contextual,not_person,1.0,goodly:1
+φαεινός,μάστιξ,1,contextual,unlabeled,1.0,shining:1
+κλυτός,ἄλσος,1,contextual,not_person,1.0,glorious:1
+ἱερός,ἄλσος,1,contextual,not_person,1.0,sacred:1
+ἀθάνατος,κασίγνητος,1,contextual,unlabeled,1.0,immortals:1
+ἐναλίγκιος,κασίγνητος,1,contextual,unlabeled,1.0,like:1
+Ἀπειραῖος,γραῦς,1,contextual,female,1.0,apeire:1
+μεγάθυμος,Φαίαξ,1,contextual,female,1.0,great hearted:1
+ἐραννός,πόλις,1,contextual,not_person,1.0,lovely:1
+παρθενικός,νεᾶνις,1,contextual,unlabeled,1.0,young:1
+ἀμύμων,πατήρ,1,contextual,male,1.0,noble:1
+ξένος,ἄνθρωπος,1,contextual,generic,1.0,stranger folk:1
+εὐπλόκαμος,Ἀθήνη,1,contextual,female,0.0,
+θεσπέσιος,ἀχλύς,1,contextual,unlabeled,1.0,wondrous:1
+μακρός,τεῖχος,1,contextual,not_person,1.0,long:1
+ὑψηλός,τεῖχος,1,contextual,not_person,1.0,high:1
+θαρσαλέος,ἀνήρ,1,contextual,male,1.0,bold:1
+ἄριστος,Περίβοια,1,contextual,unlabeled,1.0,comeliest:1
+μεγαλήτωρ,Εὐρυμέδων,1,contextual,unlabeled,1.0,hearted:1
+ὑπέρθυμος,Γίγας,1,contextual,unlabeled,1.0,insolent:1
+ἀτάσθαλος,λαός,1,contextual,generic,1.0,froward:1
+μεγάθυμος,Ναυσίθοος,1,contextual,unlabeled,1.0,great hearted:1
+εἷς,παῖς,1,contextual,female,1.0,one:1
+οἶος,παῖς,1,contextual,female,1.0,though:1
+ἐσθλός,νόος,1,contextual,not_person,1.0,good:1
+ἐρατεινός,Σχερία,1,contextual,unlabeled,1.0,lovely:1
+εὐρυάγυια,Ἀθῆναι,1,contextual,unknown,1.0,broad wayed:1
+χάλκεος,τοῖχος,1,contextual,unlabeled,1.0,bronze:1
+χρύσεος,θύρα,1,contextual,not_person,1.0,golden shut:1
+ἀργύρεος,σταθμός,1,contextual,unlabeled,1.0,silver:1
+ἀργύρεος,ὑπερθύριον,1,contextual,unlabeled,1.0,silver:1
+χρύσεος,κορώνη,1,contextual,not_person,1.0,gold:1
+χρύσεος,κύων,1,contextual,not_person,1.0,gold:1
+ἀργύρεος,κύων,1,contextual,not_person,1.0,silver:1
+λεπτός,πέπλος,1,contextual,not_person,1.0,soft:1
+ἐύννητος,πέπλος,1,contextual,not_person,1.0,cunningly:1
+χρύσεος,κοῦρος,1,contextual,unlabeled,1.0,golden:1
+εὔδμητος,βωμός,1,contextual,unlabeled,1.0,well built:1
+μακεδνός,αἴγειρος,1,contextual,unlabeled,1.0,tall:1
+καίριος,ὀθόνη,1,contextual,unlabeled,1.0,closely woven:1
+τετράγυος,ὄρχατος,1,contextual,unlabeled,1.0,four:1
+λευρός,χῶρος,1,contextual,not_person,1.0,warm:1
+κοσμητός,πρασιά,1,contextual,unlabeled,1.0,garden:1
+νέατος,ὄρχος,1,contextual,unlabeled,1.0,last:1
+θέσφατος,ἀήρ,1,contextual,unlabeled,1.0,wondrous:1
+ἀντίθεος,Ῥηξήνωρ,1,contextual,unlabeled,1.0,of godlike:1
+πλείων,γέρων,1,contextual,male,1.0,more:1
+βαρύς,Κλῶθες,1,contextual,unlabeled,1.0,dread spinners:1
+ἄγριος,φῦλον,1,contextual,unlabeled,1.0,wild:1
+στυγερός,γαστήρ,1,contextual,not_person,1.0,hateful:1
+θεοειδής,Ἀλκίνοος,1,contextual,male,1.0,godlike:1
+δολόεις,Καλυψώ,1,contextual,female,1.0,guileful:1
+ἄμβροτος,ὁ,1,contextual,not_person,1.0,immortal:1
+ἀθέσφατος,θάλασσα,1,contextual,not_person,1.0,wondrously:1
+Διιπετής,ποταμός,1,contextual,not_person,1.0,fed:1
+ἀπείρων,ὕπνος,1,contextual,not_person,1.0,infinite:1
+μέσος,ἦμαρ,1,contextual,not_person,1.0,midday:1
+τεός,θυγάτηρ,1,contextual,female,1.0,thy:1
+ἐσθλός,νόημα,1,contextual,unlabeled,1.0,good:1
+ἀμύμων,κόρη,1,contextual,female,1.0,blameless:1
+Γαιήιος,υἱός,1,contextual,male,1.0,of gaea:1
+δαίφρων,υἱός,1,contextual,male,1.0,wise:1
+ἑσπέριος,ἄνθρωπος,1,contextual,generic,1.0,the west:1
+πρωτόπλοος,ναῦς,1,contextual,not_person,1.0,for first:1
+θοός,δαίς,1,contextual,not_person,1.0,speed:1
+ἡδύς,ἀοιδή,1,contextual,not_person,1.0,sweet:1
+καλός,τράπεζα,1,contextual,not_person,1.0,beautiful:1
+,δαίς,1,contextual,not_person,1.0,rich:1
+ἠγάθεος,Πυθώ,1,contextual,unlabeled,1.0,sacred:1
+πορφύρεος,φᾶρος,1,contextual,not_person,1.0,purple:1
+ἔισος,δαίτης,1,contextual,unlabeled,1.0,equal:1
+ἐσθλός,νέος,1,contextual,male,1.0,noble:1
+βροτολοιγός,Ἄρης,1,contextual,unlabeled,1.0,of tecton:1
+ἴσος,Εὐρύαλος,1,contextual,unlabeled,1.0,son:1
+ἀμύμων,Λαοδάμας,1,contextual,unlabeled,1.0,destroying peerless:1
+ἀντίθεος,Κλυτόνηος,1,contextual,unlabeled,1.0,godlike:1
+ἀμύμων,Κλυτόνηος,1,contextual,unlabeled,0.0,
+ἀλεγεινός,παλαισμοσύνη,1,contextual,unlabeled,1.0,toilsome wrestling:1
+ἄμφω,χείρ,1,contextual,not_person,1.0,two:1
+στιβαρός,αὐχήν,1,contextual,unlabeled,1.0,stout:1
+μέγας,σθένος,1,contextual,unlabeled,1.0,great:1
+δαήμων,φώς,1,contextual,male,1.0,that skilled:1
+ὁδαῖος,ἐπίσκοπος,1,contextual,unlabeled,1.0,home:1
+ἁρπαλέος,κέρδος,1,contextual,unlabeled,1.0,borne:1
+μειλίχιος,αἰδώς,1,contextual,unlabeled,1.0,modesty:1
+κακός,πολύς,1,contextual,unlabeled,0.0,
+μέγας,δίσκος,1,contextual,unlabeled,1.0,larger:1
+πάχετος,δίσκος,1,contextual,unlabeled,1.0,thick:1
+στιβαρός,δίσκος,1,contextual,unlabeled,1.0,heavier:1
+ἐνηής,ἑταῖρος,1,contextual,male,1.0,the:1
+ὕστερος,ἄλλος,1,contextual,male,1.0,after:1
+ἀλλοδαπός,δῆμος,1,contextual,not_person,1.0,strange:1
+Οἰχαλία,Εὔρυτος,1,contextual,unlabeled,1.0,of oechalia:1
+ἐπηετανός,κομιδή,1,contextual,unlabeled,1.0,store:1
+ἀμύμων,πυγμάχος,1,contextual,unlabeled,1.0,faultless:1
+ἐξημοιβός,εἷμα,1,contextual,not_person,1.0,changes:1
+θεοείκελος,Ἀλκίνοος,1,contextual,male,1.0,the godlike:1
+κριτός,αἰσυμνήτης,1,contextual,unlabeled,1.0,masters lists:1
+δήμιος,αἰσυμνήτης,1,contextual,unlabeled,1.0,men:1
+καλός,ἀγών,1,contextual,unlabeled,1.0,fair:1
+δαήμων,κοῦρος,1,contextual,unlabeled,1.0,well skilled:1
+θεῖος,χορός,1,contextual,unlabeled,1.0,goodly:1
+εὐστέφανος,Ἀφροδίτη,1,contextual,female,1.0,of fair:1
+θυμαλγής,μῦθος,1,contextual,not_person,1.0,grievous:1
+μέγας,ἄκμων,1,contextual,unlabeled,1.0,great:1
+ἄρρηκτος,δεσμός,1,contextual,not_person,1.0,broken:1
+ἄλυτος,δεσμός,1,contextual,not_person,1.0,loosed:1
+φίλος,δέμνιον,1,contextual,unlabeled,0.0,
+λεπτός,ἀράχνιον,1,contextual,unlabeled,1.0,fine:1
+χρυσήνιος,Ἄρης,1,contextual,unlabeled,1.0,of golden:1
+ἐρισθενής,Κρονίων,1,contextual,unlabeled,1.0,mighty:1
+ἀγριόφωνος,Σίντιες,1,contextual,unlabeled,1.0,of savage:1
+τεχνήεις,δεσμός,1,contextual,not_person,1.0,cunning:1
+ἄγριος,χόλος,1,contextual,unlabeled,1.0,fierce:1
+γελαστός,ἔργον,1,contextual,not_person,1.0,laughable:1
+ἐπιεικτός,ἔργον,1,contextual,not_person,1.0,monstrous:1
+ἀίδηλος,Ἄρης,1,contextual,unlabeled,1.0,destructive:1
+Ἑκάεργος,Ἀπόλλων,1,contextual,male,0.0,
+θῆλυς,θεά,1,contextual,unlabeled,1.0,for:1
+ἐύς,δωτήρ,1,contextual,unlabeled,1.0,of things:1
+ἐύς,δώτωρ,1,contextual,unlabeled,1.0,of:1
+κρατερός,δεσμός,1,contextual,not_person,1.0,strong:1
+ἀπείρων,δεσμός,1,contextual,not_person,1.0,inextricable:1
+κλυτοεργός,Ἥφαιστος,1,contextual,unlabeled,1.0,famous craftsman:1
+δειλός,ἐγγύη,1,contextual,unlabeled,1.0,sorry:1
+τεός,ἔπος,1,contextual,not_person,1.0,thee:1
+φιλομμειδής,Ἀφροδίτη,1,contextual,female,1.0,laughter loving:1
+θυήεις,βωμός,1,contextual,unlabeled,1.0,altar:1
+ἄμβροτος,ἔλαιον,1,contextual,not_person,1.0,immortal oil:1
+ἐπήρατος,εἷμα,1,contextual,not_person,1.0,lovely:1
+καλός,σφαῖρα,1,contextual,unlabeled,1.0,beautiful:1
+πορφύρεος,σφαῖρα,1,contextual,unlabeled,1.0,of purple:1
+ἀριπρεπής,βασιλεύς,1,contextual,male,1.0,glorious:1
+παγχάλκεος,ἄορ,1,contextual,not_person,1.0,all:1
+ἀργύρεος,κώπη,1,contextual,unlabeled,1.0,of silver:1
+νεόπριστος,ἐλέφας,1,contextual,unlabeled,1.0,new:1
+κλυτός,δῶρον,1,contextual,not_person,1.0,studded:1
+ἀγαυός,κῆρυξ,1,contextual,male,1.0,glorious lordly:1
+αἰδοῖος,μήτηρ,1,contextual,female,0.0,
+ὑψηλός,θρόνος,1,contextual,not_person,1.0,high:1
+ἀριπρεπής,χηλός,1,contextual,not_person,1.0,goodly:1
+ἀμύμων,Φαίαξ,1,contextual,male,1.0,noble:1
+περικαλλής,ἄλεισον,1,contextual,not_person,1.0,beautiful wrought:1
+λουτροχόος,τρίπους,1,contextual,not_person,1.0,blazing:1
+περικαλλής,χηλός,1,contextual,not_person,1.0,beautiful:1
+καλός,χιτών,1,contextual,not_person,1.0,fair:1
+ποικίλος,δεσμός,1,contextual,not_person,1.0,cunning:1
+θαλερός,ἀλοιφή,1,contextual,unlabeled,1.0,rich:1
+Ἀχαιός,οἶτος,1,contextual,not_person,1.0,of achaeans:1
+ἀγακλυτός,Ὀδυσσεύς,1,contextual,male,1.0,glorious:1
+κοῖλος,δόρυ,1,contextual,not_person,1.0,hollow:1
+μέγας,ἄγαλμα,1,contextual,unlabeled,1.0,great:1
+μέγας,ἵππος,1,contextual,not_person,1.0,great:1
+αἰνός,πόλεμος,1,contextual,not_person,1.0,most terrible:1
+ἐλεεινός,ἄχος,1,contextual,not_person,1.0,most pitiful:1
+ὀιζυρός,γόος,1,contextual,not_person,1.0,sorrowful:1
+κερδαλέος,νόημα,1,contextual,unlabeled,1.0,crafty:1
+φαίαξ,ἀνήρ,1,contextual,male,1.0,the phaeacians:1
+Ἀργεῖος,Δαναοί,1,contextual,unlabeled,1.0,of argive:1
+῎ἴλιος,οἶτος,1,contextual,not_person,1.0,of ilios:1
+ἐναλίγκιος,οἷος,1,contextual,unlabeled,1.0,like:1
+χαρίεις,τέλος,1,contextual,unlabeled,1.0,greater delight:1
+στονόεις,κῆδος,1,contextual,not_person,1.0,grievous:1
+Οὐρανίωνες,θεός,1,contextual,male,1.0,heavenly:1
+Νήριτον,ὄρος,1,contextual,not_person,1.0,neriton:1
+εἰνοσίφυλλος,ὄρος,1,contextual,not_person,1.0,waving:1
+ἀριπρεπής,ὄρος,1,contextual,not_person,1.0,conspicuous:1
+ἀγαθός,κουρότροφος,1,contextual,unlabeled,1.0,good:1
+γλυκύς,ἄλλος,1,contextual,not_person,1.0,sweeter:1
+δολόεις,Αἰαίη,1,contextual,unlabeled,1.0,yearning:1
+γλύκιος,οὐδείς,1,contextual,not_person,1.0,sweeter:1
+πίων,οἶκος,1,contextual,not_person,1.0,rich:1
+ἀλλοδαπός,γαῖα,1,contextual,not_person,1.0,foreign:1
+διερός,πούς,1,contextual,not_person,1.0,swift:1
+εἰλίπους,βοῦς,1,contextual,not_person,1.0,shambling:1
+πλείων,ὅς,1,contextual,male,1.0,more numerous:1
+ἀρείων,ὅς,1,contextual,male,1.0,braver men:1
+ἱερός,ἦμαρ,1,contextual,not_person,1.0,sacred:1
+δειλός,ἑταῖρος,1,contextual,male,1.0,hapless:1
+ἀνθινός,εἶδαρ,1,contextual,unlabeled,1.0,a flowery:1
+μελιηδής,καρπός,1,contextual,unlabeled,1.0,honey sweet:1
+ὑπερφίαλος,Κύκλωψ,1,contextual,male,1.0,overweening:1
+ἀθέμιστος,Κύκλωψ,1,contextual,male,1.0,lawless:1
+βουληφόρος,ἀγορά,1,contextual,unlabeled,1.0,for council:1
+λάχεια,νῆσος,1,contextual,not_person,1.0,level:1
+μιλτοπάρῃος,ναῦς,1,contextual,not_person,1.0,vermilion:1
+ὑδρηλός,λειμών,1,contextual,not_person,1.0,watered:1
+λεῖος,ἄροσις,1,contextual,unlabeled,0.0,
+βαθύς,λήιον,1,contextual,unlabeled,1.0,level:1
+ὀρφναῖος,νύξ,1,contextual,not_person,1.0,murky:1
+ὀρεσκῷος,αἴξ,1,contextual,not_person,1.0,mountain:1
+δολίχαυλος,αἰγανέη,1,contextual,unlabeled,1.0,and:1
+μενοεικής,θήρα,1,contextual,unlabeled,1.0,game:1
+ὑψηλός,σπέος,1,contextual,not_person,1.0,high:1
+κατῶρυξ,λίθος,1,contextual,not_person,1.0,deep:1
+μακρός,πίτυς,1,contextual,unlabeled,1.0,tall:1
+πελώριος,ἀνήρ,1,contextual,male,1.0,monstrous:1
+πελώριος,θαῦμα,1,contextual,unlabeled,1.0,wondrous:1
+σιτοφάγος,ἀνήρ,1,contextual,male,1.0,bread:1
+ὑλήεις,ῥίον,1,contextual,unlabeled,1.0,wooded:1
+αἴγεος,ἀσκός,1,contextual,unlabeled,1.0,goat:1
+δενδρήεις,ἄλσος,1,contextual,not_person,1.0,wooded:1
+ἀκηράσιος,οἶνος,1,contextual,not_person,1.0,and unmixed:1
+εἷς,ταμία,1,contextual,female,1.0,only:1
+εἷς,δέπας,1,contextual,not_person,1.0,one:1
+ἡδύς,ὀσμή,1,contextual,unlabeled,1.0,marvellously:1
+θεσπέσιος,ὀσμή,1,contextual,unlabeled,1.0,sweet:1
+μέγας,ἀσκός,1,contextual,unlabeled,1.0,great:1
+ὄβριμος,ἄχθος,1,contextual,unlabeled,1.0,mighty:1
+ἀζαλέος,ὕλη,1,contextual,not_person,1.0,dry:1
+ὄβριμος,θυρεός,1,contextual,unlabeled,1.0,mighty:1
+ἐσθλός,ἄμαξα,1,contextual,unlabeled,1.0,stout:1
+τετράκυκλος,ἄμαξα,1,contextual,unlabeled,1.0,four wheeled:1
+λευκός,γάλα,1,contextual,unlabeled,1.0,white:1
+πλεκτός,τάλαρος,1,contextual,unlabeled,1.0,wicker:1
+βαρύς,φθόγγος,1,contextual,unlabeled,1.0,monstrous:1
+πέλωρος,αὐτός,1,contextual,male,1.0,for:1
+Ἀχαιός,ἐγώ,1,contextual,male,1.0,achaeans:1
+δόλιος,ἔπος,1,contextual,not_person,0.0,
+ὑμός,γαῖα,1,contextual,not_person,1.0,your:1
+μυελόεις,ὀστέον,1,contextual,not_person,1.0,marrowy:1
+μέγας,νηδύς,1,contextual,unlabeled,1.0,huge:1
+ἄκρατος,γάλα,1,contextual,unlabeled,1.0,pure:1
+ὄβριμος,λίθος,1,contextual,not_person,1.0,high mighty:1
+κλυτός,μῆλον,1,contextual,not_person,1.0,goodly:1
+μέγας,ῥόπαλον,1,contextual,not_person,1.0,great:1
+χλωρός,ῥόπαλον,1,contextual,not_person,1.0,staff:1
+ἐλαίνεος,ῥόπαλον,1,contextual,not_person,1.0,green olive:1
+εἰκόσορος,ναῦς,1,contextual,not_person,1.0,twenty:1
+εὐρύς,φορτίς,1,contextual,unlabeled,1.0,of:1
+ἡδύς,ποτός,1,contextual,not_person,1.0,sweet:1
+τεός,ὄνομα,1,contextual,not_person,1.0,thy:1
+παχύς,αὐχήν,1,contextual,unlabeled,1.0,thick laid:1
+ἀνδρόμεος,ψωμός,1,contextual,unlabeled,1.0,human:1
+μέγας,θάρσος,1,contextual,unlabeled,1.0,great:1
+ὀξύς,μοχλός,1,contextual,not_person,1.0,sharp:1
+πυριηκής,μοχλός,1,contextual,not_person,1.0,fiery:1
+ἐλαίνεος,μοχλός,1,contextual,not_person,1.0,olive:1
+ἀμύμων,μῆτις,1,contextual,unlabeled,1.0,beguiled:1
+ἄρσην,ὄις,1,contextual,not_person,1.0,rams:1
+εὐτρεφής,ὄις,1,contextual,not_person,1.0,fed:1
+δασύμαλλος,ὄις,1,contextual,not_person,1.0,beasts:1
+καλός,ὄις,1,contextual,not_person,1.0,fine:1
+ἐυστρεφής,λύγος,1,contextual,unlabeled,1.0,twisted:1
+λάσιος,γαστήρ,1,contextual,not_person,0.0,
+θεσπέσιος,ἄωτον,1,contextual,unlabeled,1.0,shaggy:1
+κακός,ὀδύνη,1,contextual,unlabeled,1.0,grievous:1
+εἰροπόκος,ὄις,1,contextual,not_person,1.0,fleecy:1
+πέπων,κριός,1,contextual,unlabeled,1.0,ram:1
+τέρην,ἄνθος,1,contextual,unlabeled,1.0,tender:1
+κακός,ἀνήρ,1,contextual,male,1.0,evil:1
+λυγρός,ἑταῖρος,1,contextual,male,1.0,miserable:1
+οὐτιδανός,Οὖτις,1,contextual,unlabeled,1.0,for naught:1
+ἄναλκις,ἀνήρ,1,contextual,male,1.0,weakling:1
+παλιρρόθιος,κῦμα,1,contextual,not_person,1.0,landwards:1
+περιμήκης,κοντός,1,contextual,unlabeled,1.0,long:1
+ὀκριόεις,μάρμαρος,1,contextual,unlabeled,1.0,mightily:1
+ἀεικής,ἀλαωτύς,1,contextual,unlabeled,1.0,shameful:1
+πτολιπόρθιος,Ὀδυσσεύς,1,contextual,male,1.0,sacker cities:1
+μέγας,φώς,1,contextual,male,1.0,tall:1
+καλός,φώς,1,contextual,male,1.0,comely:1
+μέγας,λᾶας,1,contextual,not_person,1.0,greater:1
+ἀπέλεθρος,ἴς,1,contextual,male,0.0,
