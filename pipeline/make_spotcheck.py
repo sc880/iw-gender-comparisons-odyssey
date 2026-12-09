@@ -1,15 +1,21 @@
 """
-Build a blind spot-check of the checklists Claude filled in for hand-checking.
+Build a blind spot-check of the checklists Claude filled in.
 
 Picks SAMPLE random checked rows (K or D) from each translator's checklist and
 writes spotcheck.xlsx:
   How to   instructions
   Check    the rows to check: Greek word, its meaning, who it describes, and the
-           translator's passage. Claude's answers are not shown here.
-  Claude   Claude's K/D and English word for the same rows (hidden)
-  Results  fills itself in: how often human and Claude agree, per translator
+           translator's passage. Claude's answers are NOT shown here.
+  Claude   Claude's K/D and English word for the same rows (hidden sheet;
+           fill in Check first, then unhide it if you want to compare row by row)
+  Results  fills itself in: how often you and Claude agree, per translator
 
-Reads <translator>/checklist.xlsx. 
+Run from the main project folder:
+    python make_spotcheck.py                          # murray, pope, bryant, cowper
+    python make_spotcheck.py pope bryant cowper       # only these
+    python make_spotcheck.py butler --out spotcheck_butler.xlsx
+Reads <translator>/checklist.xlsx. The sample is fixed by SEED, so rerunning
+gives the same rows.
 """
 
 import random
@@ -57,7 +63,13 @@ def style_header(ws, widths):
 
 
 def main():
-    names = sys.argv[1:] or TRANSLATORS
+    args = sys.argv[1:]
+    out = OUT
+    if "--out" in args:
+        i = args.index("--out")
+        out = args[i + 1]
+        del args[i:i + 2]
+    names = args or TRANSLATORS
     rng = random.Random(SEED)
     picked = []
     for t in names:
@@ -92,6 +104,11 @@ def main():
         "Word agreement only counts exact matches (ignoring capitals and spaces). If you and Claude",
         "wrote different forms of the same word ('wise' vs 'wisest'), you can unhide 'Claude' afterwards",
         "and mark those rows 'same word? (y/n)' = y on the Check sheet; Results then counts them as agreeing.",
+        "",
+        "Rules (the same ones used to settle the first spot-check):",
+        "  meaning changed     a word in the adjective's place with a different sense counts as K",
+        "  two-epithet formula one English word is credited to the Greek word it translates; the other is D",
+        "  displaced epithet   the adjective must be on the same mention of the person; a nearby mention is D",
         "",
         "A note on 'describes': in the verse translations, the first line of the passage says who the",
         "row describes and whether they're named nearby. That line was filled in from the Murray checklist.",
@@ -173,8 +190,8 @@ def main():
 
     wb.move_sheet("Results", offset=-1)
     wb.active = wb.sheetnames.index("Check")
-    wb.save(OUT)
-    print(f"wrote {OUT}: {n} rows")
+    wb.save(out)
+    print(f"wrote {out}: {n} rows")
 
 
 if __name__ == "__main__":
